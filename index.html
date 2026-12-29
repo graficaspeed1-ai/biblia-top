@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#7c2d12">
 <link rel="manifest" href="manifest.webmanifest">
 <style>
-:root{--bg:#faf6ef;--card:#fffdf8;--ink:#292524;--mut:#78716c;--acc:#9a3412;--accsoft:#ffedd5;--line:#e7ddd0;--ok:#166534;--err:#b91c1c;--s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:32px}
+:root{--fs-verse:17px;--bg:#faf6ef;--card:#fffdf8;--ink:#292524;--mut:#78716c;--acc:#9a3412;--accsoft:#ffedd5;--line:#e7ddd0;--ok:#166534;--err:#b91c1c;--s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:32px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:128px}
 header{position:sticky;top:0;z-index:20;background:var(--bg);padding:var(--s3);border-bottom:1px solid var(--line)}
@@ -54,6 +54,30 @@ pre.study{white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.
 .quizopt.right{border-color:var(--ok);background:#dcfce7}.quizopt.wrong{border-color:var(--err);background:#fee2e2}
 footer{max-width:760px;margin:0 auto;padding:0 var(--s3);color:var(--mut);font-size:12px;line-height:1.6}
 .view[hidden]{display:none}
+html[data-theme="dark"]{--bg:#1c1917;--card:#292524;--ink:#f5f0e8;--mut:#a8a29e;--acc:#fb923c;--accsoft:#431407;--line:#44403c;--ok:#4ade80;--err:#f87171}
+html[data-theme="dark"] select,html[data-theme="dark"] input,html[data-theme="dark"] textarea,html[data-theme="dark"] button{background:#1c1917}
+html[data-theme="dark"] button.primary{background:var(--acc);color:#1c1917}
+html[data-theme="dark"] .skel{background:linear-gradient(90deg,#3a3532 25%,#4a4440 50%,#3a3532 75%);background-size:200% 100%}
+.verse{font-size:var(--fs-verse)}
+body.nonums .verse b{display:none}
+#toasts{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(96px + env(safe-area-inset-bottom));z-index:60;display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none;width:min(520px,calc(100vw - 32px))}
+.tst{background:#292524;color:#fff;border-radius:99px;padding:10px 18px;font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.3);opacity:0;transform:translateY(8px);transition:opacity .18s,transform .18s;max-width:100%;text-align:center;pointer-events:auto;cursor:pointer}
+.tst.show{opacity:1;transform:none}.tst.err{background:#991b1b}
+#syncbadge{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(88px + env(safe-area-inset-bottom));z-index:55;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:4px 14px;font-size:12px;opacity:0;transition:opacity .2s;pointer-events:none}
+#syncbadge.show{opacity:1}
+details.acc{border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;background:var(--card)}
+details.acc summary{cursor:pointer;font-weight:700;font-size:14px}
+.setrow{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.setrow:last-child{border-bottom:none}
+.setrow .lab{font-size:15px;font-weight:600}.setrow .desc{font-size:13px;color:var(--mut);margin-top:2px;line-height:1.45}
+.setrow select,.setrow input[type=range]{width:auto;min-width:150px;flex:none}
+.seg{display:flex;gap:4px;flex:none}.seg button{padding:8px 12px;font-size:13px;border-radius:99px}
+.seg button.on{background:var(--accsoft);border-color:var(--acc);color:var(--acc)}
+.switch{position:relative;width:52px;height:30px;flex:none;border-radius:99px;background:var(--line);border:none;padding:0}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:left .15s;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.switch.on{background:var(--acc)}.switch.on::after{left:25px}
+input.bad{border-color:var(--err);outline:2px solid var(--err)}
+.pill button{font-size:11px}
 </style>
 </head>
 <body>
@@ -122,22 +146,65 @@ footer{max-width:760px;margin:0 auto;padding:0 var(--s3);color:var(--mut);font-s
     <div class="card"><label>Estudos salvos</label><div id="studies"></div></div>
     <div class="card"><label>Caderno de erros (Examinador)</label><div id="errors"></div></div>
   </section>
+  <!-- CONFIGURAÇÕES -->
+  <section class="view" id="view-config" hidden>
+    <div class="card"><label>Leitura</label>
+      <div class="setrow"><div><div class="lab">Tradução padrão</div><div class="desc">A que abre ao entrar no app</div></div>
+        <select id="cfgVersion"><option value="arc1911">ARC 1911</option><option value="blivre">Bíblia Livre</option></select></div>
+      <div class="setrow"><div><div class="lab">Tamanho da fonte</div><div class="desc">Texto dos versículos: <span id="cfgFontVal"></span></div></div>
+        <input type="range" id="cfgFont" min="14" max="24" step="1"></div>
+      <div class="setrow"><div><div class="lab">Números dos versículos</div><div class="desc">Mostrar o número antes de cada versículo</div></div>
+        <button class="switch" id="cfgNums" role="switch" aria-label="Números dos versículos"></button></div>
+      <div class="setrow"><div><div class="lab">Tema</div><div class="desc">Claro, escuro ou o do aparelho</div></div>
+        <div class="seg" id="cfgTheme"><button data-t="light">Claro</button><button data-t="dark">Escuro</button><button data-t="auto">Auto</button></div></div>
+      <div class="setrow"><div><div class="lab">Manter tela acesa</div><div class="desc">Enquanto lê (se o aparelho permitir)</div></div>
+        <button class="switch" id="cfgWake" role="switch" aria-label="Manter tela acesa"></button></div>
+    </div>
+    <div class="card"><label>Strong</label>
+      <div class="setrow"><div><div class="lab">Idioma do verbete</div><div class="desc">Português nos verbetes mais usados; o original em inglês fica recolhido em “ver original”</div></div>
+        <div class="seg" id="cfgStrong"><button data-t="pt">Português</button><button data-t="en">Inglês</button></div></div>
+      <p class="hint" id="strongCoverage">Carregando cobertura da tradução…</p>
+    </div>
+    <div class="card"><label>Leitura em voz alta</label>
+      <div class="setrow"><div><div class="lab">Velocidade</div><div class="desc"><span id="cfgRateVal"></span></div></div>
+        <input type="range" id="cfgRate" min="0.6" max="1.6" step="0.1"></div>
+      <div class="setrow"><div><div class="lab">Voz</div><div class="desc">Vozes do aparelho em português</div></div>
+        <select id="cfgVoice"><option value="">Padrão do aparelho</option></select></div>
+      <div class="row" style="margin-top:12px"><button id="cfgVoiceTest">Ouvir teste</button></div>
+    </div>
+    <div class="card"><label>Seus dados</label>
+      <p class="hint" id="dataSummary"></p>
+      <div class="row"><button id="cfgExport">Exportar (JSON)</button><button id="cfgImportBtn">Importar</button></div>
+      <input type="file" id="cfgImport" accept="application/json,.json" hidden>
+      <div class="row" style="margin-top:8px"><button id="cfgClearCache">Limpar cache</button><button id="cfgWipe" style="color:var(--err)">Apagar dados locais</button></div>
+      <p class="hint">Exportar guarda favoritos, estudos, caderno de erros e configurações num arquivo — útil para trocar de aparelho ou guardar no tablet.</p>
+    </div>
+    <div class="card"><label>Sobre e créditos</label>
+      <p class="kv"><b>Bíblia Top</b> · versão <span id="appVersion"></span></p>
+      <p class="hint">Texto: Almeida Revista e Corrigida 1911 (domínio público) e Bíblia Livre 2018 (CC BY 3.0 BR), via bible-api.com.<br>
+      Dicionários Strong: James Strong (1890/1894) via Open Scriptures (CC BY-SA). Verbetes em português: resumo/tradução próprios a partir do Strong, nos códigos mais usados; os demais mostram o original em inglês.<br>
+      Modos de estudo nas skills do Jefferson, perspectiva arminiana/assembleiana.<br>
+      Limitação honesta: sem interlinear palavra a palavra — a consulta Strong é por código/transliteração. O sentido no versículo depende do contexto.</p>
+    </div>
+  </section>
 </main>
 <footer>
   Texto: Almeida Revista e Corrigida 1911 (domínio público) e Bíblia Livre 2018 (CC BY 3.0 BR), via bible-api.com.
-  Dicionários Strong: Open Scriptures (CC BY-SA), definições originais em inglês de James Strong (1890/1894).
+  Dicionários Strong: Open Scriptures (CC BY-SA); verbetes mais usados resumidos em português, original em inglês recolhido em “ver original”.
   Limitação honesta: sem interlinear palavra a palavra nesta versão — a consulta Strong é por código/transliteração.
 </footer>
 
 <div class="scrim" id="scrim" hidden></div>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true"></div>
-<div id="toast" role="status"></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="syncbadge">Salvo neste aparelho</div>
 
 <nav class="pill" aria-label="Navegação">
   <button data-view="ler" class="on"><span class="ic">📖</span>Ler</button>
   <button data-view="estudar"><span class="ic">✦</span>Estudar</button>
   <button data-view="buscar"><span class="ic">⌕</span>Buscar</button>
   <button data-view="salvos"><span class="ic">★</span>Salvos</button>
+  <button data-view="config"><span class="ic">⚙</span>Config</button>
 </nav>
 
 <script>
@@ -146,8 +213,34 @@ const BOOKS=[["GEN","Gênesis",50],["EXO","Êxodo",40],["LEV","Levítico",27],["
 const $=id=>document.getElementById(id);
 const norm=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const store={get(k,d){try{return JSON.parse(localStorage.getItem("bt:"+k))??d}catch(e){return d}},set(k,v){localStorage.setItem("bt:"+k,JSON.stringify(v))}};
-let toastT;function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),2600)}
+const APP_VERSION="1.1.0";
+let syncT;function syncBadge(){const b=$("syncbadge");if(!b)return;b.classList.add("show");clearTimeout(syncT);syncT=setTimeout(()=>b.classList.remove("show"),1400)}
+const store={get(k,d){try{return JSON.parse(localStorage.getItem("bt:"+k))??d}catch(e){return d}},
+ set(k,v){localStorage.setItem("bt:"+k,JSON.stringify(v));if(k!=="pos")syncBadge()}};
+const toastQ=[];let toastBusy=0;
+function toast(m,err){toastQ.push({m,err});pumpToast()}
+function pumpToast(){if(toastBusy>=3||!toastQ.length)return;const{m,err}=toastQ.shift();toastBusy++;
+ const t=document.createElement("div");t.className="tst"+(err?" err":"");t.textContent=m;$("toasts").appendChild(t);
+ requestAnimationFrame(()=>t.classList.add("show"));
+ const life=Math.min(7000,Math.max(err?4200:2600,m.length*55));
+ const done=()=>{t.classList.remove("show");setTimeout(()=>{t.remove();toastBusy--;pumpToast()},200)};
+ t.onclick=done;setTimeout(done,life)}
+/* configurações */
+const CFG_DEF={version:"arc1911",font:17,nums:true,theme:"auto",wake:false,strong:"pt",rate:1,voice:""};
+let CFG=Object.assign({},CFG_DEF,store.get("cfg",{}));
+function saveCfg(){store.set("cfg",CFG);applyCfg()}
+let wakeLock=null;
+async function applyWake(){try{if(CFG.wake&&"wakeLock" in navigator){wakeLock=await navigator.wakeLock.request("screen")}
+ else if(wakeLock){await wakeLock.release();wakeLock=null}}catch(e){}}
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")applyWake()});
+function applyCfg(){
+ document.documentElement.style.setProperty("--fs-verse",CFG.font+"px");
+ document.body.classList.toggle("nonums",!CFG.nums);
+ const dark=CFG.theme==="dark"||(CFG.theme==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);
+ document.documentElement.dataset.theme=dark?"dark":"light";
+ applyWake();
+}
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",applyCfg);
 let ARC=null, cur={book:"JHN",ch:1,version:"arc1911",verses:[]};
 const bookName=id=>(BOOKS.find(b=>b[0]===id)||[])[1]||id;
 const bookChs=id=>(BOOKS.find(b=>b[0]===id)||[])[2]||1;
@@ -155,9 +248,10 @@ const bookChs=id=>(BOOKS.find(b=>b[0]===id)||[])[2]||1;
 /* navegação */
 document.querySelectorAll(".pill button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll(".pill button").forEach(x=>x.classList.toggle("on",x===b));
-  ["ler","estudar","buscar","salvos"].forEach(v=>$("view-"+v).hidden=v!==b.dataset.view);
+  ["ler","estudar","buscar","salvos","config"].forEach(v=>$("view-"+v).hidden=v!==b.dataset.view);
   if(b.dataset.view==="salvos")renderSaved();
   if(b.dataset.view==="estudar")syncStudyRef();
+  if(b.dataset.view==="config")renderConfig();
   window.scrollTo({top:0});
 });
 function goView(v){document.querySelector('.pill button[data-view="'+v+'"]').click()}
@@ -189,14 +283,16 @@ async function loadChapter(book,ch,version){
 }
 $("book").onchange=e=>loadChapter(e.target.value,1);
 $("chapter").onchange=e=>loadChapter(cur.book,+e.target.value);
-$("version").onchange=e=>loadChapter(cur.book,cur.ch,e.target.value);
+$("version").onchange=e=>{CFG.version=e.target.value;saveCfg();loadChapter(cur.book,cur.ch,e.target.value)};
 function step(dir){let{book,ch}=cur;ch+=dir;const i=BOOKS.findIndex(b=>b[0]===book);
   if(ch<1){if(i===0)return toast("Você está no primeiro capítulo.");book=BOOKS[i-1][0];ch=bookChs(book)}
   if(ch>bookChs(book)){if(i===BOOKS.length-1)return toast("Você chegou ao fim da Bíblia.");book=BOOKS[i+1][0];ch=1}
   loadChapter(book,ch);window.scrollTo({top:0})}
 $("prevCh").onclick=()=>step(-1);$("nextCh").onclick=()=>step(1);
-function speak(text){if(!("speechSynthesis" in window))return toast("Este aparelho não tem voz de leitura.");
-  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";speechSynthesis.speak(u)}
+function speak(text){if(!("speechSynthesis" in window))return toast("Este aparelho não tem voz de leitura.",true);
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";u.rate=CFG.rate||1;
+  if(CFG.voice){const v=speechSynthesis.getVoices().find(x=>x.voiceURI===CFG.voice);if(v)u.voice=v}
+  speechSynthesis.speak(u)}
 $("listenCh").onclick=()=>{if(cur.verses.length)speak(`${bookName(cur.book)}, capítulo ${cur.ch}. `+cur.verses.join(" "))};
 
 /* folha inferior */
@@ -237,24 +333,38 @@ async function loadStrong(letter){
   try{store.set("strong"+letter,d)}catch(e){/* grande demais p/ localStorage: fica em memória */}
   return d;
 }
-function strongSheet(code,entry){
+let STRONG_PT=null;
+async function loadStrongPT(){if(STRONG_PT)return STRONG_PT;
+ try{const r=await fetch("data/strong-pt.json");if(r.ok)STRONG_PT=await r.json()}catch(e){}
+ return STRONG_PT||{meta:{cobertura:"tradução em português indisponível agora"}}}
+function strongSheet(code,entry,pt){
+  const usePT=CFG.strong==="pt"&&pt;
   const rtl=code[0]==="H"?' dir="rtl"':"";
   sheet(`<label>Strong ${esc(code)} · ${code[0]==="G"?"grego":"hebraico"}</label>
   <div class="lemma"${rtl}>${esc(entry.lemma||"")}</div>
   <div class="xlit">${esc(entry.xlit||entry.translit||"")}${entry.pron?" · "+esc(entry.pron):""}</div>
+  ${usePT?`<p class="kv"><b>Em português:</b> ${esc(pt.p)}</p>
+  ${pt.c?`<p class="kv"><b>Classe:</b> ${esc(pt.c)}</p>`:""}
+  ${pt.u?`<p class="kv"><b>Uso típico:</b> ${esc(pt.u)}</p>`:""}
+  <details class="acc"><summary>Ver original (Strong, em inglês)</summary>
   ${entry.derivation?`<p class="kv"><b>Origem:</b> ${esc(entry.derivation)}</p>`:""}
+  ${entry.strongs_def?`<p class="kv"><b>Definição:</b> ${esc(entry.strongs_def)}</p>`:""}
+  ${entry.kjv_def?`<p class="kv"><b>Usos na KJV:</b> ${esc(entry.kjv_def)}</p>`:""}</details>`
+  :`${entry.derivation?`<p class="kv"><b>Origem:</b> ${esc(entry.derivation)}</p>`:""}
   ${entry.strongs_def?`<p class="kv"><b>Definição (Strong, em inglês):</b> ${esc(entry.strongs_def)}</p>`:""}
   ${entry.kjv_def?`<p class="kv"><b>Usos na KJV:</b> ${esc(entry.kjv_def)}</p>`:""}
+  ${CFG.strong==="pt"?'<p class="hint">Este verbete ainda não tem resumo em português — mostrando o original.</p>':""}`}
   <p class="hint">Dicionário Open Scriptures (CC BY-SA). O sentido no versículo depende do contexto — exegese, não só dicionário.</p>
   <div class="row"><button id="stCopy">Copiar verbete</button><button onclick="closeSheet()">Fechar</button></div>`);
-  $("stCopy").onclick=()=>copyText(`${code} ${entry.lemma||""} (${entry.xlit||entry.translit||""}) — ${entry.strongs_def||""}`);
+  $("stCopy").onclick=()=>copyText(`${code} ${entry.lemma||""} (${entry.xlit||entry.translit||""}) — ${usePT?pt.p:(entry.strongs_def||"")}`);
 }
 async function openStrong(code){
   code=code.toUpperCase();
   sheet('<div class="skel"></div><div class="skel"></div>');
   try{const d=await loadStrong(code[0]);const e=d[code];
     if(!e){sheet(`<div class="empty">Código ${esc(code)} não encontrado.<br><br><button onclick="closeSheet()">Fechar</button></div>`);return}
-    strongSheet(code,e);
+    const ptDict=CFG.strong==="pt"?await loadStrongPT():null;
+    strongSheet(code,e,ptDict?ptDict[code]:null);
   }catch(err){sheet('<div class="empty">Não consegui baixar o dicionário Strong.<br>Confira a internet e tente de novo.<br><br><button onclick="closeSheet()">Fechar</button></div>')}
 }
 
@@ -287,7 +397,7 @@ async function doSearch(){
         for(let i=0;i<vs.length;i++)if(norm(vs[i]).includes(nq)){hits.push({book:b[0],ch:+ch,v:i+1,text:vs[i]});if(hits.length>=60)break}
         if(hits.length>=60)break}
       if(hits.length>=60)break}
-    let strongHits=[];
+    let strongHits=[];const ptDict=CFG.strong==="pt"?await loadStrongPT():null;
     if(/^[a-z']+$/.test(nq)){
       for(const L of["G","H"]){try{const dict=await loadStrong(L);
         for(const c in dict){const e=dict[c];const x=norm(e.xlit||e.translit||"");
@@ -296,7 +406,7 @@ async function doSearch(){
     if(!hits.length&&!strongHits.length){out.innerHTML=`<div class="empty">Nada encontrado para “${esc(q)}”.<br>Tente outra palavra, uma referência (João 1:1) ou um código Strong (G3056).</div>`;return}
     out.innerHTML=
       (strongHits.length?`<label>Strong — transliteração</label>`+strongHits.map(h=>
-        `<div class="result" data-strong="${h.code}"><b>${h.code}</b> ${esc(h.entry.lemma||"")} <span class="xlit">${esc(h.entry.xlit||h.entry.translit||"")}</span><br><span class="hint">${esc((h.entry.strongs_def||"").slice(0,110))}…</span></div>`).join(""):"")+
+        `<div class="result" data-strong="${h.code}"><b>${h.code}</b> ${esc(h.entry.lemma||"")} <span class="xlit">${esc(h.entry.xlit||h.entry.translit||"")}</span><br><span class="hint">${esc(((ptDict&&ptDict[h.code])?ptDict[h.code].p:(h.entry.strongs_def||"")).slice(0,110))}…</span></div>`).join(""):"")+
       (hits.length?`<label style="margin-top:16px">Versículos com “${esc(q)}” (ARC 1911${hits.length>=60?", primeiros 60":""})</label>`+hits.map(h=>
         `<div class="result" data-ref="${h.book}|${h.ch}|${h.v}"><b>${esc(bookName(h.book))} ${h.ch}:${h.v}</b> — ${esc(h.text)}</div>`).join(""):"");
     out.querySelectorAll("[data-strong]").forEach(el=>el.onclick=()=>openStrong(el.dataset.strong));
@@ -321,6 +431,11 @@ function renderModes(){const last=store.get("lastMode",null);
   $("modes").innerHTML=MODES.map(m=>`<button data-mode="${m[0]}">${m[1]}${last===m[0]?'<span class="tag">Último usado</span>':""}<small>${m[2]}</small></button>`).join("");
   $("modes").querySelectorAll("button").forEach(b=>b.onclick=()=>genStudy(b.dataset.mode))}
 function syncStudyRef(){$("studyRef").textContent=`Capítulo aberto: ${bookName(cur.book)} ${cur.ch} (${cur.verses.length||"—"} versículos). Ajuste o trecho e escolha o modo.`}
+["vFrom","vTo"].forEach(id=>$(id).addEventListener("input",()=>{
+ const a=+$("vFrom").value,b=+$("vTo").value,n=cur.verses.length||0;
+ const bad=!(a>=1&&b>=a&&(!n||b<=n));
+ $("vFrom").classList.toggle("bad",bad);$("vTo").classList.toggle("bad",bad);
+ $("verr").textContent=bad&&n?`Trecho inválido: use de 1 até ${n}, início menor ou igual ao fim.`:"";}));
 function trecho(){
   const a=+$("vFrom").value,b=+$("vTo").value;$("verr").textContent="";
   if(!cur.verses.length){$("verr").textContent="Abra um capítulo na aba Ler primeiro.";return null}
@@ -460,8 +575,10 @@ function genQuiz(t){
 /* salvos */
 function renderSaved(){
   const favs=store.get("favs",[]);
-  $("favs").innerHTML=favs.length?favs.map((f,i)=>`<div class="result" data-fav="${i}"><b>${esc(bookName(f.book))} ${f.ch}:${f.v}</b> — ${esc(f.text)}</div>`).join("")
+  $("favs").innerHTML=favs.length?(favs.length>6?`<div class="row" style="margin-bottom:8px"><button id="favMin">Minimizar lista</button><button id="favExp">Expandir lista</button></div>`:"")+
+    `<div id="favList">`+favs.map((f,i)=>`<div class="result" data-fav="${i}"><b>${esc(bookName(f.book))} ${f.ch}:${f.v}</b> — ${esc(f.text)}</div>`).join("")+"</div>"
     :'<div class="empty">Nenhum favorito ainda.<br>Toque num versículo na aba Ler e favorite.</div>';
+  if($("favMin")){$("favMin").onclick=()=>$("favList").hidden=true;$("favExp").onclick=()=>$("favList").hidden=false}
   $("favs").querySelectorAll("[data-fav]").forEach(el=>el.onclick=async()=>{const f=favs[+el.dataset.fav];
     await loadChapter(f.book,f.ch);goView("ler");
     const ve=document.querySelector(`.verse[data-v="${f.v}"]`);if(ve){ve.classList.add("sel");ve.scrollIntoView({block:"center"})}});
@@ -483,10 +600,73 @@ function renderSaved(){
     :'<div class="empty">Caderno vazio. Erros do Examinador caem aqui para revisão.</div>';
 }
 
+/* configurações */
+function segBind(id,key,after){const el=$(id);
+ el.querySelectorAll("button").forEach(b=>{b.classList.toggle("on",b.dataset.t===CFG[key]);
+  b.onclick=()=>{CFG[key]=b.dataset.t;saveCfg();segBind(id,key,after);if(after)after()}})}
+function switchBind(id,key,after){const el=$(id);
+ el.classList.toggle("on",!!CFG[key]);el.setAttribute("aria-checked",!!CFG[key]);
+ el.onclick=()=>{CFG[key]=!CFG[key];saveCfg();switchBind(id,key,after);if(after)after()}}
+function fillVoices(){const sel=$("cfgVoice");if(!("speechSynthesis" in window))return;
+ const vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith("pt"));
+ sel.innerHTML='<option value="">Padrão do aparelho</option>'+vs.map(v=>`<option value="${esc(v.voiceURI)}">${esc(v.name)} (${esc(v.lang)})</option>`).join("");
+ sel.value=CFG.voice||""}
+if("speechSynthesis" in window)speechSynthesis.onvoiceschanged=fillVoices;
+async function renderConfig(){
+ $("appVersion").textContent=APP_VERSION;
+ $("cfgVersion").value=CFG.version;
+ $("cfgVersion").onchange=e=>{CFG.version=e.target.value;saveCfg();loadChapter(cur.book,cur.ch,CFG.version);toast("Tradução padrão salva.")};
+ const f=$("cfgFont");f.value=CFG.font;$("cfgFontVal").textContent=CFG.font+" px";
+ f.oninput=e=>{CFG.font=+e.target.value;$("cfgFontVal").textContent=CFG.font+" px";applyCfg()};
+ f.onchange=()=>saveCfg();
+ switchBind("cfgNums","nums");switchBind("cfgWake","wake");
+ segBind("cfgTheme","theme");segBind("cfgStrong","strong");
+ const r=$("cfgRate");r.value=CFG.rate;$("cfgRateVal").textContent=Number(CFG.rate).toFixed(1)+"×";
+ r.oninput=e=>{CFG.rate=+e.target.value;$("cfgRateVal").textContent=CFG.rate.toFixed(1)+"×"};
+ r.onchange=()=>saveCfg();
+ fillVoices();
+ $("cfgVoice").onchange=e=>{CFG.voice=e.target.value;saveCfg()};
+ $("cfgVoiceTest").onclick=()=>speak("A paz do Senhor. No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.");
+ const pt=await loadStrongPT();
+ $("strongCoverage").textContent="Cobertura: "+((pt.meta&&pt.meta.cobertura)||"—");
+ const nf=store.get("favs",[]).length,ns=store.get("studies",[]).length,ne=store.get("errors",[]).length;
+ $("dataSummary").textContent=`Neste aparelho: ${nf} favorito(s), ${ns} estudo(s) salvo(s), ${ne} item(ns) no caderno de erros.`;
+ $("cfgExport").onclick=()=>{
+   const data={app:"biblia-top",versao:APP_VERSION,exportadoEm:new Date().toISOString(),
+     favs:store.get("favs",[]),studies:store.get("studies",[]),errors:store.get("errors",[]),cfg:CFG};
+   const a=document.createElement("a");
+   a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));
+   a.download="biblia-top-backup.json";a.click();toast("Backup exportado.")};
+ $("cfgImportBtn").onclick=()=>$("cfgImport").click();
+ $("cfgImport").onchange=e=>{const file=e.target.files[0];if(!file)return;
+   file.text().then(txt=>{let d;try{d=JSON.parse(txt)}catch(err){return toast("Arquivo inválido: não é um backup do Bíblia Top.",true)}
+     if(!d||d.app!=="biblia-top")return toast("Arquivo inválido: não é um backup do Bíblia Top.",true);
+     sheet(`<p style="line-height:1.6">Importar backup com <b>${(d.favs||[]).length} favorito(s)</b>, <b>${(d.studies||[]).length} estudo(s)</b> e configurações?<br>Isso substitui os dados atuais deste aparelho.</p>
+     <div class="row"><button id="impYes" class="primary">Importar</button><button onclick="closeSheet()">Cancelar</button></div>`);
+     $("impYes").onclick=()=>{store.set("favs",d.favs||[]);store.set("studies",d.studies||[]);
+       store.set("errors",d.errors||[]);if(d.cfg){CFG=Object.assign({},CFG_DEF,d.cfg);saveCfg()}
+       closeSheet();renderConfig();renderSaved();loadChapter(cur.book,cur.ch,CFG.version);toast("Backup importado.")};
+   });e.target.value=""};
+ $("cfgClearCache").onclick=async()=>{
+   sheet(`<p style="line-height:1.6">Limpar o cache (texto da ARC e dicionários baixados)?<br>Favoritos, estudos e configurações <b>não</b> são apagados. Na próxima abertura o app baixa de novo.</p>
+   <div class="row"><button id="ccYes" class="primary">Limpar cache</button><button onclick="closeSheet()">Cancelar</button></div>`);
+   $("ccYes").onclick=async()=>{try{if("caches" in window){const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}
+     localStorage.removeItem("bt:strongG");localStorage.removeItem("bt:strongH");ARC=null;
+     closeSheet();toast("Cache limpo.")}catch(err){toast("Não deu para limpar o cache.",true)}}};
+ $("cfgWipe").onclick=()=>{
+   const nf2=store.get("favs",[]).length,ns2=store.get("studies",[]).length;
+   sheet(`<p style="line-height:1.6">Apagar <b>todos os dados locais</b>?<br>Isso apaga ${nf2} favorito(s), ${ns2} estudo(s) salvo(s), o caderno de erros, onde você parou de ler e as configurações. <b>Não dá para desfazer.</b></p>
+   <div class="row"><button id="wipeYes" style="color:var(--err)">Apagar tudo</button><button onclick="closeSheet()">Cancelar</button></div>`);
+   $("wipeYes").onclick=()=>{Object.keys(localStorage).filter(k=>k.startsWith("bt:")).forEach(k=>localStorage.removeItem(k));
+     CFG=Object.assign({},CFG_DEF);applyCfg();closeSheet();renderConfig();renderSaved();renderModes();
+     loadChapter("JHN",1,CFG.version);toast("Dados locais apagados.")}};
+}
+
 /* início: onde parou */
+applyCfg();
 fillBooks();renderModes();
-const pos=store.get("pos",{book:"JHN",ch:1,version:"arc1911"});
-loadChapter(pos.book,pos.ch,pos.version);
+const pos=store.get("pos",{book:"JHN",ch:1,version:CFG.version});
+loadChapter(pos.book,pos.ch,pos.version||CFG.version);
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
 </body>
