@@ -1,0 +1,4491 @@
+{
+"meta": {
+"fonte": "Resumo em português a partir dos dicionários Strong (James Strong, 1890/1894) via Open Scriptures, CC BY-SA; tradução/resumo próprios do Bíblia Top",
+"cobertura": "844 verbetes em português de 14197 (5523 gregos + 8674 hebraicos); os demais mostram o original em inglês",
+"versao": "1.0"
+},
+"G5": {
+"x": "Abba",
+"c": "nome próprio",
+"p": "Abba, Pai (aramaico); tratamento íntimo e reverente a Deus como Pai",
+"u": "Mc 14:36; Rm 8:15"
+},
+"G11": {
+"x": "Abraam",
+"c": "nome próprio",
+"p": "Abraão, pai da fé, patriarca de Israel",
+"u": "Gn 15:6; Rm 4"
+},
+"G18": {
+"x": "agathos",
+"c": "adjetivo",
+"p": "bom, benéfico, generoso; o bem"
+},
+"G19": {
+"x": "agathosyne",
+"c": "substantivo feminino",
+"p": "bondade, retidão generosa; fruto do Espírito",
+"u": "Gl 5:22; Ef 5:9"
+},
+"G25": {
+"x": "agapao",
+"c": "verbo",
+"p": "amar com amor de entrega e compromisso; também gostar, preferir",
+"u": "Jo 3:16; 1Jo 4:19"
+},
+"G26": {
+"x": "agape",
+"c": "substantivo feminino",
+"p": "amor; amor de entrega e compromisso, o amor de Deus e o amor que ele ordena",
+"u": "1Co 13; 1Jo 4:8"
+},
+"G27": {
+"x": "agapetos",
+"c": "adjetivo",
+"p": "amado, querido; o Filho amado"
+},
+"G32": {
+"x": "angelos",
+"c": "substantivo masculino",
+"p": "anjo, mensageiro; enviado celestial ou humano",
+"u": "Hb 1:14; Lc 1:26"
+},
+"G37": {
+"x": "hagiazo",
+"c": "verbo",
+"p": "santificar, consagrar, separar para Deus",
+"u": "Jo 17:17; 1Ts 5:23"
+},
+"G38": {
+"x": "hagiasmos",
+"c": "substantivo masculino",
+"p": "santificação, consagração, santidade de vida",
+"u": "1Ts 4:3; Hb 12:14"
+},
+"G40": {
+"x": "hagios",
+"c": "adjetivo",
+"p": "santo, separado para Deus, consagrado; no plural, os santos, o povo de Deus",
+"u": "1Pe 1:16; Rm 1:7"
+},
+"G68": {
+"x": "agros",
+"c": "substantivo masculino",
+"p": "campo, terra, fazenda, região rural"
+},
+"G71": {
+"x": "ago",
+"c": "verbo",
+"p": "conduzir, guiar, levar, trazer"
+},
+"G80": {
+"x": "adelphos",
+"c": "substantivo masculino",
+"p": "irmão; também companheiro de fé, próximo"
+},
+"G93": {
+"x": "adikia",
+"c": "substantivo feminino",
+"p": "injustiça, iniquidade, maldade",
+"u": "Rm 1:18; 1Jo 1:9"
+},
+"G94": {
+"x": "adikos",
+"c": "adjetivo",
+"p": "injusto, ímpio, desonesto"
+},
+"G129": {
+"x": "haima",
+"c": "substantivo neutro",
+"p": "sangue; vida, e o sangue de Cristo que purifica e faz expiação",
+"u": "Hb 9:14; 1Jo 1:7"
+},
+"G142": {
+"x": "airo",
+"c": "verbo",
+"p": "levantar, carregar, tirar, remover"
+},
+"G154": {
+"x": "aiteo",
+"c": "verbo",
+"p": "pedir, solicitar, requerer",
+"u": "Mt 7:7; Tg 1:5"
+},
+"G165": {
+"x": "aion",
+"c": "substantivo masculino",
+"p": "era, século, eternidade; mundo/tempo presente ou vindouro",
+"u": "Mt 28:20; Ef 2:2"
+},
+"G166": {
+"x": "aionios",
+"c": "adjetivo",
+"p": "eterno, perpétuo, da era vindoura; vida eterna",
+"u": "Jo 3:16; Mt 25:46"
+},
+"G169": {
+"x": "akathartos",
+"c": "adjetivo",
+"p": "impuro, imundo; espírito impuro"
+},
+"G190": {
+"x": "akoloutheo",
+"c": "verbo",
+"p": "seguir, acompanhar, ser discípulo de",
+"u": "Mt 4:19; Jo 10:27"
+},
+"G191": {
+"x": "akouo",
+"c": "verbo",
+"p": "ouvir, escutar, atender, obedecer ao que se ouve",
+"u": "Rm 10:17"
+},
+"G225": {
+"x": "aletheia",
+"c": "substantivo feminino",
+"p": "verdade, realidade, fidelidade; Jesus se declara a verdade",
+"u": "Jo 14:6; Jo 8:32"
+},
+"G235": {
+"x": "alla",
+"c": "conjunção",
+"p": "mas, porém, antes; contraste forte"
+},
+"G239": {
+"x": "allelouia",
+"c": "interjeição",
+"p": "aleluia, louvai ao Senhor (do hebraico)",
+"u": "Ap 19:1,6"
+},
+"G240": {
+"x": "allelon",
+"c": "pronome",
+"p": "uns aos outros, mutuamente"
+},
+"G243": {
+"x": "allos",
+"c": "adjetivo",
+"p": "outro, diferente (da mesma espécie)"
+},
+"G264": {
+"x": "hamartano",
+"c": "verbo",
+"p": "pecar, errar, transgredir"
+},
+"G266": {
+"x": "hamartia",
+"c": "substantivo feminino",
+"p": "pecado; errar o alvo, transgressão e condição de rebeldia contra Deus",
+"u": "Rm 3:23; 1Jo 1:9"
+},
+"G268": {
+"x": "hamartolos",
+"c": "adjetivo",
+"p": "pecador; pessoa pecadora"
+},
+"G281": {
+"x": "amen",
+"c": "partícula",
+"p": "amém, assim seja, verdadeiramente; confirmação solene",
+"u": "Mt 6:13; Ap 22:20"
+},
+"G302": {
+"x": "an",
+"c": "partícula",
+"p": "partícula de condição ou possibilidade; sem tradução fixa"
+},
+"G305": {
+"x": "anabaino",
+"c": "verbo",
+"p": "subir, ascender, crescer"
+},
+"G314": {
+"x": "anaginosko",
+"c": "verbo",
+"p": "ler, reconhecer ao ler"
+},
+"G342": {
+"x": "anakainosis",
+"c": "substantivo feminino",
+"p": "renovação, fazer novo de novo",
+"u": "Rm 12:2; Tt 3:5"
+},
+"G386": {
+"x": "anastasis",
+"c": "substantivo feminino",
+"p": "ressurreição, levantamento; a ressurreição de Cristo e dos mortos",
+"u": "Jo 11:25; 1Co 15"
+},
+"G417": {
+"x": "anemos",
+"c": "substantivo masculino",
+"p": "vento"
+},
+"G435": {
+"x": "aner",
+"c": "substantivo masculino",
+"p": "homem adulto, marido, varão"
+},
+"G436": {
+"x": "anthistemi",
+"c": "verbo",
+"p": "resistir, opor-se, ficar contra; resistir ao Diabo",
+"u": "Tg 4:7; Ef 6:13"
+},
+"G444": {
+"x": "anthropos",
+"c": "substantivo masculino",
+"p": "ser humano, pessoa, homem em sentido genérico",
+"u": "Gn 1:27 (LXX); Jo 1:14"
+},
+"G450": {
+"x": "anistemi",
+"c": "verbo",
+"p": "levantar, erguer, ressuscitar, pôr-se de pé"
+},
+"G455": {
+"x": "anoigo",
+"c": "verbo",
+"p": "abrir, desatar; abrir os olhos/ouvidos"
+},
+"G458": {
+"x": "anomia",
+"c": "substantivo feminino",
+"p": "iniquidade, transgressão da lei, ausência de lei",
+"u": "Mt 7:23; 1Jo 3:4"
+},
+"G514": {
+"x": "axios",
+"c": "adjetivo",
+"p": "digno, merecedor, condizente"
+},
+"G518": {
+"x": "apangello",
+"c": "verbo",
+"p": "anunciar, relatar, declarar, noticiar"
+},
+"G537": {
+"x": "hapas",
+"c": "adjetivo",
+"p": "todo, inteiro, todos juntos"
+},
+"G565": {
+"x": "aperchomai",
+"c": "verbo",
+"p": "partir, ir embora, retirar-se"
+},
+"G571": {
+"x": "apistos",
+"c": "adjetivo",
+"p": "incrédulo, infiel, que não crê"
+},
+"G575": {
+"x": "apo",
+"c": "preposição",
+"p": "de, desde, a partir de, longe de (com genitivo)"
+},
+"G591": {
+"x": "apodidomi",
+"c": "verbo",
+"p": "devolver, pagar, entregar, retribuir, vender"
+},
+"G599": {
+"x": "apothnesko",
+"c": "verbo",
+"p": "morrer, perecer"
+},
+"G604": {
+"x": "apokatallasso",
+"c": "verbo",
+"p": "reconciliar plenamente, restaurar a paz",
+"u": "Cl 1:20-22"
+},
+"G611": {
+"x": "apokrinomai",
+"c": "verbo",
+"p": "responder, replicar"
+},
+"G615": {
+"x": "apokteino",
+"c": "verbo",
+"p": "matar, assassinar"
+},
+"G622": {
+"x": "apollymi",
+"c": "verbo",
+"p": "destruir, perder, perecer, arruinar"
+},
+"G629": {
+"x": "apolytrosis",
+"c": "substantivo feminino",
+"p": "redenção, resgate mediante preço; libertação em Cristo",
+"u": "Ef 1:7; Rm 3:24"
+},
+"G630": {
+"x": "apolyo",
+"c": "verbo",
+"p": "soltar, libertar, despedir, perdoar/divorciar conforme o contexto"
+},
+"G649": {
+"x": "apostello",
+"c": "verbo",
+"p": "enviar, despachar com missão e autoridade",
+"u": "Jo 20:21"
+},
+"G652": {
+"x": "apostolos",
+"c": "substantivo masculino",
+"p": "apóstolo, enviado comissionado; os Doze e Paulo de modo especial",
+"u": "Mt 10:2; Gl 1:1"
+},
+"G680": {
+"x": "haptomai",
+"c": "verbo",
+"p": "tocar, agarrar, apegar-se"
+},
+"G686": {
+"x": "ara",
+"c": "conjunção",
+"p": "logo, então, portanto, porventura"
+},
+"G720": {
+"x": "arneomai",
+"c": "verbo",
+"p": "negar, recusar, renegar"
+},
+"G737": {
+"x": "arti",
+"c": "advérbio",
+"p": "agora, neste instante, há pouco"
+},
+"G740": {
+"x": "artos",
+"c": "substantivo masculino",
+"p": "pão, alimento; pão da vida como título de Jesus",
+"u": "Jo 6:35"
+},
+"G746": {
+"x": "arche",
+"c": "substantivo feminino",
+"p": "princípio, origem; autoridade, governante, principado",
+"u": "Jo 1:1; Cl 1:18"
+},
+"G749": {
+"x": "archiereus",
+"c": "substantivo masculino",
+"p": "sumo sacerdote, chefe dos sacerdotes"
+},
+"G756": {
+"x": "archomai",
+"c": "verbo",
+"p": "começar, iniciar (na voz média)"
+},
+"G758": {
+"x": "archon",
+"c": "substantivo masculino",
+"p": "governante, chefe, autoridade, príncipe"
+},
+"G763": {
+"x": "asebeia",
+"c": "substantivo feminino",
+"p": "impiedade, falta de reverência a Deus",
+"u": "Rm 1:18; Tt 2:12"
+},
+"G765": {
+"x": "asebes",
+"c": "adjetivo",
+"p": "ímpio, irreverente para com Deus"
+},
+"G770": {
+"x": "astheneo",
+"c": "verbo",
+"p": "estar fraco/doente, ser débil"
+},
+"G782": {
+"x": "aspazomai",
+"c": "verbo",
+"p": "saudar, cumprimentar, abraçar"
+},
+"G846": {
+"x": "autos",
+"c": "pronome",
+"p": "ele, ela, isso; o mesmo, ele próprio"
+},
+"G859": {
+"x": "aphesis",
+"c": "substantivo feminino",
+"p": "perdão, remissão, libertação; perdão dos pecados",
+"u": "Ef 1:7; Lc 4:18"
+},
+"G863": {
+"x": "aphiemi",
+"c": "verbo",
+"p": "deixar, permitir, enviar embora; perdoar (dívidas e pecados)",
+"u": "Mt 6:12; 1Jo 1:9"
+},
+"G891": {
+"x": "achri",
+"c": "preposição",
+"p": "até, até que, até o ponto de"
+},
+"G906": {
+"x": "ballo",
+"c": "verbo",
+"p": "lançar, jogar, colocar, derramar"
+},
+"G907": {
+"x": "baptizo",
+"c": "verbo",
+"p": "batizar, mergulhar, imergir; batismo em água e, figuradamente, ser imerso em algo",
+"u": "Mt 28:19; Rm 6:3-4"
+},
+"G908": {
+"x": "baptisma",
+"c": "substantivo neutro",
+"p": "batismo; imersão, o batismo cristão",
+"u": "Rm 6:4; Ef 4:5"
+},
+"G932": {
+"x": "basileia",
+"c": "substantivo feminino",
+"p": "reino, reinado, domínio; o reino de Deus anunciado por Jesus",
+"u": "Mt 6:33; Mc 1:15"
+},
+"G935": {
+"x": "basileus",
+"c": "substantivo masculino",
+"p": "rei, soberano"
+},
+"G975": {
+"x": "biblion",
+"c": "substantivo neutro",
+"p": "livro, rolo, documento; livro da vida"
+},
+"G987": {
+"x": "blasphemeo",
+"c": "verbo",
+"p": "blasfemar, difamar, falar mal de Deus ou de pessoas"
+},
+"G991": {
+"x": "blepo",
+"c": "verbo",
+"p": "ver, olhar, perceber, cuidar"
+},
+"G1014": {
+"x": "boulomai",
+"c": "verbo",
+"p": "querer, desejar, decidir, planejar"
+},
+"G1056": {
+"x": "Galilaia",
+"c": "nome próprio",
+"p": "Galileia, região norte de Israel onde Jesus ministrou"
+},
+"G1063": {
+"x": "gar",
+"c": "conjunção",
+"p": "pois, porque, com efeito; explica o que foi dito"
+},
+"G1074": {
+"x": "genea",
+"c": "substantivo feminino",
+"p": "geração, linhagem, época de uma geração"
+},
+"G1080": {
+"x": "gennao",
+"c": "verbo",
+"p": "gerar, dar à luz, nascer (na passiva); nascer de novo",
+"u": "Jo 3:3-5"
+},
+"G1093": {
+"x": "ge",
+"c": "substantivo feminino",
+"p": "terra, solo, país, região"
+},
+"G1096": {
+"x": "ginomai",
+"c": "verbo",
+"p": "tornar-se, acontecer, vir a ser, nascer"
+},
+"G1097": {
+"x": "ginosko",
+"c": "verbo",
+"p": "conhecer, saber por experiência, reconhecer, entender",
+"u": "Jo 17:3"
+},
+"G1100": {
+"x": "glossa",
+"c": "substantivo feminino",
+"p": "língua (órgão e idioma); línguas como dom do Espírito",
+"u": "At 2:4; 1Co 14"
+},
+"G1122": {
+"x": "grammateus",
+"c": "substantivo masculino",
+"p": "escriba, mestre da Lei, secretário"
+},
+"G1124": {
+"x": "graphe",
+"c": "substantivo feminino",
+"p": "Escritura, escrito sagrado; também passagem da Escritura",
+"u": "2Tm 3:16; Jo 10:35"
+},
+"G1125": {
+"x": "grapho",
+"c": "verbo",
+"p": "escrever, registrar"
+},
+"G1135": {
+"x": "gyne",
+"c": "substantivo feminino",
+"p": "mulher, esposa"
+},
+"G1138": {
+"x": "David",
+"c": "nome próprio",
+"p": "Davi, rei de Israel, ancestral do Messias",
+"u": "1Sm 16; Mt 1:1"
+},
+"G1140": {
+"x": "daimonion",
+"c": "substantivo neutro",
+"p": "demônio, espírito maligno"
+},
+"G1161": {
+"x": "de",
+"c": "conjunção",
+"p": "mas, porém, e, ora; marca contraste ou continuação"
+},
+"G1163": {
+"x": "dei",
+"c": "verbo",
+"p": "é necessário, deve-se, convém; necessidade moral ou do plano de Deus"
+},
+"G1166": {
+"x": "deiknymi",
+"c": "verbo",
+"p": "mostrar, indicar, demonstrar"
+},
+"G1188": {
+"x": "dexios",
+"c": "adjetivo",
+"p": "direito, da direita; a mão direita de Deus, lugar de honra e poder"
+},
+"G1208": {
+"x": "deuteros",
+"c": "adjetivo",
+"p": "segundo"
+},
+"G1209": {
+"x": "dechomai",
+"c": "verbo",
+"p": "receber, acolher, aceitar"
+},
+"G1210": {
+"x": "deo",
+"c": "verbo",
+"p": "amarrar, prender, ligar; obrigar"
+},
+"G1223": {
+"x": "dia",
+"c": "preposição",
+"p": "através de, por meio de; por causa de (com acusativo)"
+},
+"G1228": {
+"x": "diabolos",
+"c": "adjetivo",
+"p": "caluniador; o Diabo, Satanás, acusador",
+"u": "Mt 4:1; Ap 12:9"
+},
+"G1242": {
+"x": "diatheke",
+"c": "substantivo feminino",
+"p": "aliança, pacto, testamento; a nova aliança no sangue de Cristo",
+"u": "Lc 22:20; Hb 8:6"
+},
+"G1247": {
+"x": "diakoneo",
+"c": "verbo",
+"p": "servir, ministrar, atender às necessidades",
+"u": "Mc 10:45"
+},
+"G1248": {
+"x": "diakonia",
+"c": "substantivo feminino",
+"p": "serviço, ministério, assistência; ministério da palavra e aos necessitados",
+"u": "At 6:4; 2Co 5:18"
+},
+"G1249": {
+"x": "diakonos",
+"c": "substantivo masculino",
+"p": "servo, ministro, diácono; quem serve à igreja e às pessoas",
+"u": "Fp 1:1; 1Tm 3:8"
+},
+"G1320": {
+"x": "didaskalos",
+"c": "substantivo masculino",
+"p": "mestre, professor, ensinador; título de Jesus",
+"u": "Jo 13:13"
+},
+"G1321": {
+"x": "didasko",
+"c": "verbo",
+"p": "ensinar, instruir"
+},
+"G1325": {
+"x": "didomi",
+"c": "verbo",
+"p": "dar, entregar, conceder, permitir"
+},
+"G1330": {
+"x": "dierchomai",
+"c": "verbo",
+"p": "atravessar, passar por, percorrer"
+},
+"G1342": {
+"x": "dikaios",
+"c": "adjetivo",
+"p": "justo, reto, íntegro; o Justo como título de Cristo",
+"u": "1Jo 2:1; Rm 1:17"
+},
+"G1343": {
+"x": "dikaiosyne",
+"c": "substantivo feminino",
+"p": "justiça, retidão; a justiça de Deus e a condição justa diante dele pela fé",
+"u": "Rm 3:21-22; Mt 6:33"
+},
+"G1344": {
+"x": "dikaioo",
+"c": "verbo",
+"p": "justificar, declarar justo, vindicar; justificação pela fé",
+"u": "Rm 5:1; Gl 2:16"
+},
+"G1347": {
+"x": "dikaiosis",
+"c": "substantivo feminino",
+"p": "justificação, ato de declarar justo",
+"u": "Rm 4:25; Rm 5:18"
+},
+"G1352": {
+"x": "dio",
+"c": "conjunção",
+"p": "por isso, portanto, por essa razão"
+},
+"G1377": {
+"x": "dioko",
+"c": "verbo",
+"p": "perseguir, correr atrás, buscar com empenho"
+},
+"G1380": {
+"x": "dokeo",
+"c": "verbo",
+"p": "pensar, parecer, supor, reputar"
+},
+"G1391": {
+"x": "doxa",
+"c": "substantivo feminino",
+"p": "glória, esplendor, honra, reputação; a glória de Deus manifestada",
+"u": "Jo 1:14; Rm 3:23"
+},
+"G1392": {
+"x": "doxazo",
+"c": "verbo",
+"p": "glorificar, honrar, exaltar",
+"u": "Jo 17:1; 1Co 10:31"
+},
+"G1401": {
+"x": "doulos",
+"c": "substantivo masculino",
+"p": "servo, escravo; quem pertence a um senhor e o serve",
+"u": "Rm 1:1; Fp 2:7"
+},
+"G1410": {
+"x": "dynamai",
+"c": "verbo",
+"p": "poder, ser capaz, ter condições"
+},
+"G1411": {
+"x": "dynamis",
+"c": "substantivo feminino",
+"p": "poder, força, capacidade; também milagre, ato de poder",
+"u": "At 1:8; Rm 1:16"
+},
+"G1415": {
+"x": "dynatos",
+"c": "adjetivo",
+"p": "poderoso, capaz, possível"
+},
+"G1417": {
+"x": "dyo",
+"c": "numeral",
+"p": "dois"
+},
+"G1427": {
+"x": "dodeka",
+"c": "numeral",
+"p": "doze; os Doze apóstolos"
+},
+"G1437": {
+"x": "ean",
+"c": "conjunção",
+"p": "se, caso; com subjuntivo, condição eventual"
+},
+"G1438": {
+"x": "heautou",
+"c": "pronome",
+"p": "de si mesmo, a si mesmo; pronome reflexivo"
+},
+"G1448": {
+"x": "engizo",
+"c": "verbo",
+"p": "aproximar-se, chegar perto, estar próximo"
+},
+"G1453": {
+"x": "egeiro",
+"c": "verbo",
+"p": "levantar, erguer, ressuscitar, despertar",
+"u": "1Co 15:4"
+},
+"G1466": {
+"x": "enkrateia",
+"c": "substantivo feminino",
+"p": "domínio próprio, temperança, autocontrole",
+"u": "Gl 5:23; 2Pe 1:6"
+},
+"G1473": {
+"x": "ego",
+"c": "pronome",
+"p": "eu"
+},
+"G1484": {
+"x": "ethnos",
+"c": "substantivo neutro",
+"p": "nação, povo; no plural, os gentios, as nações"
+},
+"G1487": {
+"x": "ei",
+"c": "conjunção",
+"p": "se; também em perguntas indiretas"
+},
+"G1492": {
+"x": "eido",
+"c": "verbo",
+"p": "saber, conhecer (forma oida); ver"
+},
+"G1510": {
+"x": "eimi",
+"c": "verbo",
+"p": "ser, estar, existir; em Jo 8:58 Jesus diz 'eu sou' (ego eimi)",
+"u": "Jo 8:58"
+},
+"G1515": {
+"x": "eirene",
+"c": "substantivo feminino",
+"p": "paz, harmonia, bem-estar; reconciliação com Deus e entre pessoas",
+"u": "Jo 14:27; Rm 5:1"
+},
+"G1519": {
+"x": "eis",
+"c": "preposição",
+"p": "para dentro de, para, até, em direção a (com acusativo)"
+},
+"G1520": {
+"x": "heis",
+"c": "numeral",
+"p": "um, uma; único"
+},
+"G1525": {
+"x": "eiserchomai",
+"c": "verbo",
+"p": "entrar, ingressar"
+},
+"G1535": {
+"x": "eite",
+"c": "conjunção",
+"p": "se, quer...quer, seja...seja"
+},
+"G1537": {
+"x": "ek",
+"c": "preposição",
+"p": "de dentro de, a partir de, dentre (com genitivo)"
+},
+"G1538": {
+"x": "hekastos",
+"c": "pronome",
+"p": "cada um, cada qual"
+},
+"G1544": {
+"x": "ekballo",
+"c": "verbo",
+"p": "expulsar, lançar fora, mandar sair"
+},
+"G1563": {
+"x": "ekei",
+"c": "advérbio",
+"p": "ali, lá"
+},
+"G1565": {
+"x": "ekeinos",
+"c": "pronome",
+"p": "aquele, aquela, aquilo; ele"
+},
+"G1577": {
+"x": "ekklesia",
+"c": "substantivo feminino",
+"p": "igreja, assembleia; a comunidade dos chamados por Deus em Cristo, local e universal",
+"u": "Mt 16:18; At 2:47"
+},
+"G1607": {
+"x": "ekporeuomai",
+"c": "verbo",
+"p": "sair, proceder, emanar"
+},
+"G1653": {
+"x": "eleeo",
+"c": "verbo",
+"p": "ter misericórdia, compadecer-se, mostrar compaixão"
+},
+"G1656": {
+"x": "eleos",
+"c": "substantivo neutro",
+"p": "misericórdia, compaixão, bondade para com o necessitado",
+"u": "Mt 9:13; Tt 3:5"
+},
+"G1680": {
+"x": "elpis",
+"c": "substantivo feminino",
+"p": "esperança; expectativa confiante nas promessas de Deus",
+"u": "Rm 8:24-25; Hb 6:19"
+},
+"G1683": {
+"x": "emautou",
+"c": "pronome",
+"p": "de mim mesmo; reflexivo de primeira pessoa"
+},
+"G1699": {
+"x": "emos",
+"c": "pronome",
+"p": "meu, minha; possessivo"
+},
+"G1715": {
+"x": "emprosthen",
+"c": "advérbio",
+"p": "diante, na frente de, antes"
+},
+"G1722": {
+"x": "en",
+"c": "preposição",
+"p": "em, dentro de, entre, por meio de (com dativo)"
+},
+"G1785": {
+"x": "entole",
+"c": "substantivo feminino",
+"p": "mandamento, ordem, preceito"
+},
+"G1799": {
+"x": "enopion",
+"c": "preposição",
+"p": "diante de, na presença de, aos olhos de"
+},
+"G1831": {
+"x": "exerchomai",
+"c": "verbo",
+"p": "sair, partir, proceder"
+},
+"G1832": {
+"x": "exesti",
+"c": "verbo",
+"p": "é lícito, é permitido"
+},
+"G1849": {
+"x": "exousia",
+"c": "substantivo feminino",
+"p": "autoridade, direito, poder delegado, jurisdição",
+"u": "Mt 28:18; Rm 13:1"
+},
+"G1854": {
+"x": "exo",
+"c": "advérbio",
+"p": "fora, para fora, exterior"
+},
+"G1860": {
+"x": "epangelia",
+"c": "substantivo feminino",
+"p": "promessa, anúncio prometido; as promessas de Deus",
+"u": "2Pe 1:4; Gl 3:16"
+},
+"G1905": {
+"x": "eperotao",
+"c": "verbo",
+"p": "perguntar, interrogar, pedir"
+},
+"G1909": {
+"x": "epi",
+"c": "preposição",
+"p": "sobre, em cima de, junto a, por causa de; sentido conforme o caso"
+},
+"G1921": {
+"x": "epiginosko",
+"c": "verbo",
+"p": "conhecer bem, reconhecer, perceber plenamente"
+},
+"G1939": {
+"x": "epithymia",
+"c": "substantivo feminino",
+"p": "desejo, cobiça, anseio; desejo desordenado ou desejo bom conforme o contexto",
+"u": "Tg 1:14-15; Fp 1:23"
+},
+"G1985": {
+"x": "episkopos",
+"c": "substantivo masculino",
+"p": "bispo, superintendente, supervisor; pastor que zela pelo rebanho",
+"u": "At 20:28; 1Tm 3:1"
+},
+"G1994": {
+"x": "epistrepho",
+"c": "verbo",
+"p": "voltar, converter-se, retornar, virar-se para Deus",
+"u": "At 3:19; 1Ts 1:9"
+},
+"G2007": {
+"x": "epitithemi",
+"c": "verbo",
+"p": "colocar sobre, impor (as mãos), acrescentar"
+},
+"G2033": {
+"x": "hepta",
+"c": "numeral",
+"p": "sete"
+},
+"G2038": {
+"x": "ergazomai",
+"c": "verbo",
+"p": "trabalhar, operar, praticar, produzir"
+},
+"G2039": {
+"x": "ergates",
+"c": "substantivo masculino",
+"p": "trabalhador, obreiro, lavrador"
+},
+"G2041": {
+"x": "ergon",
+"c": "substantivo neutro",
+"p": "obra, trabalho, ação, feito",
+"u": "Ef 2:10; Tg 2:26"
+},
+"G2046": {
+"x": "ereo",
+"c": "verbo",
+"p": "dizer, falar (futuro de lego)"
+},
+"G2048": {
+"x": "eremos",
+"c": "adjetivo",
+"p": "deserto, solitário, desabitado; também substantivo, o deserto"
+},
+"G2054": {
+"x": "eris",
+"c": "substantivo feminino",
+"p": "contenda, discórdia, rivalidade"
+},
+"G2064": {
+"x": "erchomai",
+"c": "verbo",
+"p": "vir, chegar, ir"
+},
+"G2065": {
+"x": "erotao",
+"c": "verbo",
+"p": "perguntar, pedir, rogar"
+},
+"G2068": {
+"x": "esthio",
+"c": "verbo",
+"p": "comer, consumir"
+},
+"G2078": {
+"x": "eschatos",
+"c": "adjetivo",
+"p": "último, final; os últimos dias e o fim",
+"u": "Jo 6:40; 2Tm 3:1"
+},
+"G2087": {
+"x": "heteros",
+"c": "adjetivo",
+"p": "outro, diferente (de outra espécie)"
+},
+"G2089": {
+"x": "eti",
+"c": "advérbio",
+"p": "ainda, além disso, mais"
+},
+"G2090": {
+"x": "hetoimazo",
+"c": "verbo",
+"p": "preparar, aprontar, deixar pronto"
+},
+"G2094": {
+"x": "etos",
+"c": "substantivo neutro",
+"p": "ano"
+},
+"G2097": {
+"x": "euangelizo",
+"c": "verbo",
+"p": "anunciar boas novas, evangelizar, pregar o evangelho",
+"u": "Lc 4:18; At 8:4"
+},
+"G2098": {
+"x": "euangelion",
+"c": "substantivo neutro",
+"p": "evangelho, boas novas; a mensagem da salvação em Cristo",
+"u": "Rm 1:16; Mc 1:1"
+},
+"G2112": {
+"x": "eutheos",
+"c": "advérbio",
+"p": "imediatamente, logo"
+},
+"G2127": {
+"x": "eulogeo",
+"c": "verbo",
+"p": "abençoar, louvar, falar bem de"
+},
+"G2147": {
+"x": "heurisko",
+"c": "verbo",
+"p": "achar, encontrar, descobrir, obter"
+},
+"G2168": {
+"x": "eucharisteo",
+"c": "verbo",
+"p": "dar graças, agradecer"
+},
+"G2190": {
+"x": "echthros",
+"c": "adjetivo",
+"p": "inimigo, hostil; também substantivo, inimigo"
+},
+"G2192": {
+"x": "echo",
+"c": "verbo",
+"p": "ter, possuir, segurar, estar (com advérbio)"
+},
+"G2193": {
+"x": "heos",
+"c": "preposição",
+"p": "até, até que, enquanto"
+},
+"G2198": {
+"x": "zao",
+"c": "verbo",
+"p": "viver, estar vivo, viver de certo modo"
+},
+"G2212": {
+"x": "zeteo",
+"c": "verbo",
+"p": "buscar, procurar, tentar, desejar"
+},
+"G2222": {
+"x": "zoe",
+"c": "substantivo feminino",
+"p": "vida; vida eterna como dom de Deus em Cristo, além da vida biológica",
+"u": "Jo 10:10; Jo 17:3"
+},
+"G2228": {
+"x": "e",
+"c": "conjunção",
+"p": "ou, do que (em comparação)"
+},
+"G2235": {
+"x": "ede",
+"c": "advérbio",
+"p": "já, agora mesmo"
+},
+"G2246": {
+"x": "helios",
+"c": "substantivo masculino",
+"p": "sol"
+},
+"G2249": {
+"x": "hemeis",
+"c": "pronome",
+"p": "nós"
+},
+"G2250": {
+"x": "hemera",
+"c": "substantivo feminino",
+"p": "dia; também tempo, época"
+},
+"G2281": {
+"x": "thalassa",
+"c": "substantivo feminino",
+"p": "mar"
+},
+"G2288": {
+"x": "thanatos",
+"c": "substantivo masculino",
+"p": "morte; morte física e separação espiritual de Deus",
+"u": "Rm 6:23; 1Co 15:55"
+},
+"G2296": {
+"x": "thaumazo",
+"c": "verbo",
+"p": "admirar-se, maravilhar-se, espantar-se"
+},
+"G2307": {
+"x": "thelema",
+"c": "substantivo neutro",
+"p": "vontade, desejo, propósito; a vontade de Deus",
+"u": "Mt 6:10; Rm 12:2"
+},
+"G2309": {
+"x": "thelo",
+"c": "verbo",
+"p": "querer, desejar, ter vontade"
+},
+"G2316": {
+"x": "theos",
+"c": "substantivo masculino",
+"p": "Deus; também deus/deuses conforme o contexto. No NT, o Deus único, Pai de Jesus Cristo",
+"u": "Jo 1:1; Rm 1:7"
+},
+"G2323": {
+"x": "therapeuo",
+"c": "verbo",
+"p": "curar, tratar, cuidar; também servir"
+},
+"G2326": {
+"x": "therismos",
+"c": "substantivo masculino",
+"p": "colheita, ceifa; colheita espiritual e juízo final",
+"u": "Mt 9:37; Jo 4:35"
+},
+"G2334": {
+"x": "theoreo",
+"c": "verbo",
+"p": "observar, contemplar, ver, perceber"
+},
+"G2342": {
+"x": "therion",
+"c": "substantivo neutro",
+"p": "fera, animal selvagem; a Besta no Apocalipse"
+},
+"G2347": {
+"x": "thlipsis",
+"c": "substantivo feminino",
+"p": "tribulação, aflição, aperto, perseguição",
+"u": "Jo 16:33; Rm 5:3"
+},
+"G2362": {
+"x": "thronos",
+"c": "substantivo masculino",
+"p": "trono, assento de autoridade"
+},
+"G2372": {
+"x": "thymos",
+"c": "substantivo masculino",
+"p": "ira, furor, indignação explosiva"
+},
+"G2374": {
+"x": "thyra",
+"c": "substantivo feminino",
+"p": "porta, entrada; Jesus é a porta",
+"u": "Jo 10:9"
+},
+"G2379": {
+"x": "thysia",
+"c": "substantivo feminino",
+"p": "sacrifício, oferta; o sacrifício de Cristo e a oferta viva do crente",
+"u": "Ef 5:2; Rm 12:1"
+},
+"G2385": {
+"x": "Iakobos",
+"c": "nome próprio",
+"p": "Tiago; nome de apóstolos e do irmão do Senhor"
+},
+"G2398": {
+"x": "idios",
+"c": "adjetivo",
+"p": "próprio, particular, seu"
+},
+"G2409": {
+"x": "hiereus",
+"c": "substantivo masculino",
+"p": "sacerdote; Cristo sumo sacerdote e o sacerdócio dos crentes",
+"u": "Hb 7:17; 1Pe 2:9"
+},
+"G2411": {
+"x": "hieron",
+"c": "substantivo neutro",
+"p": "templo, recinto sagrado (área do templo)"
+},
+"G2419": {
+"x": "Hierousalem",
+"c": "nome próprio",
+"p": "Jerusalém (forma hebraizante do nome)"
+},
+"G2424": {
+"x": "Iesous",
+"c": "nome próprio",
+"p": "Jesus; forma grega de Josué (Yeshua), 'o Senhor salva'. O Filho de Deus encarnado, Salvador e Senhor",
+"u": "Mt 1:21; Fp 2:10-11"
+},
+"G2425": {
+"x": "hikanos",
+"c": "adjetivo",
+"p": "suficiente, bastante, capaz, digno"
+},
+"G2433": {
+"x": "hilasterion",
+"c": "substantivo neutro",
+"p": "propiciatório, tampa da arca; meio de expiação em Cristo",
+"u": "Rm 3:25; Hb 9:5"
+},
+"G2434": {
+"x": "hilasmos",
+"c": "substantivo masculino",
+"p": "propiciação, expiação; Cristo como propiciação pelos pecados",
+"u": "1Jo 2:2; 1Jo 4:10"
+},
+"G2440": {
+"x": "himation",
+"c": "substantivo neutro",
+"p": "roupa, manto, vestimenta"
+},
+"G2443": {
+"x": "hina",
+"c": "conjunção",
+"p": "para que, a fim de que; indica propósito"
+},
+"G2453": {
+"x": "Ioudaios",
+"c": "adjetivo",
+"p": "judeu, judaico; também substantivo, um judeu"
+},
+"G2474": {
+"x": "Israel",
+"c": "nome próprio",
+"p": "Israel; Jacó, o povo da aliança e a nação"
+},
+"G2476": {
+"x": "histémi",
+"c": "verbo",
+"p": "ficar de pé, estar firme, colocar, estabelecer"
+},
+"G2491": {
+"x": "Ioannes",
+"c": "nome próprio",
+"p": "João; nome do Batista, do apóstolo e de outros no NT",
+"u": "Jo 1:6; Ap 1:9"
+},
+"G2504": {
+"x": "kago",
+"c": "pronome",
+"p": "e eu, eu também (kai + ego)"
+},
+"G2521": {
+"x": "kathemai",
+"c": "verbo",
+"p": "estar sentado, morar, permanecer"
+},
+"G2523": {
+"x": "kathizo",
+"c": "verbo",
+"p": "sentar, fazer sentar, estabelecer-se"
+},
+"G2531": {
+"x": "kathos",
+"c": "advérbio",
+"p": "assim como, conforme, na medida em que"
+},
+"G2532": {
+"x": "kai",
+"c": "conjunção",
+"p": "e, também, até; liga palavras e orações"
+},
+"G2537": {
+"x": "kainos",
+"c": "adjetivo",
+"p": "novo em qualidade, renovado; nova criação, nova aliança",
+"u": "2Co 5:17; Hb 8:13"
+},
+"G2540": {
+"x": "kairos",
+"c": "substantivo masculino",
+"p": "tempo oportuno, ocasião, época determinada; diferente de chronos, duração",
+"u": "Mc 1:15; Ef 5:16"
+},
+"G2549": {
+"x": "kakia",
+"c": "substantivo feminino",
+"p": "malícia, maldade, depravação"
+},
+"G2556": {
+"x": "kakos",
+"c": "adjetivo",
+"p": "mau, ruim, prejudicial; o mal"
+},
+"G2564": {
+"x": "kaleo",
+"c": "verbo",
+"p": "chamar, convidar, dar nome, convocar",
+"u": "Rm 8:30"
+},
+"G2570": {
+"x": "kalos",
+"c": "adjetivo",
+"p": "bom, belo, nobre, adequado"
+},
+"G2573": {
+"x": "kalos",
+"c": "advérbio",
+"p": "bem, corretamente, de modo belo/adequado"
+},
+"G2588": {
+"x": "kardia",
+"c": "substantivo feminino",
+"p": "coração; centro interior da pessoa: mente, vontade e afetos",
+"u": "Mt 5:8; Rm 10:10"
+},
+"G2590": {
+"x": "karpos",
+"c": "substantivo masculino",
+"p": "fruto, resultado, produto; fruto do Espírito",
+"u": "Gl 5:22-23; Jo 15:8"
+},
+"G2596": {
+"x": "kata",
+"c": "preposição",
+"p": "para baixo, contra, segundo, conforme; sentido conforme o caso"
+},
+"G2597": {
+"x": "katabaino",
+"c": "verbo",
+"p": "descer, baixar"
+},
+"G2631": {
+"x": "katakrima",
+"c": "substantivo neutro",
+"p": "condenação, sentença condenatória",
+"u": "Rm 8:1"
+},
+"G2703": {
+"x": "katallage",
+"c": "substantivo feminino",
+"p": "reconciliação; restauração da relação com Deus por Cristo",
+"u": "2Co 5:18-19"
+},
+"G2730": {
+"x": "katoikeo",
+"c": "verbo",
+"p": "habitar, morar, residir"
+},
+"G2744": {
+"x": "kauchaomai",
+"c": "verbo",
+"p": "gloriar-se, orgulhar-se, vangloriar-se; gloriar-se no Senhor",
+"u": "1Co 1:31; Gl 6:14"
+},
+"G2776": {
+"x": "kephale",
+"c": "substantivo feminino",
+"p": "cabeça; também chefe, autoridade, origem conforme o contexto",
+"u": "Ef 5:23; Cl 1:18"
+},
+"G2784": {
+"x": "kerysso",
+"c": "verbo",
+"p": "pregar, proclamar como arauto, anunciar publicamente",
+"u": "Mc 1:14; 2Tm 4:2"
+},
+"G2799": {
+"x": "klaio",
+"c": "verbo",
+"p": "chorar, lamentar, prantear"
+},
+"G2842": {
+"x": "koinonia",
+"c": "substantivo feminino",
+"p": "comunhão, participação, parceria, partilha; comunhão com Deus e entre irmãos",
+"u": "At 2:42; 1Jo 1:3"
+},
+"G2889": {
+"x": "kosmos",
+"c": "substantivo masculino",
+"p": "mundo, ordem criada, humanidade; também o sistema humano em rebeldia contra Deus",
+"u": "Jo 3:16; 1Jo 2:15"
+},
+"G2896": {
+"x": "krazo",
+"c": "verbo",
+"p": "clamar, gritar, bradar"
+},
+"G2902": {
+"x": "krateo",
+"c": "verbo",
+"p": "segurar firme, reter, dominar, prender"
+},
+"G2919": {
+"x": "krino",
+"c": "verbo",
+"p": "julgar, decidir, condenar, considerar"
+},
+"G2920": {
+"x": "krisis",
+"c": "substantivo feminino",
+"p": "juízo, julgamento, decisão; condenação",
+"u": "Jo 5:24; Hb 9:27"
+},
+"G2962": {
+"x": "kyrios",
+"c": "substantivo masculino",
+"p": "senhor, dono, mestre; no NT, título de Jesus como Senhor e também usado para Deus",
+"u": "Fp 2:11; At 2:36"
+},
+"G2980": {
+"x": "laleo",
+"c": "verbo",
+"p": "falar, conversar, anunciar"
+},
+"G2983": {
+"x": "lambano",
+"c": "verbo",
+"p": "receber, tomar, pegar, aceitar"
+},
+"G2992": {
+"x": "laos",
+"c": "substantivo masculino",
+"p": "povo, nação; o povo de Deus"
+},
+"G3004": {
+"x": "lego",
+"c": "verbo",
+"p": "dizer, falar, declarar"
+},
+"G3037": {
+"x": "lithos",
+"c": "substantivo masculino",
+"p": "pedra; Cristo como pedra angular",
+"u": "1Pe 2:6-7"
+},
+"G3049": {
+"x": "logizomai",
+"c": "verbo",
+"p": "considerar, contar, imputar, calcular, pensar",
+"u": "Rm 4:3; Fp 4:8"
+},
+"G3056": {
+"x": "lógos",
+"c": "substantivo masculino",
+"p": "palavra, discurso, razão, conta; em João 1, o Verbo eterno, o Filho que revela o Pai",
+"u": "Jo 1:1,14; Hb 4:12"
+},
+"G3062": {
+"x": "loipos",
+"c": "adjetivo",
+"p": "restante, demais; o resto"
+},
+"G3089": {
+"x": "lyo",
+"c": "verbo",
+"p": "soltar, desatar, libertar, dissolver, anular"
+},
+"G3101": {
+"x": "mathétés",
+"c": "substantivo masculino",
+"p": "discípulo, aluno, seguidor que aprende do mestre",
+"u": "Mt 28:19; Jo 8:31"
+},
+"G3107": {
+"x": "makarios",
+"c": "adjetivo",
+"p": "bem-aventurado, feliz, abençoado",
+"u": "Mt 5:3-12"
+},
+"G3123": {
+"x": "mallon",
+"c": "advérbio",
+"p": "mais, antes, sobretudo"
+},
+"G3137": {
+"x": "Maria",
+"c": "nome próprio",
+"p": "Maria; mãe de Jesus e outras mulheres do NT"
+},
+"G3140": {
+"x": "martyreo",
+"c": "verbo",
+"p": "testemunhar, dar testemunho, atestar"
+},
+"G3141": {
+"x": "martyria",
+"c": "substantivo feminino",
+"p": "testemunho, depoimento, evidência"
+},
+"G3144": {
+"x": "martys",
+"c": "substantivo masculino",
+"p": "testemunha; quem testifica, mesmo com a própria vida",
+"u": "At 1:8; Ap 2:13"
+},
+"G3173": {
+"x": "megas",
+"c": "adjetivo",
+"p": "grande, importante, poderoso"
+},
+"G3195": {
+"x": "mello",
+"c": "verbo",
+"p": "estar para, dever, ir (futuro próximo); demorar"
+},
+"G3196": {
+"x": "melos",
+"c": "substantivo neutro",
+"p": "membro do corpo, parte"
+},
+"G3303": {
+"x": "men",
+"c": "partícula",
+"p": "de fato, por um lado; prepara contraste (men...de)"
+},
+"G3306": {
+"x": "meno",
+"c": "verbo",
+"p": "permanecer, ficar, habitar, durar",
+"u": "Jo 15:4-7"
+},
+"G3313": {
+"x": "meros",
+"c": "substantivo neutro",
+"p": "parte, porção, região, lado"
+},
+"G3319": {
+"x": "mesos",
+"c": "adjetivo",
+"p": "meio, do meio; no meio de"
+},
+"G3326": {
+"x": "meta",
+"c": "preposição",
+"p": "com, junto de (genitivo); depois de (acusativo)"
+},
+"G3340": {
+"x": "metanoeo",
+"c": "verbo",
+"p": "arrepender-se, mudar de mente e de direção, converter-se",
+"u": "Mt 4:17; At 2:38"
+},
+"G3341": {
+"x": "metanoia",
+"c": "substantivo feminino",
+"p": "arrependimento; mudança de mente e de direção, volta para Deus",
+"u": "At 2:38; 2Co 7:10"
+},
+"G3345": {
+"x": "metamorphoo",
+"c": "verbo",
+"p": "transformar, transfigurar; ser transformado pela renovação da mente",
+"u": "Rm 12:2; Mt 17:2"
+},
+"G3361": {
+"x": "me",
+"c": "partícula",
+"p": "não; negação de vontade, proibição e hipóteses"
+},
+"G3366": {
+"x": "mede",
+"c": "conjunção",
+"p": "nem, e não (com negação de vontade)"
+},
+"G3367": {
+"x": "medeis",
+"c": "pronome",
+"p": "ninguém, nenhum, nada (com negação de vontade)"
+},
+"G3383": {
+"x": "mete",
+"c": "conjunção",
+"p": "nem, e não; nem...nem"
+},
+"G3384": {
+"x": "meter",
+"c": "substantivo feminino",
+"p": "mãe"
+},
+"G3398": {
+"x": "mikros",
+"c": "adjetivo",
+"p": "pequeno, pouco, humilde"
+},
+"G3404": {
+"x": "miseo",
+"c": "verbo",
+"p": "odiar, detestar, rejeitar"
+},
+"G3419": {
+"x": "mnemeion",
+"c": "substantivo neutro",
+"p": "túmulo, sepulcro, memorial"
+},
+"G3440": {
+"x": "monon",
+"c": "advérbio",
+"p": "somente, apenas"
+},
+"G3441": {
+"x": "monos",
+"c": "adjetivo",
+"p": "único, só, sozinho"
+},
+"G3475": {
+"x": "Moses",
+"c": "nome próprio",
+"p": "Moisés, libertador e legislador de Israel",
+"u": "Êx 3; Hb 11:24"
+},
+"G3483": {
+"x": "nai",
+"c": "partícula",
+"p": "sim, certamente, de fato"
+},
+"G3485": {
+"x": "naos",
+"c": "substantivo masculino",
+"p": "santuário, templo interior; o corpo/igreja como templo de Deus",
+"u": "1Co 3:16; Jo 2:19-21"
+},
+"G3498": {
+"x": "nekros",
+"c": "adjetivo",
+"p": "morto; também substantivo, um morto, cadáver",
+"u": "Ef 2:1; 1Co 15:52"
+},
+"G3551": {
+"x": "nomos",
+"c": "substantivo masculino",
+"p": "lei, norma, instrução; a Lei de Moisés e, por extensão, o Pentateuco",
+"u": "Rm 3:20; Gl 3:24"
+},
+"G3568": {
+"x": "nyn",
+"c": "advérbio",
+"p": "agora, neste momento"
+},
+"G3571": {
+"x": "nyx",
+"c": "substantivo feminino",
+"p": "noite"
+},
+"G3588": {
+"x": "ho",
+"c": "artigo",
+"p": "o, a, os, as; artigo definido que também substantiva adjetivos e particípios"
+},
+"G3598": {
+"x": "hodos",
+"c": "substantivo feminino",
+"p": "caminho, estrada, jornada; modo de vida. Jesus é o Caminho",
+"u": "Jo 14:6; At 9:2"
+},
+"G3614": {
+"x": "oikia",
+"c": "substantivo feminino",
+"p": "casa, moradia, família"
+},
+"G3618": {
+"x": "oikodomeo",
+"c": "verbo",
+"p": "edificar, construir; edificar pessoas na fé",
+"u": "1Co 14:4; Ef 4:12"
+},
+"G3624": {
+"x": "oikos",
+"c": "substantivo masculino",
+"p": "casa, lar, família, templo"
+},
+"G3631": {
+"x": "oinos",
+"c": "substantivo masculino",
+"p": "vinho"
+},
+"G3641": {
+"x": "oligos",
+"c": "adjetivo",
+"p": "pouco, pequeno, breve; poucos"
+},
+"G3650": {
+"x": "holos",
+"c": "adjetivo",
+"p": "todo, inteiro, completo"
+},
+"G3664": {
+"x": "homoios",
+"c": "adjetivo",
+"p": "semelhante, parecido, igual"
+},
+"G3686": {
+"x": "onoma",
+"c": "substantivo neutro",
+"p": "nome; reputação, autoridade de quem o nome representa",
+"u": "At 4:12; Fp 2:9"
+},
+"G3694": {
+"x": "opiso",
+"c": "advérbio",
+"p": "atrás, depois, para trás"
+},
+"G3699": {
+"x": "hopou",
+"c": "advérbio",
+"p": "onde, no lugar em que"
+},
+"G3704": {
+"x": "hopos",
+"c": "advérbio",
+"p": "para que, a fim de que, como"
+},
+"G3708": {
+"x": "horao",
+"c": "verbo",
+"p": "ver, perceber, olhar"
+},
+"G3709": {
+"x": "orge",
+"c": "substantivo feminino",
+"p": "ira, indignação; a ira de Deus contra o pecado",
+"u": "Rm 1:18; Ef 4:26"
+},
+"G3735": {
+"x": "oros",
+"c": "substantivo neutro",
+"p": "monte, montanha"
+},
+"G3739": {
+"x": "hos",
+"c": "pronome",
+"p": "que, o qual, quem; pronome relativo"
+},
+"G3745": {
+"x": "hosos",
+"c": "pronome",
+"p": "quanto, tudo quanto, quantos"
+},
+"G3748": {
+"x": "hostis",
+"c": "pronome",
+"p": "quem quer que, qualquer que, o qual"
+},
+"G3752": {
+"x": "hotan",
+"c": "conjunção",
+"p": "quando, sempre que (com subjuntivo)"
+},
+"G3753": {
+"x": "hote",
+"c": "advérbio",
+"p": "quando, no tempo em que"
+},
+"G3754": {
+"x": "hoti",
+"c": "conjunção",
+"p": "que, porque, pois; introduz declaração ou causa"
+},
+"G3756": {
+"x": "ou",
+"c": "partícula",
+"p": "não; negação de fato (ouk/ouch antes de vogal)"
+},
+"G3759": {
+"x": "ouai",
+"c": "interjeição",
+"p": "ai!; expressão de dor e juízo"
+},
+"G3761": {
+"x": "oude",
+"c": "conjunção",
+"p": "nem, e não, também não"
+},
+"G3762": {
+"x": "oudeis",
+"c": "pronome",
+"p": "nenhum, ninguém, nada"
+},
+"G3765": {
+"x": "ouketi",
+"c": "advérbio",
+"p": "não mais, já não"
+},
+"G3767": {
+"x": "oun",
+"c": "conjunção",
+"p": "portanto, então, pois; tira conclusão ou retoma o relato"
+},
+"G3772": {
+"x": "ouranos",
+"c": "substantivo masculino",
+"p": "céu, céus; morada de Deus e firmamento"
+},
+"G3775": {
+"x": "ous",
+"c": "substantivo neutro",
+"p": "ouvido, orelha"
+},
+"G3777": {
+"x": "oute",
+"c": "conjunção",
+"p": "nem, e não; em pares, nem...nem"
+},
+"G3778": {
+"x": "houtos",
+"c": "pronome",
+"p": "este, esta, isto; esse"
+},
+"G3779": {
+"x": "houto",
+"c": "advérbio",
+"p": "assim, dessa maneira, tão"
+},
+"G3780": {
+"x": "ouchi",
+"c": "partícula",
+"p": "não, de modo nenhum; negação enfática, também em perguntas"
+},
+"G3784": {
+"x": "opheilo",
+"c": "verbo",
+"p": "dever, estar obrigado, ter dívida"
+},
+"G3788": {
+"x": "ophthalmos",
+"c": "substantivo masculino",
+"p": "olho; visão, percepção"
+},
+"G3793": {
+"x": "ochlos",
+"c": "substantivo masculino",
+"p": "multidão, povo reunido, turba"
+},
+"G3813": {
+"x": "paidion",
+"c": "substantivo neutro",
+"p": "criancinha, menino pequeno"
+},
+"G3825": {
+"x": "palin",
+"c": "advérbio",
+"p": "de novo, outra vez, por outro lado"
+},
+"G3842": {
+"x": "pantote",
+"c": "advérbio",
+"p": "sempre, em todo tempo"
+},
+"G3844": {
+"x": "para",
+"c": "preposição",
+"p": "de junto de, ao lado de, junto a; sentido conforme o caso"
+},
+"G3850": {
+"x": "parabole",
+"c": "substantivo feminino",
+"p": "parábola, comparação, provérbio; ensino por ilustração",
+"u": "Mt 13"
+},
+"G3854": {
+"x": "paraginomai",
+"c": "verbo",
+"p": "chegar, apresentar-se, vir a estar presente"
+},
+"G3860": {
+"x": "paradidomi",
+"c": "verbo",
+"p": "entregar, transmitir, trair, confiar"
+},
+"G3870": {
+"x": "parakaleo",
+"c": "verbo",
+"p": "exortar, encorajar, consolar, rogar, chamar para junto",
+"u": "2Co 1:4; Rm 12:1"
+},
+"G3880": {
+"x": "paralambano",
+"c": "verbo",
+"p": "receber junto, tomar consigo, acolher, herdar por transmissão"
+},
+"G3936": {
+"x": "paristemi",
+"c": "verbo",
+"p": "apresentar, colocar ao lado, estar presente, oferecer"
+},
+"G3956": {
+"x": "pas",
+"c": "adjetivo",
+"p": "todo, cada, qualquer; no plural, todos"
+},
+"G3958": {
+"x": "pascho",
+"c": "verbo",
+"p": "sofrer, padecer, experimentar"
+},
+"G3962": {
+"x": "pater",
+"c": "substantivo masculino",
+"p": "pai; Deus como Pai, e pai humano ou ancestral",
+"u": "Mt 6:9; Jo 14:6"
+},
+"G3972": {
+"x": "Paulos",
+"c": "nome próprio",
+"p": "Paulo, apóstolo dos gentios, autor de várias cartas do NT",
+"u": "At 9:15; Rm 1:1"
+},
+"G3982": {
+"x": "peitho",
+"c": "verbo",
+"p": "persuadir, convencer; confiar, obedecer (médio/passivo)"
+},
+"G3985": {
+"x": "peirazo",
+"c": "verbo",
+"p": "tentar, provar, testar, pôr à prova",
+"u": "Mt 4:1; Tg 1:13"
+},
+"G3992": {
+"x": "pempo",
+"c": "verbo",
+"p": "enviar, mandar"
+},
+"G4002": {
+"x": "pente",
+"c": "numeral",
+"p": "cinco"
+},
+"G4012": {
+"x": "peri",
+"c": "preposição",
+"p": "acerca de, a respeito de; ao redor de"
+},
+"G4043": {
+"x": "peripateo",
+"c": "verbo",
+"p": "andar, caminhar, viver/conduzir-se de certo modo",
+"u": "Ef 5:2; 1Jo 1:7"
+},
+"G4052": {
+"x": "perisseuo",
+"c": "verbo",
+"p": "abundar, sobrar, exceder, transbordar"
+},
+"G4061": {
+"x": "peritome",
+"c": "substantivo feminino",
+"p": "circuncisão; também os circuncisos, os judeus",
+"u": "Rm 2:28-29"
+},
+"G4074": {
+"x": "Petros",
+"c": "nome próprio",
+"p": "Pedro, apóstolo de Jesus, antes chamado Simão",
+"u": "Mt 16:18; Jo 21:15"
+},
+"G4095": {
+"x": "pino",
+"c": "verbo",
+"p": "beber"
+},
+"G4098": {
+"x": "pipto",
+"c": "verbo",
+"p": "cair, tombar, prostrar-se"
+},
+"G4100": {
+"x": "pisteuo",
+"c": "verbo",
+"p": "crer, confiar, entregar-se em fé; também confiar algo a alguém",
+"u": "Jo 3:16; At 16:31"
+},
+"G4102": {
+"x": "pistis",
+"c": "substantivo feminino",
+"p": "fé, confiança, fidelidade; confiança em Deus e em Cristo que responde à graça",
+"u": "Hb 11:1; Ef 2:8"
+},
+"G4103": {
+"x": "pistos",
+"c": "adjetivo",
+"p": "fiel, digno de confiança; também crente, que crê",
+"u": "1Co 4:2; Ap 2:10"
+},
+"G4105": {
+"x": "planao",
+"c": "verbo",
+"p": "enganar, desviar, fazer errar; ser enganado/errar"
+},
+"G4119": {
+"x": "pleion",
+"c": "adjetivo",
+"p": "mais, maior em quantidade; no plural, a maioria"
+},
+"G4128": {
+"x": "plethos",
+"c": "substantivo neutro",
+"p": "multidão, grande número, plenitude"
+},
+"G4137": {
+"x": "pleroo",
+"c": "verbo",
+"p": "encher, cumprir, completar, realizar"
+},
+"G4143": {
+"x": "ploion",
+"c": "substantivo neutro",
+"p": "barco, navio"
+},
+"G4151": {
+"x": "pneuma",
+"c": "substantivo neutro",
+"p": "espírito, vento, sopro, fôlego; o Espírito Santo, terceira pessoa da Trindade, e o espírito humano",
+"u": "Jo 3:8; At 2:4; Rm 8:16"
+},
+"G4152": {
+"x": "pneumatikos",
+"c": "adjetivo",
+"p": "espiritual; relativo ao Espírito Santo ou à vida espiritual",
+"u": "1Co 2:14; Gl 6:1"
+},
+"G4160": {
+"x": "poieo",
+"c": "verbo",
+"p": "fazer, produzir, agir, cumprir"
+},
+"G4166": {
+"x": "poimen",
+"c": "substantivo masculino",
+"p": "pastor de ovelhas; Jesus, o Bom Pastor, e pastores da igreja",
+"u": "Jo 10:11; Ef 4:11"
+},
+"G4169": {
+"x": "poios",
+"c": "pronome",
+"p": "qual? que tipo de?"
+},
+"G4172": {
+"x": "polis",
+"c": "substantivo feminino",
+"p": "cidade"
+},
+"G4183": {
+"x": "polys",
+"c": "adjetivo",
+"p": "muito, muitos, grande em quantidade"
+},
+"G4189": {
+"x": "poneria",
+"c": "substantivo feminino",
+"p": "maldade, perversidade, malignidade"
+},
+"G4190": {
+"x": "poneros",
+"c": "adjetivo",
+"p": "mau, maligno, perverso; o Maligno, Satanás"
+},
+"G4198": {
+"x": "poreuomai",
+"c": "verbo",
+"p": "ir, viajar, seguir caminho, comportar-se"
+},
+"G4226": {
+"x": "pou",
+"c": "advérbio",
+"p": "onde?; em algum lugar (sem acento)"
+},
+"G4228": {
+"x": "pous",
+"c": "substantivo masculino",
+"p": "pé"
+},
+"G4238": {
+"x": "prasso",
+"c": "verbo",
+"p": "praticar, fazer, agir, cobrar"
+},
+"G4240": {
+"x": "prautes",
+"c": "substantivo feminino",
+"p": "mansidão, humildade, gentileza; fruto do Espírito",
+"u": "Gl 5:23; Mt 5:5"
+},
+"G4245": {
+"x": "presbyteros",
+"c": "adjetivo",
+"p": "mais velho; presbítero, ancião da igreja",
+"u": "At 20:17; 1Pe 5:1"
+},
+"G4253": {
+"x": "pro",
+"c": "preposição",
+"p": "antes de, diante de (com genitivo)"
+},
+"G4263": {
+"x": "probaton",
+"c": "substantivo neutro",
+"p": "ovelha; o povo de Deus como rebanho do Bom Pastor",
+"u": "Jo 10:11,27"
+},
+"G4314": {
+"x": "pros",
+"c": "preposição",
+"p": "para, em direção a, junto de, diante de"
+},
+"G4334": {
+"x": "proserchomai",
+"c": "verbo",
+"p": "aproximar-se, chegar-se a, achegar-se",
+"u": "Hb 4:16"
+},
+"G4335": {
+"x": "proseuche",
+"c": "substantivo feminino",
+"p": "oração, prece; lugar de oração",
+"u": "Fp 4:6; Mt 21:13"
+},
+"G4336": {
+"x": "proseuchomai",
+"c": "verbo",
+"p": "orar, fazer oração",
+"u": "Mt 6:9; 1Ts 5:17"
+},
+"G4352": {
+"x": "proskyneo",
+"c": "verbo",
+"p": "adorar, prostrar-se em reverência, prestar culto",
+"u": "Jo 4:24; Mt 4:10"
+},
+"G4374": {
+"x": "prosphero",
+"c": "verbo",
+"p": "trazer, apresentar, oferecer (sacrifício/oferta)"
+},
+"G4383": {
+"x": "prosopon",
+"c": "substantivo neutro",
+"p": "rosto, face, presença, pessoa"
+},
+"G4396": {
+"x": "prophétés",
+"c": "substantivo masculino",
+"p": "profeta; quem fala da parte de Deus, anuncia e exorta",
+"u": "At 3:22; 1Co 14:3"
+},
+"G4412": {
+"x": "proton",
+"c": "advérbio",
+"p": "primeiramente, antes, em primeiro lugar"
+},
+"G4413": {
+"x": "protos",
+"c": "adjetivo",
+"p": "primeiro, principal, mais importante"
+},
+"G4434": {
+"x": "ptochos",
+"c": "adjetivo",
+"p": "pobre, mendigo, necessitado; pobre de espírito",
+"u": "Mt 5:3; Lc 4:18"
+},
+"G4442": {
+"x": "pyr",
+"c": "substantivo neutro",
+"p": "fogo; juízo, purificação e presença de Deus"
+},
+"G4459": {
+"x": "pos",
+"c": "advérbio",
+"p": "como? de que maneira?"
+},
+"G4487": {
+"x": "rhema",
+"c": "substantivo neutro",
+"p": "palavra falada, dito, declaração; também coisa, assunto",
+"u": "Rm 10:17; Mt 4:4"
+},
+"G4521": {
+"x": "sabbaton",
+"c": "substantivo neutro",
+"p": "sábado; dia de descanso, também semana"
+},
+"G4561": {
+"x": "sarx",
+"c": "substantivo feminino",
+"p": "carne, corpo; natureza humana, e em Paulo a natureza caída inclinada ao pecado",
+"u": "Jo 1:14; Rm 8:5-8"
+},
+"G4567": {
+"x": "Satanas",
+"c": "nome próprio",
+"p": "Satanás, o adversário/acusador, o Diabo",
+"u": "Mt 4:10; Ap 20:2"
+},
+"G4572": {
+"x": "seautou",
+"c": "pronome",
+"p": "de ti mesmo, a ti mesmo; reflexivo de segunda pessoa"
+},
+"G4592": {
+"x": "semeion",
+"c": "substantivo neutro",
+"p": "sinal, milagre como sinal que aponta para Deus",
+"u": "Jo 20:30-31"
+},
+"G4594": {
+"x": "semeron",
+"c": "advérbio",
+"p": "hoje, neste dia"
+},
+"G4678": {
+"x": "sophia",
+"c": "substantivo feminino",
+"p": "sabedoria, entendimento; sabedoria de Deus",
+"u": "1Co 1:30; Tg 1:5"
+},
+"G4687": {
+"x": "speiro",
+"c": "verbo",
+"p": "semear, espalhar semente"
+},
+"G4690": {
+"x": "sperma",
+"c": "substantivo neutro",
+"p": "semente, descendência, posteridade"
+},
+"G4717": {
+"x": "stauroo",
+"c": "verbo",
+"p": "crucificar, pregar na cruz",
+"u": "Gl 2:20; 1Co 2:2"
+},
+"G4750": {
+"x": "stoma",
+"c": "substantivo neutro",
+"p": "boca; fala, abertura"
+},
+"G4771": {
+"x": "sy",
+"c": "pronome",
+"p": "tu, você (singular)"
+},
+"G4862": {
+"x": "syn",
+"c": "preposição",
+"p": "com, junto com (com dativo)"
+},
+"G4863": {
+"x": "synago",
+"c": "verbo",
+"p": "reunir, juntar, congregar"
+},
+"G4864": {
+"x": "synagoge",
+"c": "substantivo feminino",
+"p": "sinagoga, assembleia, congregação judaica"
+},
+"G4980": {
+"x": "soter",
+"c": "substantivo masculino",
+"p": "Salvador, libertador; título de Deus e de Jesus",
+"u": "Lc 2:11; Tt 2:13"
+},
+"G4982": {
+"x": "sozo",
+"c": "verbo",
+"p": "salvar, resgatar, curar, livrar; salvação do pecado e da morte",
+"u": "Mt 1:21; Ef 2:8"
+},
+"G4983": {
+"x": "soma",
+"c": "substantivo neutro",
+"p": "corpo; também cadáver e, figuradamente, a igreja como corpo de Cristo",
+"u": "1Co 12:27; Rm 12:1"
+},
+"G4991": {
+"x": "soteria",
+"c": "substantivo feminino",
+"p": "salvação, livramento, resgate; salvação do pecado pela graça em Cristo",
+"u": "At 4:12; Ef 1:13"
+},
+"G5037": {
+"x": "te",
+"c": "conjunção",
+"p": "e, também; liga de modo mais estreito que kai"
+},
+"G5043": {
+"x": "teknon",
+"c": "substantivo neutro",
+"p": "filho, criança; descendente, discípulo querido"
+},
+"G5046": {
+"x": "teleios",
+"c": "adjetivo",
+"p": "perfeito, completo, maduro, íntegro",
+"u": "Mt 5:48; Cl 1:28"
+},
+"G5048": {
+"x": "teleioo",
+"c": "verbo",
+"p": "aperfeiçoar, completar, consumar, amadurecer",
+"u": "Hb 12:2; Fp 3:12"
+},
+"G5056": {
+"x": "telos",
+"c": "substantivo neutro",
+"p": "fim, alvo, consumação, resultado; Cristo como fim/alvo da Lei",
+"u": "Rm 10:4; Ap 22:13"
+},
+"G5064": {
+"x": "tessares",
+"c": "numeral",
+"p": "quatro"
+},
+"G5083": {
+"x": "tereo",
+"c": "verbo",
+"p": "guardar, observar, conservar, cumprir (mandamentos)"
+},
+"G5087": {
+"x": "tithemi",
+"c": "verbo",
+"p": "colocar, pôr, estabelecer, dar (a vida)"
+},
+"G5092": {
+"x": "time",
+"c": "substantivo feminino",
+"p": "honra, valor, preço, estima"
+},
+"G5100": {
+"x": "tis",
+"c": "pronome",
+"p": "alguém, algum, certo; pronome indefinido"
+},
+"G5101": {
+"x": "tis",
+"c": "pronome",
+"p": "quem? qual? que?; pronome interrogativo"
+},
+"G5108": {
+"x": "toioutos",
+"c": "pronome",
+"p": "tal, desse tipo, semelhante"
+},
+"G5117": {
+"x": "topos",
+"c": "substantivo masculino",
+"p": "lugar, local, ocasião, oportunidade"
+},
+"G5119": {
+"x": "tote",
+"c": "advérbio",
+"p": "então, naquele tempo"
+},
+"G5140": {
+"x": "treis",
+"c": "numeral",
+"p": "três"
+},
+"G5154": {
+"x": "tritos",
+"c": "adjetivo",
+"p": "terceiro"
+},
+"G5185": {
+"x": "typhlos",
+"c": "adjetivo",
+"p": "cego; também cegueira espiritual"
+},
+"G5204": {
+"x": "hydor",
+"c": "substantivo neutro",
+"p": "água"
+},
+"G5207": {
+"x": "huios",
+"c": "substantivo masculino",
+"p": "filho, descendente; Filho de Deus e Filho do homem como títulos de Jesus",
+"u": "Jo 3:16; Mt 16:16"
+},
+"G5210": {
+"x": "hymeis",
+"c": "pronome",
+"p": "vós, vocês"
+},
+"G5217": {
+"x": "hypago",
+"c": "verbo",
+"p": "ir, partir, retirar-se"
+},
+"G5218": {
+"x": "hypakoe",
+"c": "substantivo feminino",
+"p": "obediência, submissão atenta",
+"u": "Rm 6:16; 2Co 10:5"
+},
+"G5219": {
+"x": "hypakouo",
+"c": "verbo",
+"p": "obedecer, atender, submeter-se ao ouvir",
+"u": "Ef 6:1; Hb 5:9"
+},
+"G5225": {
+"x": "hyparcho",
+"c": "verbo",
+"p": "existir, ser, estar presente; bens/posses no particípio"
+},
+"G5228": {
+"x": "hyper",
+"c": "preposição",
+"p": "por, em favor de, acima de; mais que (com acusativo)"
+},
+"G5259": {
+"x": "hypo",
+"c": "preposição",
+"p": "sob, debaixo de; por (agente, com genitivo)"
+},
+"G5281": {
+"x": "hypomone",
+"c": "substantivo feminino",
+"p": "perseverança, paciência, constância sob provação",
+"u": "Rm 5:3-4; Tg 1:3"
+},
+"G5283": {
+"x": "hypostasis",
+"c": "substantivo feminino",
+"p": "substância, realidade, fundamento, firme confiança; Cristo, imagem da substância de Deus",
+"u": "Hb 1:3; Hb 11:1"
+},
+"G5290": {
+"x": "hypostrepho",
+"c": "verbo",
+"p": "voltar, retornar, regressar"
+},
+"G5293": {
+"x": "hypotasso",
+"c": "verbo",
+"p": "sujeitar, submeter, subordinar; submeter-se voluntariamente",
+"u": "Ef 5:21; Tg 4:7"
+},
+"G5315": {
+"x": "phago",
+"c": "verbo",
+"p": "comer, devorar"
+},
+"G5319": {
+"x": "phaneroo",
+"c": "verbo",
+"p": "manifestar, revelar, tornar visível/conhecido"
+},
+"G5330": {
+"x": "Pharisaios",
+"c": "substantivo masculino",
+"p": "fariseu; membro do grupo judaico zeloso da Lei e das tradições"
+},
+"G5342": {
+"x": "phero",
+"c": "verbo",
+"p": "carregar, trazer, suportar, produzir (fruto)"
+},
+"G5346": {
+"x": "phemi",
+"c": "verbo",
+"p": "dizer, declarar, afirmar"
+},
+"G5356": {
+"x": "phthonos",
+"c": "substantivo masculino",
+"p": "inveja, ciúme maligno"
+},
+"G5399": {
+"x": "phobeo",
+"c": "verbo",
+"p": "temer, ter medo; reverenciar"
+},
+"G5401": {
+"x": "phobos",
+"c": "substantivo masculino",
+"p": "temor, medo, reverência; temor do Senhor",
+"u": "At 9:31; 2Co 7:1"
+},
+"G5438": {
+"x": "phylake",
+"c": "substantivo feminino",
+"p": "prisão, guarda, vigília, custódia"
+},
+"G5455": {
+"x": "phoneo",
+"c": "verbo",
+"p": "chamar em voz alta, clamar, cantar (o galo)"
+},
+"G5456": {
+"x": "phone",
+"c": "substantivo feminino",
+"p": "voz, som, ruído"
+},
+"G5457": {
+"x": "phos",
+"c": "substantivo neutro",
+"p": "luz, brilho; Deus é luz e Jesus é a luz do mundo",
+"u": "Jo 8:12; 1Jo 1:5"
+},
+"G5463": {
+"x": "chairo",
+"c": "verbo",
+"p": "alegrar-se, regozijar-se; saudação, salve"
+},
+"G5479": {
+"x": "chara",
+"c": "substantivo feminino",
+"p": "alegria, gozo; fruto do Espírito",
+"u": "Gl 5:22; Jo 15:11"
+},
+"G5485": {
+"x": "charis",
+"c": "substantivo feminino",
+"p": "graça, favor imerecido, bondade; também gratidão e dom gracioso",
+"u": "Ef 2:8; Jo 1:14"
+},
+"G5486": {
+"x": "charisma",
+"c": "substantivo neutro",
+"p": "dom da graça, dádiva graciosa; dons do Espírito para edificação",
+"u": "Rm 12:6; 1Co 12:4"
+},
+"G5495": {
+"x": "cheir",
+"c": "substantivo feminino",
+"p": "mão; poder, ação"
+},
+"G5532": {
+"x": "chreia",
+"c": "substantivo feminino",
+"p": "necessidade, falta, uso"
+},
+"G5544": {
+"x": "chrestotes",
+"c": "substantivo feminino",
+"p": "bondade, benignidade, generosidade de caráter",
+"u": "Gl 5:22; Rm 2:4"
+},
+"G5547": {
+"x": "Christos",
+"c": "substantivo masculino",
+"p": "Cristo, o Ungido; equivalente grego de Messias, título de Jesus",
+"u": "Mt 16:16; Jo 20:31"
+},
+"G5550": {
+"x": "chronos",
+"c": "substantivo masculino",
+"p": "tempo, duração, período; diferente de kairos, ocasião",
+"u": "At 1:7; Gl 4:4"
+},
+"G5565": {
+"x": "choris",
+"c": "preposição",
+"p": "sem, separado de, à parte de"
+},
+"G5590": {
+"x": "psyche",
+"c": "substantivo feminino",
+"p": "alma, vida, pessoa, ser interior; a vida que pode ser perdida ou salva",
+"u": "Mt 16:26; Mt 22:37"
+},
+"G5602": {
+"x": "hode",
+"c": "advérbio",
+"p": "aqui, neste lugar"
+},
+"G5610": {
+"x": "hora",
+"c": "substantivo feminino",
+"p": "hora, momento, ocasião"
+},
+"G5613": {
+"x": "hos",
+"c": "advérbio",
+"p": "como, assim como, quando, cerca de"
+},
+"G5614": {
+"x": "hosanna",
+"c": "interjeição",
+"p": "hosana, salva-nos, por favor; aclamação ao Messias",
+"u": "Mt 21:9"
+},
+"G5618": {
+"x": "hosper",
+"c": "advérbio",
+"p": "assim como, tal como, exatamente como"
+},
+"G5620": {
+"x": "hoste",
+"c": "conjunção",
+"p": "de modo que, portanto, assim que"
+},
+"H1": {
+"x": "av",
+"c": "substantivo masculino",
+"p": "pai, ancestral, origem, chefe de família"
+},
+"H6": {
+"x": "avad",
+"c": "verbo",
+"p": "perecer, perder-se, destruir-se, vaguear"
+},
+"H68": {
+"x": "even",
+"c": "substantivo feminino",
+"p": "pedra, rocha"
+},
+"H85": {
+"x": "Avraham",
+"c": "nome próprio",
+"p": "Abraão, pai da fé e patriarca da aliança",
+"u": "Gn 12; Gn 15:6; Rm 4"
+},
+"H113": {
+"x": "adon",
+"c": "substantivo masculino",
+"p": "senhor, mestre, dono; título de respeito e de Deus"
+},
+"H120": {
+"x": "adam",
+"c": "substantivo masculino",
+"p": "homem, humanidade, pessoa; também Adão, o primeiro homem",
+"u": "Gn 1:26-27; Gn 2:7"
+},
+"H127": {
+"x": "adamah",
+"c": "substantivo feminino",
+"p": "solo, terra cultivável, chão; de onde o homem foi formado",
+"u": "Gn 2:7; Gn 3:17"
+},
+"H136": {
+"x": "Adonai",
+"c": "nome próprio",
+"p": "o Senhor (título de Deus); leitura tradicional do Tetragrama",
+"u": "Sl 110:1; Is 6:1"
+},
+"H157": {
+"x": "ahav",
+"c": "verbo",
+"p": "amar, gostar, desejar; amor a Deus e ao próximo",
+"u": "Dt 6:5; Lv 19:18"
+},
+"H160": {
+"x": "ahavah",
+"c": "substantivo feminino",
+"p": "amor, afeição, desejo; amor de Deus e amor humano"
+},
+"H168": {
+"x": "ohel",
+"c": "substantivo masculino",
+"p": "tenda, moradia; tenda da congregação/tabernáculo"
+},
+"H175": {
+"x": "Aharon",
+"c": "nome próprio",
+"p": "Arão, irmão de Moisés e primeiro sumo sacerdote"
+},
+"H176": {
+"x": "o",
+"c": "conjunção",
+"p": "ou, ou então"
+},
+"H241": {
+"x": "ozen",
+"c": "substantivo feminino",
+"p": "ouvido, orelha; escuta e obediência"
+},
+"H251": {
+"x": "ach",
+"c": "substantivo masculino",
+"p": "irmão, parente, compatriota, próximo"
+},
+"H259": {
+"x": "echad",
+"c": "numeral",
+"p": "um, único, primeiro; 'o SENHOR é um/único'",
+"u": "Dt 6:4"
+},
+"H310": {
+"x": "achar",
+"c": "preposição",
+"p": "depois de, atrás de, após, em seguida"
+},
+"H312": {
+"x": "acher",
+"c": "adjetivo",
+"p": "outro, diferente, seguinte"
+},
+"H341": {
+"x": "oyev",
+"c": "substantivo masculino",
+"p": "inimigo, adversário"
+},
+"H352": {
+"x": "ayil",
+"c": "substantivo masculino",
+"p": "carneiro; também líder/poderoso e poste em outros usos"
+},
+"H369": {
+"x": "ayin",
+"c": "advérbio",
+"p": "não há, nada, nenhum; inexistência"
+},
+"H376": {
+"x": "ish",
+"c": "substantivo masculino",
+"p": "homem, marido, pessoa, cada um"
+},
+"H389": {
+"x": "akh",
+"c": "advérbio",
+"p": "certamente, somente, porém, de fato"
+},
+"H398": {
+"x": "akal",
+"c": "verbo",
+"p": "comer, consumir, devorar"
+},
+"H408": {
+"x": "al",
+"c": "partícula",
+"p": "não (proibição ou súplica); não confundir com a preposição al, H5921"
+},
+"H410": {
+"x": "El",
+"c": "substantivo masculino",
+"p": "Deus, o Poderoso; também deus em contexto pagão",
+"u": "Gn 14:18; Is 9:6"
+},
+"H413": {
+"x": "el",
+"c": "preposição",
+"p": "para, em direção a, até, junto a (não confundir com El, Deus, H410)"
+},
+"H426": {
+"x": "elah",
+"c": "substantivo masculino",
+"p": "Deus, deus (aramaico, Daniel e Esdras)"
+},
+"H428": {
+"x": "elleh",
+"c": "pronome",
+"p": "estes, estas, estas coisas"
+},
+"H430": {
+"x": "elohim",
+"c": "substantivo masculino",
+"p": "Deus; também deuses, seres divinos, conforme o contexto. Forma plural com verbo singular para o Deus único",
+"u": "Gn 1:1; Dt 6:4"
+},
+"H505": {
+"x": "elef",
+"c": "numeral",
+"p": "mil, milhar; também clã/família"
+},
+"H517": {
+"x": "em",
+"c": "substantivo feminino",
+"p": "mãe; também origem/metrópole em sentido figurado"
+},
+"H518": {
+"x": "im",
+"c": "conjunção",
+"p": "se, caso; também ou em perguntas"
+},
+"H520": {
+"x": "ammah",
+"c": "substantivo feminino",
+"p": "côvado, medida do antebraço; também serva em outro uso"
+},
+"H530": {
+"x": "emunah",
+"c": "substantivo feminino",
+"p": "fé, fidelidade, firmeza, confiabilidade; o justo viverá pela sua fé/fidelidade",
+"u": "Hc 2:4; Lm 3:23"
+},
+"H559": {
+"x": "amar",
+"c": "verbo",
+"p": "dizer, falar, declarar, ordenar"
+},
+"H571": {
+"x": "emet",
+"c": "substantivo feminino",
+"p": "verdade, fidelidade, firmeza, confiabilidade; Deus abundante em graça e verdade",
+"u": "Êx 34:6; Sl 25:10"
+},
+"H589": {
+"x": "ani",
+"c": "pronome",
+"p": "eu"
+},
+"H595": {
+"x": "anokhi",
+"c": "pronome",
+"p": "eu (forma enfática); 'Eu sou o SENHOR, teu Deus'",
+"u": "Êx 20:2"
+},
+"H622": {
+"x": "asaf",
+"c": "verbo",
+"p": "reunir, recolher, ajuntar, retirar"
+},
+"H639": {
+"x": "af",
+"c": "substantivo masculino",
+"p": "nariz, rosto; ira (nariz inflamado), também 'também' em outro uso"
+},
+"H702": {
+"x": "arba",
+"c": "numeral",
+"p": "quatro"
+},
+"H727": {
+"x": "aron",
+"c": "substantivo masculino",
+"p": "arca, caixa, caixão; a arca da aliança",
+"u": "Êx 25:10; Js 3"
+},
+"H776": {
+"x": "erets",
+"c": "substantivo feminino",
+"p": "terra, país, solo, território; a terra criada por Deus",
+"u": "Gn 1:1,10"
+},
+"H784": {
+"x": "esh",
+"c": "substantivo feminino",
+"p": "fogo; presença, juízo e purificação de Deus",
+"u": "Êx 3:2; Dt 4:24"
+},
+"H802": {
+"x": "ishah",
+"c": "substantivo feminino",
+"p": "mulher, esposa, fêmea"
+},
+"H834": {
+"x": "asher",
+"c": "pronome",
+"p": "que, o qual, quem, onde; pronome relativo"
+},
+"H835": {
+"x": "esher (ashrei)",
+"c": "substantivo masculino",
+"p": "felicidade, bem-aventurança; 'bem-aventurado' na forma ashrei: 'bem-aventurado o homem que...'",
+"u": "Sl 1:1; Sl 32:1"
+},
+"H853": {
+"x": "et",
+"c": "partícula",
+"p": "marca do objeto direto definido; geralmente sem tradução"
+},
+"H854": {
+"x": "et",
+"c": "preposição",
+"p": "com, junto de, ao lado de (distinto da marca de objeto H853)"
+},
+"H859": {
+"x": "attah",
+"c": "pronome",
+"p": "tu, você (masculino singular)"
+},
+"H894": {
+"x": "Bavel",
+"c": "nome próprio",
+"p": "Babilônia; cidade e império do exílio"
+},
+"H899": {
+"x": "beged",
+"c": "substantivo masculino",
+"p": "roupa, vestimenta, tecido"
+},
+"H905": {
+"x": "bad",
+"c": "substantivo masculino",
+"p": "parte, separação; sozinho, à parte (levad)"
+},
+"H929": {
+"x": "behemah",
+"c": "substantivo feminino",
+"p": "animal, gado, besta, ser vivo terrestre"
+},
+"H935": {
+"x": "bo",
+"c": "verbo",
+"p": "vir, entrar, chegar, ir"
+},
+"H977": {
+"x": "bachar",
+"c": "verbo",
+"p": "escolher, eleger, preferir; Deus escolhe Israel e seus servos",
+"u": "Dt 7:6; Is 41:8"
+},
+"H982": {
+"x": "batach",
+"c": "verbo",
+"p": "confiar, apoiar-se com segurança, estar seguro",
+"u": "Pv 3:5; Sl 37:5"
+},
+"H995": {
+"x": "bin",
+"c": "verbo",
+"p": "entender, discernir, perceber, considerar"
+},
+"H996": {
+"x": "bein",
+"c": "preposição",
+"p": "entre, no meio de, distinção entre"
+},
+"H998": {
+"x": "binah",
+"c": "substantivo feminino",
+"p": "entendimento, discernimento, inteligência"
+},
+"H1004": {
+"x": "bayit",
+"c": "substantivo masculino",
+"p": "casa, lar, família, templo, dinastia"
+},
+"H1121": {
+"x": "ben",
+"c": "substantivo masculino",
+"p": "filho, descendente, criança; membro de um grupo"
+},
+"H1129": {
+"x": "banah",
+"c": "verbo",
+"p": "construir, edificar, reconstruir"
+},
+"H1241": {
+"x": "baqar",
+"c": "substantivo masculino",
+"p": "gado bovino, bois e vacas"
+},
+"H1242": {
+"x": "boqer",
+"c": "substantivo masculino",
+"p": "manhã, amanhecer"
+},
+"H1245": {
+"x": "baqash",
+"c": "verbo",
+"p": "buscar, procurar, pedir, requerer"
+},
+"H1254": {
+"x": "bara",
+"c": "verbo",
+"p": "criar, produzir; usado sobretudo da criação divina, sem especificar material",
+"u": "Gn 1:1,27; Is 40:28"
+},
+"H1285": {
+"x": "berit",
+"c": "substantivo feminino",
+"p": "aliança, pacto, tratado; o pacto de Deus com seu povo",
+"u": "Gn 15; Jr 31:31-34"
+},
+"H1288": {
+"x": "barak",
+"c": "verbo",
+"p": "abençoar, louvar; também ajoelhar-se na raiz afim. Bendizer a Deus e ser abençoado por ele",
+"u": "Gn 12:2-3; Sl 103:1"
+},
+"H1289": {
+"x": "berakhah",
+"c": "substantivo feminino",
+"p": "bênção, dom abençoado, louvor"
+},
+"H1320": {
+"x": "basar",
+"c": "substantivo masculino",
+"p": "carne, corpo, ser vivo, parentesco; toda carne, a humanidade"
+},
+"H1323": {
+"x": "bat",
+"c": "substantivo feminino",
+"p": "filha, menina; cidade/povo personificado"
+},
+"H1350": {
+"x": "gaal",
+"c": "verbo",
+"p": "resgatar, remir, vingar como parente resgatador; Deus como Redentor",
+"u": "Is 41:14; Jó 19:25"
+},
+"H1353": {
+"x": "geullah",
+"c": "substantivo feminino",
+"p": "redenção, resgate, direito de resgate"
+},
+"H1366": {
+"x": "gevul",
+"c": "substantivo masculino",
+"p": "fronteira, limite, território"
+},
+"H1368": {
+"x": "gibbor",
+"c": "adjetivo",
+"p": "poderoso, valente, herói; Deus Forte (El Gibbor)",
+"u": "Is 9:6"
+},
+"H1419": {
+"x": "gadol",
+"c": "adjetivo",
+"p": "grande, importante, poderoso, mais velho"
+},
+"H1471": {
+"x": "goy",
+"c": "substantivo masculino",
+"p": "nação, povo; no plural, as nações/gentios"
+},
+"H1540": {
+"x": "galah",
+"c": "verbo",
+"p": "descobrir, revelar, expor; ir para o exílio"
+},
+"H1571": {
+"x": "gam",
+"c": "advérbio",
+"p": "também, até, além disso, de fato"
+},
+"H1589": {
+"x": "ganav",
+"c": "verbo",
+"p": "furtar, roubar, enganar"
+},
+"H1696": {
+"x": "davar",
+"c": "verbo",
+"p": "falar, conversar, declarar (verbo, distinto do substantivo H1697)"
+},
+"H1697": {
+"x": "davar",
+"c": "substantivo masculino",
+"p": "palavra, assunto, coisa, fato; a palavra do SENHOR que cria e orienta",
+"u": "Sl 119:105; Is 55:11"
+},
+"H1732": {
+"x": "David",
+"c": "nome próprio",
+"p": "Davi, rei de Israel, homem segundo o coração de Deus, ancestral do Messias",
+"u": "1Sm 13:14; 2Sm 7"
+},
+"H1755": {
+"x": "dor",
+"c": "substantivo masculino",
+"p": "geração, época, período de uma geração"
+},
+"H1768": {
+"x": "di",
+"c": "pronome",
+"p": "que, o qual, de (aramaico); relativo/genitivo"
+},
+"H1818": {
+"x": "dam",
+"c": "substantivo masculino",
+"p": "sangue; vida, culpa de sangue, expiação",
+"u": "Lv 17:11; Gn 4:10"
+},
+"H1843": {
+"x": "dea",
+"c": "substantivo feminino",
+"p": "conhecimento, saber"
+},
+"H1847": {
+"x": "daat",
+"c": "substantivo feminino",
+"p": "conhecimento, entendimento, saber; conhecimento de Deus",
+"u": "Pv 1:7; Os 4:6"
+},
+"H1870": {
+"x": "derek",
+"c": "substantivo masculino",
+"p": "caminho, estrada, modo de vida, conduta",
+"u": "Sl 1:6; Pv 3:6"
+},
+"H1875": {
+"x": "darash",
+"c": "verbo",
+"p": "buscar, consultar, inquirir, exigir; buscar ao SENHOR",
+"u": "Is 55:6; 2Cr 7:14"
+},
+"H1931": {
+"x": "hu",
+"c": "pronome",
+"p": "ele, esse; também é (cópula)"
+},
+"H1961": {
+"x": "hayah",
+"c": "verbo",
+"p": "ser, estar, tornar-se, acontecer, existir"
+},
+"H1980": {
+"x": "halak",
+"c": "verbo",
+"p": "andar, ir, caminhar, viver/conduzir-se",
+"u": "Mq 6:8; Sl 1:1"
+},
+"H1984": {
+"x": "halal",
+"c": "verbo",
+"p": "louvar, celebrar, gloriar-se; aleluia vem desta raiz",
+"u": "Sl 150:6"
+},
+"H1992": {
+"x": "hem",
+"c": "pronome",
+"p": "eles, esses (masculino plural)"
+},
+"H2005": {
+"x": "hen",
+"c": "partícula",
+"p": "eis, eis que, se, certamente"
+},
+"H2009": {
+"x": "hinneh",
+"c": "partícula",
+"p": "eis, eis que, vê; chama atenção para algo"
+},
+"H2022": {
+"x": "har",
+"c": "substantivo masculino",
+"p": "monte, montanha, região montanhosa"
+},
+"H2026": {
+"x": "harag",
+"c": "verbo",
+"p": "matar, assassinar, destruir"
+},
+"H2063": {
+"x": "zot",
+"c": "pronome",
+"p": "esta, isto (feminino)"
+},
+"H2077": {
+"x": "zevach",
+"c": "substantivo masculino",
+"p": "sacrifício, oferta sacrificial, banquete sacrificial"
+},
+"H2088": {
+"x": "zeh",
+"c": "pronome",
+"p": "este, isto, esse"
+},
+"H2091": {
+"x": "zahav",
+"c": "substantivo masculino",
+"p": "ouro"
+},
+"H2142": {
+"x": "zakhar",
+"c": "verbo",
+"p": "lembrar, recordar, mencionar, trazer à memória"
+},
+"H2181": {
+"x": "zanah",
+"c": "verbo",
+"p": "prostituir-se, ser infiel; idolatria como infidelidade à aliança"
+},
+"H2184": {
+"x": "zenut",
+"c": "substantivo feminino",
+"p": "prostituição, infidelidade, idolatria"
+},
+"H2205": {
+"x": "zaqen",
+"c": "adjetivo",
+"p": "velho, idoso; ancião, líder experiente"
+},
+"H2233": {
+"x": "zera",
+"c": "substantivo masculino",
+"p": "semente, descendência, posteridade, sêmen"
+},
+"H2320": {
+"x": "chodesh",
+"c": "substantivo masculino",
+"p": "mês, lua nova, festa da lua nova"
+},
+"H2351": {
+"x": "chuts",
+"c": "substantivo masculino",
+"p": "rua, exterior, fora; do lado de fora"
+},
+"H2370": {
+"x": "chazah",
+"c": "verbo",
+"p": "ver, contemplar, ter visão (aramaico)"
+},
+"H2377": {
+"x": "chazon",
+"c": "substantivo masculino",
+"p": "visão, revelação profética",
+"u": "Pv 29:18; Dn 8:1"
+},
+"H2388": {
+"x": "chazaq",
+"c": "verbo",
+"p": "ser forte, fortalecer, agarrar firme, endurecer; 'sê forte e corajoso'",
+"u": "Js 1:9; Is 41:10"
+},
+"H2398": {
+"x": "chata",
+"c": "verbo",
+"p": "pecar, errar o alvo, ofender, falhar"
+},
+"H2399": {
+"x": "chet",
+"c": "substantivo masculino",
+"p": "pecado, falta, culpa"
+},
+"H2403": {
+"x": "chattaah",
+"c": "substantivo feminino",
+"p": "pecado, oferta pelo pecado, culpa"
+},
+"H2416": {
+"x": "chay",
+"c": "adjetivo",
+"p": "vivo, vivente; o Deus vivo, e vida no plural chayim",
+"u": "Dt 5:26; Sl 42:2"
+},
+"H2421": {
+"x": "chayah",
+"c": "verbo",
+"p": "viver, reviver, preservar a vida, recuperar-se",
+"u": "Ez 37:3-5; Hc 2:4"
+},
+"H2428": {
+"x": "chayil",
+"c": "substantivo masculino",
+"p": "força, poder, exército, riqueza, capacidade; mulher virtuosa (eshet chayil)",
+"u": "Pv 31:10"
+},
+"H2451": {
+"x": "chokhmah",
+"c": "substantivo feminino",
+"p": "sabedoria, habilidade, discernimento; temor do SENHOR é o princípio da sabedoria",
+"u": "Pv 1:7; Pv 9:10"
+},
+"H2472": {
+"x": "chalam",
+"c": "verbo",
+"p": "sonhar, ter sonhos"
+},
+"H2493": {
+"x": "chelem",
+"c": "substantivo masculino",
+"p": "sonho (aramaico)"
+},
+"H2530": {
+"x": "chamad",
+"c": "verbo",
+"p": "cobiçar, desejar intensamente; 'não cobiçarás'",
+"u": "Êx 20:17"
+},
+"H2568": {
+"x": "chamesh",
+"c": "numeral",
+"p": "cinco"
+},
+"H2572": {
+"x": "chamishim",
+"c": "numeral",
+"p": "cinquenta"
+},
+"H2617": {
+"x": "chesed",
+"c": "substantivo masculino",
+"p": "amor leal, misericórdia pactual, bondade fiel; o amor constante de Deus pela aliança",
+"u": "Êx 34:6; Sl 136; Lm 3:22"
+},
+"H2620": {
+"x": "chasah",
+"c": "verbo",
+"p": "refugiar-se, buscar abrigo/proteção em Deus",
+"u": "Sl 36:7; Rt 2:12"
+},
+"H2691": {
+"x": "chatser",
+"c": "substantivo masculino",
+"p": "pátio, átrio, aldeia, recinto; átrios do templo"
+},
+"H2719": {
+"x": "cherev",
+"c": "substantivo feminino",
+"p": "espada, arma cortante"
+},
+"H2896": {
+"x": "tov",
+"c": "adjetivo",
+"p": "bom, agradável, benéfico, belo; 'viu Deus que era bom'",
+"u": "Gn 1:4,31"
+},
+"H2930": {
+"x": "tame",
+"c": "verbo",
+"p": "ser/estar impuro, contaminar, declarar impuro"
+},
+"H3027": {
+"x": "yad",
+"c": "substantivo feminino",
+"p": "mão; poder, autoridade, lado"
+},
+"H3034": {
+"x": "yadah",
+"c": "verbo",
+"p": "louvar, dar graças, confessar, reconhecer",
+"u": "Sl 100:4; 1Cr 16:34"
+},
+"H3045": {
+"x": "yada",
+"c": "verbo",
+"p": "conhecer, saber, reconhecer, experimentar; conhecimento íntimo e relacional",
+"u": "Gn 4:1; Jr 31:34"
+},
+"H3063": {
+"x": "Yehudah",
+"c": "nome próprio",
+"p": "Judá; filho de Jacó, tribo e reino do sul"
+},
+"H3068": {
+"x": "YHWH",
+"c": "nome próprio",
+"p": "o SENHOR; nome pessoal e pactual de Deus, o Tetragrama, lido tradicionalmente Adonai",
+"u": "Êx 3:14-15; Sl 23:1"
+},
+"H3069": {
+"x": "Yehovih",
+"c": "nome próprio",
+"p": "o SENHOR Deus; forma do Tetragrama com vogais de Elohim, lida Adonai Elohim"
+},
+"H3091": {
+"x": "Yehoshua",
+"c": "nome próprio",
+"p": "Josué, sucessor de Moisés; nome equivalente a Jesus"
+},
+"H3117": {
+"x": "yom",
+"c": "substantivo masculino",
+"p": "dia; também tempo, época, período"
+},
+"H3130": {
+"x": "Yosef",
+"c": "nome próprio",
+"p": "José, filho de Jacó, governador no Egito"
+},
+"H3201": {
+"x": "yakhol",
+"c": "verbo",
+"p": "poder, ser capaz, prevalecer, suportar"
+},
+"H3205": {
+"x": "yalad",
+"c": "verbo",
+"p": "gerar, dar à luz, nascer"
+},
+"H3212": {
+"x": "yalak",
+"c": "verbo",
+"p": "ir, andar, caminhar, seguir (forma de halak)"
+},
+"H3220": {
+"x": "yam",
+"c": "substantivo masculino",
+"p": "mar, grande lago; também oeste"
+},
+"H3254": {
+"x": "yasaf",
+"c": "verbo",
+"p": "acrescentar, aumentar, continuar, fazer de novo"
+},
+"H3290": {
+"x": "Yaakov",
+"c": "nome próprio",
+"p": "Jacó, patriarca, depois chamado Israel"
+},
+"H3318": {
+"x": "yatsa",
+"c": "verbo",
+"p": "sair, partir, proceder, ser trazido"
+},
+"H3372": {
+"x": "yare",
+"c": "verbo",
+"p": "temer, reverenciar, ter medo; temor do SENHOR como princípio da sabedoria",
+"u": "Pv 1:7; Dt 10:12"
+},
+"H3381": {
+"x": "yarad",
+"c": "verbo",
+"p": "descer, baixar, cair"
+},
+"H3389": {
+"x": "Yerushalaim",
+"c": "nome próprio",
+"p": "Jerusalém, cidade de Davi e do templo"
+},
+"H3423": {
+"x": "yarash",
+"c": "verbo",
+"p": "herdar, possuir, tomar posse, desapossar"
+},
+"H3427": {
+"x": "yashav",
+"c": "verbo",
+"p": "sentar, morar, habitar, permanecer"
+},
+"H3444": {
+"x": "yeshuah",
+"c": "substantivo feminino",
+"p": "salvação, livramento, vitória, socorro; nome ligado a Jesus",
+"u": "Sl 27:1; Is 12:2"
+},
+"H3467": {
+"x": "yasha",
+"c": "verbo",
+"p": "salvar, livrar, socorrer, dar vitória",
+"u": "Sl 3:8; Is 45:22"
+},
+"H3477": {
+"x": "yashar",
+"c": "adjetivo",
+"p": "reto, direito, justo, íntegro"
+},
+"H3478": {
+"x": "Yisrael",
+"c": "nome próprio",
+"p": "Israel; nome dado a Jacó, o povo da aliança e a nação",
+"u": "Gn 32:28; Êx 19:6"
+},
+"H3519": {
+"x": "kavod",
+"c": "substantivo masculino",
+"p": "glória, honra, peso/importância; a glória e presença manifesta de Deus",
+"u": "Êx 33:18; Is 6:3; Sl 19:1"
+},
+"H3541": {
+"x": "koh",
+"c": "advérbio",
+"p": "assim, desta maneira; 'assim diz o SENHOR'"
+},
+"H3548": {
+"x": "kohen",
+"c": "substantivo masculino",
+"p": "sacerdote; mediador do culto, da linhagem de Arão no AT",
+"u": "Êx 28:1; Hb 7"
+},
+"H3559": {
+"x": "kun",
+"c": "verbo",
+"p": "estabelecer, firmar, preparar, estar firme/direito"
+},
+"H3588": {
+"x": "ki",
+"c": "conjunção",
+"p": "porque, pois, que, quando, se"
+},
+"H3605": {
+"x": "kol",
+"c": "adjetivo",
+"p": "todo, cada, qualquer, tudo"
+},
+"H3615": {
+"x": "kalah",
+"c": "verbo",
+"p": "completar, terminar, acabar, consumar, perecer"
+},
+"H3627": {
+"x": "keli",
+"c": "substantivo masculino",
+"p": "utensílio, vaso, instrumento, arma, bagagem"
+},
+"H3651": {
+"x": "ken",
+"c": "advérbio",
+"p": "assim, dessa maneira, portanto; também correto/justo"
+},
+"H3680": {
+"x": "kasah",
+"c": "verbo",
+"p": "cobrir, esconder, perdoar/cobrir o pecado"
+},
+"H3701": {
+"x": "kesef",
+"c": "substantivo masculino",
+"p": "prata, dinheiro"
+},
+"H3709": {
+"x": "kaf",
+"c": "substantivo feminino",
+"p": "palma da mão, sola, colher/concha"
+},
+"H3722": {
+"x": "kafar",
+"c": "verbo",
+"p": "expiar, cobrir, fazer propiciação, perdoar"
+},
+"H3727": {
+"x": "kippurim",
+"c": "substantivo masculino",
+"p": "expiações; Dia da Expiação (Yom Kippur)",
+"u": "Lv 23:27"
+},
+"H3772": {
+"x": "karat",
+"c": "verbo",
+"p": "cortar, fazer aliança (cortar um pacto), eliminar"
+},
+"H3789": {
+"x": "katav",
+"c": "verbo",
+"p": "escrever, registrar, inscrever"
+},
+"H3808": {
+"x": "lo",
+"c": "partícula",
+"p": "não; negação"
+},
+"H3820": {
+"x": "lev",
+"c": "substantivo masculino",
+"p": "coração; centro interior: mente, vontade, afetos e consciência",
+"u": "Pv 4:23; Jr 17:9; Sl 51:10"
+},
+"H3824": {
+"x": "levav",
+"c": "substantivo masculino",
+"p": "coração; mente, vontade e afetos (forma de lev)",
+"u": "Dt 6:5; 1Sm 16:7"
+},
+"H3881": {
+"x": "Levi",
+"c": "nome próprio",
+"p": "Levi; filho de Jacó e tribo sacerdotal, levita"
+},
+"H3898": {
+"x": "lacham",
+"c": "verbo",
+"p": "lutar, guerrear, combater"
+},
+"H3899": {
+"x": "lechem",
+"c": "substantivo masculino",
+"p": "pão, alimento, comida"
+},
+"H3915": {
+"x": "laylah",
+"c": "substantivo masculino",
+"p": "noite"
+},
+"H3947": {
+"x": "laqach",
+"c": "verbo",
+"p": "tomar, pegar, receber, levar, casar"
+},
+"H3966": {
+"x": "meod",
+"c": "advérbio",
+"p": "muito, grandemente, excessivamente; força em Dt 6:5",
+"u": "Dt 6:5"
+},
+"H3967": {
+"x": "meah",
+"c": "numeral",
+"p": "cem, centena"
+},
+"H4057": {
+"x": "midbar",
+"c": "substantivo masculino",
+"p": "deserto, ermo, pastagem; lugar de prova e encontro com Deus"
+},
+"H4100": {
+"x": "mah",
+"c": "pronome",
+"p": "que? o quê? como? por quê?"
+},
+"H4150": {
+"x": "moed",
+"c": "substantivo masculino",
+"p": "tempo/festa determinada, reunião marcada; tenda da congregação (ohel moed)",
+"u": "Lv 23:2"
+},
+"H4191": {
+"x": "mut",
+"c": "verbo",
+"p": "morrer, matar (causativo), estar morto"
+},
+"H4194": {
+"x": "mavet",
+"c": "substantivo masculino",
+"p": "morte, pestilência; poder da morte vencido por Deus",
+"u": "Sl 23:4; Os 13:14"
+},
+"H4196": {
+"x": "mizbeach",
+"c": "substantivo masculino",
+"p": "altar, lugar de sacrifício"
+},
+"H4209": {
+"x": "mezimmah",
+"c": "substantivo feminino",
+"p": "plano, propósito, discrição; também maquinações conforme o contexto"
+},
+"H4264": {
+"x": "machaneh",
+"c": "substantivo masculino",
+"p": "acampamento, arraial, exército acampado"
+},
+"H4268": {
+"x": "machaseh",
+"c": "substantivo masculino",
+"p": "refúgio, abrigo, proteção; Deus como refúgio",
+"u": "Sl 46:1; Sl 91:2"
+},
+"H4294": {
+"x": "matteh",
+"c": "substantivo masculino",
+"p": "vara, cajado, tribo"
+},
+"H4310": {
+"x": "mi",
+"c": "pronome",
+"p": "quem? qual?"
+},
+"H4325": {
+"x": "mayim",
+"c": "substantivo masculino",
+"p": "águas, água (forma plural)"
+},
+"H4339": {
+"x": "meisharim",
+"c": "substantivo masculino",
+"p": "retidão, equidade, justiça plana/direita"
+},
+"H4390": {
+"x": "male",
+"c": "verbo",
+"p": "encher, estar cheio, cumprir, completar"
+},
+"H4397": {
+"x": "malakh",
+"c": "substantivo masculino",
+"p": "mensageiro, anjo; enviado de Deus ou de homens",
+"u": "Gn 32:1; Sl 91:11"
+},
+"H4399": {
+"x": "melakhah",
+"c": "substantivo feminino",
+"p": "trabalho, obra, ofício, serviço"
+},
+"H4421": {
+"x": "milchamah",
+"c": "substantivo feminino",
+"p": "guerra, batalha, combate"
+},
+"H4427": {
+"x": "malak",
+"c": "verbo",
+"p": "reinar, ser rei, tornar-se rei"
+},
+"H4428": {
+"x": "melek",
+"c": "substantivo masculino",
+"p": "rei, soberano"
+},
+"H4430": {
+"x": "melek",
+"c": "substantivo masculino",
+"p": "rei (aramaico, Daniel e Esdras); distinto do hebraico H4428"
+},
+"H4480": {
+"x": "min",
+"c": "preposição",
+"p": "de, desde, a partir de, mais que; forma abreviada de min"
+},
+"H4503": {
+"x": "minchah",
+"c": "substantivo feminino",
+"p": "oferta, oferta de cereais, presente, tributo"
+},
+"H4581": {
+"x": "maoz",
+"c": "substantivo masculino",
+"p": "fortaleza, refúgio forte, proteção"
+},
+"H4616": {
+"x": "maan",
+"c": "preposição",
+"p": "por causa de, para que, a fim de; por amor de"
+},
+"H4639": {
+"x": "maaseh",
+"c": "substantivo masculino",
+"p": "obra, feito, trabalho, ação"
+},
+"H4672": {
+"x": "matsa",
+"c": "verbo",
+"p": "achar, encontrar, alcançar, obter"
+},
+"H4687": {
+"x": "mitsvah",
+"c": "substantivo feminino",
+"p": "mandamento, ordem, preceito de Deus",
+"u": "Dt 6:1; Sl 19:8"
+},
+"H4714": {
+"x": "Mitsrayim",
+"c": "nome próprio",
+"p": "Egito; terra da escravidão e do êxodo"
+},
+"H4725": {
+"x": "maqom",
+"c": "substantivo masculino",
+"p": "lugar, local, posição"
+},
+"H4872": {
+"x": "Mosheh",
+"c": "nome próprio",
+"p": "Moisés, libertador, profeta e legislador de Israel",
+"u": "Êx 3; Dt 34:10"
+},
+"H4940": {
+"x": "mishpachah",
+"c": "substantivo feminino",
+"p": "família, clã, parentela"
+},
+"H4941": {
+"x": "mishpat",
+"c": "substantivo masculino",
+"p": "juízo, justiça, direito, decisão, ordenança; o direito justo de Deus",
+"u": "Mq 6:8; Is 1:17"
+},
+"H4994": {
+"x": "na",
+"c": "partícula",
+"p": "por favor, rogo-te; partícula de súplica ou exortação"
+},
+"H5002": {
+"x": "neum",
+"c": "substantivo masculino",
+"p": "oráculo, declaração solene; 'diz o SENHOR'"
+},
+"H5003": {
+"x": "naaf",
+"c": "verbo",
+"p": "adulterar, cometer adultério"
+},
+"H5030": {
+"x": "navi",
+"c": "substantivo masculino",
+"p": "profeta; porta-voz de Deus que anuncia, exorta e consola",
+"u": "Dt 18:18; Am 3:7"
+},
+"H5046": {
+"x": "nagad",
+"c": "verbo",
+"p": "declarar, anunciar, relatar, fazer saber"
+},
+"H5048": {
+"x": "neged",
+"c": "preposição",
+"p": "diante de, em frente de, contra, correspondente a"
+},
+"H5060": {
+"x": "naga",
+"c": "verbo",
+"p": "tocar, alcançar, ferir, atingir"
+},
+"H5088": {
+"x": "neder",
+"c": "substantivo masculino",
+"p": "voto, promessa solene a Deus"
+},
+"H5127": {
+"x": "nus",
+"c": "verbo",
+"p": "fugir, escapar, refugiar-se"
+},
+"H5159": {
+"x": "nachalah",
+"c": "substantivo feminino",
+"p": "herança, possessão, porção herdada"
+},
+"H5186": {
+"x": "natah",
+"c": "verbo",
+"p": "estender, inclinar, esticar, armar tenda, desviar"
+},
+"H5221": {
+"x": "nakah",
+"c": "verbo",
+"p": "ferir, golpear, derrotar, matar"
+},
+"H5288": {
+"x": "naar",
+"c": "substantivo masculino",
+"p": "menino, jovem, servo, rapaz"
+},
+"H5307": {
+"x": "nafal",
+"c": "verbo",
+"p": "cair, tombar, prostrar-se, perecer"
+},
+"H5315": {
+"x": "nefesh",
+"c": "substantivo feminino",
+"p": "alma, vida, pessoa, ser vivo, garganta/apetite; a pessoa inteira viva diante de Deus",
+"u": "Gn 2:7; Sl 42:1"
+},
+"H5337": {
+"x": "natsal",
+"c": "verbo",
+"p": "livrar, resgatar, escapar, arrancar do perigo"
+},
+"H5375": {
+"x": "nasa",
+"c": "verbo",
+"p": "levantar, carregar, suportar, perdoar/remover culpa",
+"u": "Êx 34:7; Sl 32:1"
+},
+"H5414": {
+"x": "natan",
+"c": "verbo",
+"p": "dar, entregar, colocar, permitir, conceder"
+},
+"H5437": {
+"x": "savav",
+"c": "verbo",
+"p": "rodear, cercar, virar, circundar"
+},
+"H5439": {
+"x": "saviv",
+"c": "advérbio",
+"p": "ao redor, em volta, por todos os lados"
+},
+"H5493": {
+"x": "sur",
+"c": "verbo",
+"p": "desviar-se, afastar-se, retirar, remover"
+},
+"H5553": {
+"x": "sela",
+"c": "substantivo masculino",
+"p": "rocha, penhasco, fortaleza rochosa"
+},
+"H5608": {
+"x": "safar",
+"c": "verbo",
+"p": "contar, enumerar, relatar, declarar"
+},
+"H5612": {
+"x": "sefer",
+"c": "substantivo masculino",
+"p": "livro, documento, carta, registro"
+},
+"H5647": {
+"x": "avad",
+"c": "verbo",
+"p": "servir, trabalhar, cultivar, adorar/servir a Deus",
+"u": "Js 24:15; Êx 3:12"
+},
+"H5650": {
+"x": "eved",
+"c": "substantivo masculino",
+"p": "servo, escravo, funcionário; servo do SENHOR como título honroso",
+"u": "Is 42:1; Js 1:1"
+},
+"H5674": {
+"x": "avar",
+"c": "verbo",
+"p": "passar, atravessar, transgredir, passar por cima"
+},
+"H5704": {
+"x": "ad",
+"c": "preposição",
+"p": "até, até que, enquanto, eternidade conforme o contexto"
+},
+"H5707": {
+"x": "ed",
+"c": "substantivo masculino",
+"p": "testemunha, testemunho"
+},
+"H5715": {
+"x": "edut",
+"c": "substantivo feminino",
+"p": "testemunho, ordenança/testemunho da aliança"
+},
+"H5750": {
+"x": "od",
+"c": "advérbio",
+"p": "ainda, outra vez, além disso, enquanto"
+},
+"H5769": {
+"x": "olam",
+"c": "substantivo masculino",
+"p": "eternidade, tempo longínquo, para sempre; era antiga ou futura",
+"u": "Sl 90:2; Ec 3:11"
+},
+"H5771": {
+"x": "avon",
+"c": "substantivo masculino",
+"p": "iniquidade, culpa, punição da culpa; perversidade",
+"u": "Is 53:5-6; Sl 51:2"
+},
+"H5800": {
+"x": "azav",
+"c": "verbo",
+"p": "deixar, abandonar, desamparar, soltar"
+},
+"H5869": {
+"x": "ayin",
+"c": "substantivo feminino",
+"p": "olho; também fonte, nascente"
+},
+"H5892": {
+"x": "ir",
+"c": "substantivo feminino",
+"p": "cidade, povoado"
+},
+"H5921": {
+"x": "al",
+"c": "preposição",
+"p": "sobre, acima de, contra, acerca de, por causa de"
+},
+"H5927": {
+"x": "alah",
+"c": "verbo",
+"p": "subir, ascender, elevar-se, oferecer (holocausto)"
+},
+"H5930": {
+"x": "olah",
+"c": "substantivo feminino",
+"p": "holocausto, oferta queimada inteira no altar"
+},
+"H5945": {
+"x": "Elyon",
+"c": "adjetivo",
+"p": "Altíssimo; título de Deus, o Deus Altíssimo",
+"u": "Gn 14:18; Sl 91:1"
+},
+"H5971": {
+"x": "am",
+"c": "substantivo masculino",
+"p": "povo, nação, parentela; o povo de Deus"
+},
+"H5973": {
+"x": "im",
+"c": "preposição",
+"p": "com, junto de, na companhia de"
+},
+"H5975": {
+"x": "amad",
+"c": "verbo",
+"p": "ficar de pé, permanecer, resistir, servir diante de"
+},
+"H6030": {
+"x": "anah",
+"c": "verbo",
+"p": "responder, atender, testemunhar; também afligir/humilhar em outra raiz homônima"
+},
+"H6086": {
+"x": "ets",
+"c": "substantivo masculino",
+"p": "árvore, madeira, lenha, poste"
+},
+"H6098": {
+"x": "etsah",
+"c": "substantivo feminino",
+"p": "conselho, plano, propósito"
+},
+"H6213": {
+"x": "asah",
+"c": "verbo",
+"p": "fazer, produzir, realizar, agir"
+},
+"H6235": {
+"x": "eser",
+"c": "numeral",
+"p": "dez"
+},
+"H6240": {
+"x": "asar",
+"c": "numeral",
+"p": "dez em compostos (onze a dezenove); -teen"
+},
+"H6242": {
+"x": "esrim",
+"c": "numeral",
+"p": "vinte"
+},
+"H6256": {
+"x": "et",
+"c": "substantivo feminino",
+"p": "tempo, ocasião, época, momento determinado",
+"u": "Ec 3:1"
+},
+"H6258": {
+"x": "attah",
+"c": "advérbio",
+"p": "agora, neste momento, pois bem"
+},
+"H6299": {
+"x": "padah",
+"c": "verbo",
+"p": "resgatar mediante preço, remir, libertar"
+},
+"H6310": {
+"x": "peh",
+"c": "substantivo masculino",
+"p": "boca, abertura, ordem/fala"
+},
+"H6419": {
+"x": "palal",
+"c": "verbo",
+"p": "orar, interceder, suplicar; também julgar em outro uso"
+},
+"H6440": {
+"x": "panim",
+"c": "substantivo masculino",
+"p": "face, rosto, presença; diante de (lifnei)",
+"u": "Êx 33:14; Sl 27:8"
+},
+"H6485": {
+"x": "paqad",
+"c": "verbo",
+"p": "visitar, cuidar, inspecionar, punir, designar, contar"
+},
+"H6588": {
+"x": "pesha",
+"c": "substantivo masculino",
+"p": "transgressão, rebelião, ofensa deliberada contra Deus",
+"u": "Sl 51:1; Is 53:5"
+},
+"H6607": {
+"x": "petach",
+"c": "substantivo masculino",
+"p": "porta, entrada, abertura"
+},
+"H6629": {
+"x": "tson",
+"c": "substantivo masculino",
+"p": "rebanho de ovelhas e cabras, gado miúdo"
+},
+"H6635": {
+"x": "tsava",
+"c": "substantivo masculino",
+"p": "exército, hoste, serviço; SENHOR dos Exércitos (YHWH Tsevaot)",
+"u": "1Sm 1:3; Is 6:3"
+},
+"H6662": {
+"x": "tsaddiq",
+"c": "adjetivo",
+"p": "justo, reto, íntegro; o justo que vive pela fé",
+"u": "Hc 2:4; Pv 10:25"
+},
+"H6664": {
+"x": "tsedeq",
+"c": "substantivo masculino",
+"p": "justiça, retidão, o que é direito",
+"u": "Sl 45:7; Is 45:8"
+},
+"H6666": {
+"x": "tsedaqah",
+"c": "substantivo feminino",
+"p": "justiça, retidão, ato justo; a justiça de Deus e a conduta justa do seu povo",
+"u": "Gn 15:6; Am 5:24; Is 61:10"
+},
+"H6680": {
+"x": "tsavah",
+"c": "verbo",
+"p": "ordenar, mandar, incumbir, comandar"
+},
+"H6697": {
+"x": "tsur",
+"c": "substantivo masculino",
+"p": "rocha, penhasco; Deus como Rocha firme",
+"u": "Dt 32:4; Sl 18:2"
+},
+"H6726": {
+"x": "Tsiyon",
+"c": "nome próprio",
+"p": "Sião; colina e cidade de Jerusalém, povo de Deus"
+},
+"H6828": {
+"x": "tsafon",
+"c": "substantivo masculino",
+"p": "norte, lado norte"
+},
+"H6918": {
+"x": "qadosh",
+"c": "adjetivo",
+"p": "santo, sagrado, separado; 'Santo, santo, santo é o SENHOR'",
+"u": "Is 6:3; Lv 19:2"
+},
+"H6942": {
+"x": "qadash",
+"c": "verbo",
+"p": "santificar, consagrar, ser santo, separar para Deus",
+"u": "Lv 20:7-8; Êx 20:8"
+},
+"H6944": {
+"x": "qodesh",
+"c": "substantivo masculino",
+"p": "santidade, coisa santa, santuário; separado para Deus",
+"u": "Êx 3:5; Sl 29:2"
+},
+"H6963": {
+"x": "qol",
+"c": "substantivo masculino",
+"p": "voz, som, ruído, trovão"
+},
+"H6965": {
+"x": "qum",
+"c": "verbo",
+"p": "levantar-se, erguer-se, estabelecer-se, cumprir-se"
+},
+"H7045": {
+"x": "qelalah",
+"c": "substantivo feminino",
+"p": "maldição, imprecação"
+},
+"H7121": {
+"x": "qara",
+"c": "verbo",
+"p": "chamar, clamar, invocar, proclamar, ler em voz alta; invocar o nome do SENHOR",
+"u": "Gn 4:26; Jl 2:32"
+},
+"H7126": {
+"x": "qarav",
+"c": "verbo",
+"p": "aproximar-se, chegar perto, apresentar oferta"
+},
+"H7130": {
+"x": "qerev",
+"c": "substantivo masculino",
+"p": "interior, meio, entranhas; no meio de, dentro de"
+},
+"H7200": {
+"x": "raah",
+"c": "verbo",
+"p": "ver, olhar, perceber, experimentar; Deus proverá (forma ligada a YHWH Yireh)",
+"u": "Gn 22:14"
+},
+"H7218": {
+"x": "rosh",
+"c": "substantivo masculino",
+"p": "cabeça, chefe, topo, princípio, melhor parte"
+},
+"H7223": {
+"x": "rishon",
+"c": "adjetivo",
+"p": "primeiro, anterior, principal"
+},
+"H7227": {
+"x": "rav",
+"c": "adjetivo",
+"p": "muito, muitos, grande, suficiente"
+},
+"H7229": {
+"x": "rab",
+"c": "adjetivo",
+"p": "grande, chefe, principal (aramaico)"
+},
+"H7230": {
+"x": "rov",
+"c": "substantivo masculino",
+"p": "multidão, abundância, grande quantidade, maioria"
+},
+"H7235": {
+"x": "ravah",
+"c": "verbo",
+"p": "multiplicar, aumentar, tornar-se muito/grande"
+},
+"H7272": {
+"x": "regel",
+"c": "substantivo feminino",
+"p": "pé, perna, passo"
+},
+"H7307": {
+"x": "ruach",
+"c": "substantivo feminino",
+"p": "espírito, vento, sopro, fôlego; o Espírito de Deus que cria, capacita e renova",
+"u": "Gn 1:2; Ez 37:14; Jl 2:28"
+},
+"H7308": {
+"x": "ruach",
+"c": "substantivo feminino",
+"p": "forma aramaica de espírito/vento (Daniel e Esdras)"
+},
+"H7311": {
+"x": "rum",
+"c": "verbo",
+"p": "levantar, exaltar, erguer, ser alto/exaltado"
+},
+"H7451": {
+"x": "ra",
+"c": "adjetivo",
+"p": "mau, ruim, perverso; também substantivo, o mal, calamidade"
+},
+"H7453": {
+"x": "rea",
+"c": "substantivo masculino",
+"p": "próximo, amigo, companheiro, outro; amarás o teu próximo",
+"u": "Lv 19:18"
+},
+"H7462": {
+"x": "raah",
+"c": "verbo",
+"p": "pastorear, apascentar, cuidar do rebanho; o SENHOR é meu pastor (ro'i)",
+"u": "Sl 23:1; Ez 34"
+},
+"H7523": {
+"x": "ratsach",
+"c": "verbo",
+"p": "assassinar, matar ilegitimamente; 'não matarás'",
+"u": "Êx 20:13"
+},
+"H7563": {
+"x": "rasha",
+"c": "adjetivo",
+"p": "ímpio, perverso, culpado; também substantivo, o ímpio"
+},
+"H7592": {
+"x": "shaal",
+"c": "verbo",
+"p": "perguntar, pedir, consultar, emprestar"
+},
+"H7621": {
+"x": "shevuah",
+"c": "substantivo feminino",
+"p": "juramento, voto solene"
+},
+"H7626": {
+"x": "shevet",
+"c": "substantivo masculino",
+"p": "vara, cetro, tribo"
+},
+"H7650": {
+"x": "shava",
+"c": "verbo",
+"p": "jurar, fazer juramento; também sete em raiz afim"
+},
+"H7651": {
+"x": "sheva",
+"c": "numeral",
+"p": "sete"
+},
+"H7704": {
+"x": "sadeh",
+"c": "substantivo masculino",
+"p": "campo, terra cultivada, território aberto"
+},
+"H7706": {
+"x": "Shaddai",
+"c": "nome próprio",
+"p": "o Todo-Poderoso (El Shaddai), título de Deus",
+"u": "Gn 17:1; Êx 6:3"
+},
+"H7725": {
+"x": "shuv",
+"c": "verbo",
+"p": "voltar, retornar, arrepender-se, restaurar; voltar para Deus",
+"u": "Jl 2:12-13; Ml 3:7"
+},
+"H7760": {
+"x": "sum",
+"c": "verbo",
+"p": "colocar, pôr, estabelecer, designar, fazer"
+},
+"H7812": {
+"x": "shachah",
+"c": "verbo",
+"p": "prostrar-se, adorar, curvar-se em reverência",
+"u": "Sl 95:6; Êx 34:8"
+},
+"H7901": {
+"x": "shakhav",
+"c": "verbo",
+"p": "deitar-se, jazer, dormir, repousar"
+},
+"H7965": {
+"x": "shalom",
+"c": "substantivo masculino",
+"p": "paz, bem-estar, integridade, prosperidade, harmonia; dom de Deus",
+"u": "Nm 6:26; Is 9:6; Jr 29:11"
+},
+"H7969": {
+"x": "shalosh",
+"c": "numeral",
+"p": "três"
+},
+"H7970": {
+"x": "shloshim",
+"c": "numeral",
+"p": "trinta"
+},
+"H7971": {
+"x": "shalach",
+"c": "verbo",
+"p": "enviar, mandar, estender, soltar, deixar ir"
+},
+"H7999": {
+"x": "shalem",
+"c": "adjetivo",
+"p": "íntegro, completo, perfeito, em paz; coração íntegro"
+},
+"H8010": {
+"x": "Shelomoh",
+"c": "nome próprio",
+"p": "Salomão, rei de Israel, filho de Davi"
+},
+"H8033": {
+"x": "sham",
+"c": "advérbio",
+"p": "ali, lá, naquele lugar"
+},
+"H8034": {
+"x": "shem",
+"c": "substantivo masculino",
+"p": "nome, reputação, fama; o Nome de Deus, sua pessoa e caráter",
+"u": "Êx 3:15; Sl 8:1"
+},
+"H8055": {
+"x": "samach",
+"c": "verbo",
+"p": "alegrar-se, regozijar-se, alegrar"
+},
+"H8064": {
+"x": "shamayim",
+"c": "substantivo masculino",
+"p": "céus, céu, firmamento; morada de Deus (forma plural)",
+"u": "Gn 1:1; Sl 19:1"
+},
+"H8081": {
+"x": "shemen",
+"c": "substantivo masculino",
+"p": "azeite, óleo, gordura; unção e alegria"
+},
+"H8085": {
+"x": "shama",
+"c": "verbo",
+"p": "ouvir, escutar, atender, obedecer; 'Ouve, Israel' (Shemá)",
+"u": "Dt 6:4"
+},
+"H8104": {
+"x": "shamar",
+"c": "verbo",
+"p": "guardar, observar, preservar, cuidar, cumprir"
+},
+"H8141": {
+"x": "shanah",
+"c": "substantivo feminino",
+"p": "ano; também repetir/segunda vez em formas verbais afins"
+},
+"H8145": {
+"x": "sheni",
+"c": "adjetivo",
+"p": "segundo"
+},
+"H8147": {
+"x": "shenayim",
+"c": "numeral",
+"p": "dois, par, segundo em alguns usos"
+},
+"H8179": {
+"x": "shaar",
+"c": "substantivo masculino",
+"p": "porta da cidade, portão; lugar de juízo e comércio"
+},
+"H8193": {
+"x": "safah",
+"c": "substantivo feminino",
+"p": "lábio, língua/idioma, margem/borda"
+},
+"H8199": {
+"x": "shafat",
+"c": "verbo",
+"p": "julgar, governar, decidir, fazer justiça, vindicar"
+},
+"H8266": {
+"x": "shaqar",
+"c": "verbo",
+"p": "mentir, enganar, agir falsamente"
+},
+"H8267": {
+"x": "sheqer",
+"c": "substantivo masculino",
+"p": "mentira, falsidade, engano"
+},
+"H8269": {
+"x": "sar",
+"c": "substantivo masculino",
+"p": "príncipe, chefe, oficial, comandante"
+},
+"H8337": {
+"x": "shesh",
+"c": "numeral",
+"p": "seis; também linho fino em outro uso"
+},
+"H8354": {
+"x": "shatah",
+"c": "verbo",
+"p": "beber"
+},
+"H8378": {
+"x": "taavah",
+"c": "substantivo feminino",
+"p": "desejo, anseio, cobiça, apetite"
+},
+"H8394": {
+"x": "tevunah",
+"c": "substantivo feminino",
+"p": "entendimento, inteligência, discernimento"
+},
+"H8426": {
+"x": "todah",
+"c": "substantivo feminino",
+"p": "ação de graças, louvor, oferta de gratidão, confissão"
+},
+"H8432": {
+"x": "tavek",
+"c": "substantivo masculino",
+"p": "meio, interior, centro; no meio de"
+},
+"H8451": {
+"x": "torah",
+"c": "substantivo feminino",
+"p": "instrução, ensino, lei; a instrução de Deus, a Lei de Moisés",
+"u": "Sl 19:7; Js 1:8"
+},
+"H8454": {
+"x": "tushiyyah",
+"c": "substantivo feminino",
+"p": "sabedoria sólida, bom êxito, capacidade"
+},
+"H8478": {
+"x": "tachat",
+"c": "preposição",
+"p": "debaixo de, em lugar de, em vez de"
+},
+"H8535": {
+"x": "tamim",
+"c": "adjetivo",
+"p": "íntegro, perfeito, sem defeito, irrepreensível",
+"u": "Gn 17:1; Sl 19:7"
+},
+"H8605": {
+"x": "tefillah",
+"c": "substantivo feminino",
+"p": "oração, súplica, intercessão",
+"u": "Sl 65:2; 1Rs 8"
+}
+}
