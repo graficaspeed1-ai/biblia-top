@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bíblia Top — estudo com Strong</title>
+<meta name="description" content="Leitor bíblico em português com consulta Strong hebraico/grego e modos de estudo.">
+<meta name="theme-color" content="#7c2d12">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--bg:#faf6ef;--card:#fffdf8;--ink:#292524;--mut:#78716c;--acc:#9a3412;--accsoft:#ffedd5;--line:#e7ddd0;--ok:#166534;--err:#b91c1c;--s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:32px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:128px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);padding:var(--s3);border-bottom:1px solid var(--line)}
+h1{font-size:22px;margin:0}h1 span{color:var(--acc)}
+.sub{font-size:12px;color:var(--mut);margin-top:2px}
+main{max-width:760px;margin:0 auto;padding:var(--s3)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:var(--s3);margin-bottom:var(--s3)}
+label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);display:block;margin-bottom:var(--s1)}
+select,input,textarea{width:100%;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+select:focus,input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.row{display:flex;gap:var(--s2);flex-wrap:wrap}.row>*{flex:1;min-width:110px}
+button{font-size:15px;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;padding:12px 14px;cursor:pointer;transition:transform .1s}
+button:active{transform:scale(.97)}button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+button.chip{border-radius:99px;padding:8px 14px;font-size:13px}
+button.chip.on{background:var(--accsoft);border-color:var(--acc);color:var(--acc)}
+.verse{padding:10px 8px;border-radius:10px;line-height:1.65;font-size:17px;cursor:pointer}
+.verse:active{background:var(--accsoft)}.verse.sel{background:var(--accsoft)}
+.verse b{color:var(--acc);font-size:12px;vertical-align:super;margin-right:4px}
+.verse .fav{color:var(--acc)}
+h2{font-size:28px;margin:0 0 4px}.ref{color:var(--mut);font-size:13px;margin-bottom:var(--s3)}
+.skel{height:18px;border-radius:8px;background:linear-gradient(90deg,#eee3d3 25%,#f7efe2 50%,#eee3d3 75%);background-size:200% 100%;animation:sh 1.2s infinite;margin:10px 0}
+@keyframes sh{to{background-position:-200% 0}}
+@media(prefers-reduced-motion:reduce){.skel{animation:none}button{transition:none}}
+.pill{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));width:min(520px,calc(100vw - 32px));height:68px;background:var(--card);border:1px solid var(--line);border-radius:99px;box-shadow:0 8px 28px rgba(41,37,36,.18);display:flex;z-index:30;padding:6px}
+.pill button{flex:1;border:0;background:transparent;border-radius:99px;font-size:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:52px}
+.pill button.on{background:var(--accsoft);color:var(--acc)}
+.pill .ic{font-size:19px;line-height:1}
+#toast{position:fixed;left:50%;transform:translateX(-50%) translateY(20px);bottom:calc(96px + env(safe-area-inset-bottom));background:#292524;color:#fff;padding:12px 18px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:90vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%)}
+.sheet{position:fixed;inset:auto 0 0 0;background:var(--card);border-radius:20px 20px 0 0;box-shadow:0 -8px 32px rgba(0,0,0,.25);padding:var(--s4) var(--s3) calc(var(--s4) + env(safe-area-inset-bottom));z-index:40;max-height:82vh;overflow:auto}
+.sheet[hidden]{display:none}.scrim{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:39}.scrim[hidden]{display:none}
+.lemma{font-size:34px;line-height:1.3}.xlit{color:var(--mut);font-style:italic}
+.kv{font-size:14px;line-height:1.6;margin:8px 0}.kv b{color:var(--acc)}
+.empty{text-align:center;color:var(--mut);padding:var(--s5) var(--s3);line-height:1.6}
+.result{padding:12px 8px;border-bottom:1px solid var(--line);cursor:pointer;line-height:1.55}
+.result b{color:var(--acc)}
+pre.study{white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.65;margin:0}
+.modegrid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2)}
+.modegrid button{text-align:left;min-height:64px}.modegrid small{display:block;color:var(--mut);font-weight:400;margin-top:2px}
+.tag{display:inline-block;background:var(--accsoft);color:var(--acc);font-size:11px;font-weight:700;border-radius:99px;padding:2px 8px;margin-left:6px}
+.err{color:var(--err);font-size:13px;margin-top:6px}.hint{color:var(--mut);font-size:13px;line-height:1.55}
+.quizopt{display:block;width:100%;text-align:left;margin:6px 0}
+.quizopt.right{border-color:var(--ok);background:#dcfce7}.quizopt.wrong{border-color:var(--err);background:#fee2e2}
+footer{max-width:760px;margin:0 auto;padding:0 var(--s3);color:var(--mut);font-size:12px;line-height:1.6}
+.view[hidden]{display:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Bíblia <span>Top</span></h1>
+  <div class="sub">Leitura · Strong hebraico/grego · estudo no seu método</div>
+</header>
+<main>
+  <!-- LER -->
+  <section class="view" id="view-ler">
+    <div class="card">
+      <div class="row">
+        <div style="flex:2"><label for="book">Livro</label><select id="book"></select></div>
+        <div><label for="chapter">Capítulo</label><select id="chapter"></select></div>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <div><label for="version">Tradução</label>
+          <select id="version">
+            <option value="arc1911">ARC 1911 (domínio público)</option>
+            <option value="blivre">Bíblia Livre (CC BY 3.0 BR)</option>
+          </select></div>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <button id="prevCh">← Anterior</button>
+        <button id="listenCh">Ouvir capítulo</button>
+        <button id="nextCh">Próximo →</button>
+      </div>
+      <p class="hint" style="margin:10px 0 0">Toque num versículo para favoritar, copiar, compartilhar ou ouvir.</p>
+    </div>
+    <div class="card" id="reader"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+  </section>
+
+  <!-- BUSCAR -->
+  <section class="view" id="view-buscar" hidden>
+    <div class="card">
+      <label for="q">Referência, palavra ou Strong</label>
+      <input id="q" inputmode="search" placeholder="Ex.: João 1:1 · graça · G3056 · logos · H1254 · bara">
+      <div class="err" id="qerr"></div>
+      <div class="row" style="margin-top:12px"><button class="primary" id="doSearch">Buscar</button></div>
+      <p class="hint">Busca sem acento: “graca” acha “graça”. Strong por código (G3056, H1254) ou transliteração (logos, bara).</p>
+    </div>
+    <div class="card" id="searchOut"><div class="empty">Nada buscado ainda.<br>Digite uma referência, uma palavra ou um código Strong.</div></div>
+  </section>
+
+  <!-- ESTUDAR -->
+  <section class="view" id="view-estudar" hidden>
+    <div class="card">
+      <label>Trecho do capítulo aberto</label>
+      <div class="row">
+        <div><label for="vFrom">Do versículo</label><input id="vFrom" type="number" min="1" value="1"></div>
+        <div><label for="vTo">Até</label><input id="vTo" type="number" min="1" value="5"></div>
+      </div>
+      <div class="err" id="verr"></div>
+      <p class="hint" id="studyRef"></p>
+    </div>
+    <div class="card">
+      <label>Modo de estudo (suas skills)</label>
+      <div class="modegrid" id="modes"></div>
+    </div>
+    <div class="card" id="studyOut"><div class="empty">Escolha um modo acima.<br>O roteiro nasce do texto aberto, na sua estrutura e perspectiva arminiana.</div></div>
+  </section>
+
+  <!-- SALVOS -->
+  <section class="view" id="view-salvos" hidden>
+    <div class="card"><label>Versículos favoritos</label><div id="favs"></div></div>
+    <div class="card"><label>Estudos salvos</label><div id="studies"></div></div>
+    <div class="card"><label>Caderno de erros (Examinador)</label><div id="errors"></div></div>
+  </section>
+</main>
+<footer>
+  Texto: Almeida Revista e Corrigida 1911 (domínio público) e Bíblia Livre 2018 (CC BY 3.0 BR), via bible-api.com.
+  Dicionários Strong: Open Scriptures (CC BY-SA), definições originais em inglês de James Strong (1890/1894).
+  Limitação honesta: sem interlinear palavra a palavra nesta versão — a consulta Strong é por código/transliteração.
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true"></div>
+<div id="toast" role="status"></div>
+
+<nav class="pill" aria-label="Navegação">
+  <button data-view="ler" class="on"><span class="ic">📖</span>Ler</button>
+  <button data-view="estudar"><span class="ic">✦</span>Estudar</button>
+  <button data-view="buscar"><span class="ic">⌕</span>Buscar</button>
+  <button data-view="salvos"><span class="ic">★</span>Salvos</button>
+</nav>
+
+<script>
+"use strict";
+const BOOKS=[["GEN","Gênesis",50],["EXO","Êxodo",40],["LEV","Levítico",27],["NUM","Números",36],["DEU","Deuteronômio",34],["JOS","Josué",24],["JDG","Juízes",21],["RUT","Rute",4],["1SA","1 Samuel",31],["2SA","2 Samuel",24],["1KI","1 Reis",22],["2KI","2 Reis",25],["1CH","1 Crônicas",29],["2CH","2 Crônicas",36],["EZR","Esdras",10],["NEH","Neemias",13],["EST","Ester",10],["JOB","Jó",42],["PSA","Salmos",150],["PRO","Provérbios",31],["ECC","Eclesiastes",12],["SNG","Cânticos",8],["ISA","Isaías",66],["JER","Jeremias",52],["LAM","Lamentações",5],["EZK","Ezequiel",48],["DAN","Daniel",12],["HOS","Oséias",14],["JOL","Joel",3],["AMO","Amós",9],["OBA","Obadias",1],["JON","Jonas",4],["MIC","Miquéias",7],["NAM","Naum",3],["HAB","Habacuque",3],["ZEP","Sofonias",3],["HAG","Ageu",2],["ZEC","Zacarias",14],["MAL","Malaquias",4],["MAT","Mateus",28],["MRK","Marcos",16],["LUK","Lucas",24],["JHN","João",21],["ACT","Atos",28],["ROM","Romanos",16],["1CO","1 Coríntios",16],["2CO","2 Coríntios",13],["GAL","Gálatas",6],["EPH","Efésios",6],["PHP","Filipenses",4],["COL","Colossenses",4],["1TH","1 Tessalonicenses",5],["2TH","2 Tessalonicenses",3],["1TI","1 Timóteo",6],["2TI","2 Timóteo",4],["TIT","Tito",3],["PHM","Filemom",1],["HEB","Hebreus",13],["JAS","Tiago",5],["1PE","1 Pedro",5],["2PE","2 Pedro",3],["1JN","1 João",5],["2JN","2 João",1],["3JN","3 João",1],["JUD","Judas",1],["REV","Apocalipse",22]];
+const $=id=>document.getElementById(id);
+const norm=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem("bt:"+k))??d}catch(e){return d}},set(k,v){localStorage.setItem("bt:"+k,JSON.stringify(v))}};
+let toastT;function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("show"),2600)}
+let ARC=null, cur={book:"JHN",ch:1,version:"arc1911",verses:[]};
+const bookName=id=>(BOOKS.find(b=>b[0]===id)||[])[1]||id;
+const bookChs=id=>(BOOKS.find(b=>b[0]===id)||[])[2]||1;
+
+/* navegação */
+document.querySelectorAll(".pill button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".pill button").forEach(x=>x.classList.toggle("on",x===b));
+  ["ler","estudar","buscar","salvos"].forEach(v=>$("view-"+v).hidden=v!==b.dataset.view);
+  if(b.dataset.view==="salvos")renderSaved();
+  if(b.dataset.view==="estudar")syncStudyRef();
+  window.scrollTo({top:0});
+});
+function goView(v){document.querySelector('.pill button[data-view="'+v+'"]').click()}
+
+/* leitor */
+function fillBooks(){$("book").innerHTML=BOOKS.map(b=>`<option value="${b[0]}">${b[1]}</option>`).join("")}
+function fillChapters(){const n=bookChs(cur.book);$("chapter").innerHTML=Array.from({length:n},(_,i)=>`<option value="${i+1}">${i+1}</option>`).join("");$("chapter").value=cur.ch}
+async function loadARC(){if(ARC)return ARC;const r=await fetch("data/arc1911.json");if(!r.ok)throw new Error("dados");ARC=await r.json();return ARC}
+async function loadChapter(book,ch,version){
+  cur.book=book;cur.ch=ch;cur.version=version||cur.version;
+  $("book").value=book;fillChapters();$("version").value=cur.version;
+  $("reader").innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div><div class="skel"></div>';
+  try{
+    let verses;
+    if(cur.version==="arc1911"){const d=await loadARC();verses=d[book].chapters[String(ch)]}
+    else{const r=await fetch(`https://bible-api.com/${book}${ch}?translation=blivre`);if(!r.ok)throw new Error("api");const d=await r.json();verses=d.verses.map(v=>v.text.trim())}
+    if(!verses||!verses.length)throw new Error("vazio");
+    cur.verses=verses;
+    store.set("pos",{book,ch,version:cur.version});
+    const favs=store.get("favs",[]);
+    $("reader").innerHTML=`<h2>${esc(bookName(book))} ${ch}</h2><div class="ref">${cur.version==="arc1911"?"ARC 1911 · domínio público":"Bíblia Livre · CC BY 3.0 BR"}</div>`+
+      verses.map((t,i)=>{const fav=favs.some(f=>f.book===book&&f.ch===ch&&f.v===i+1);
+        return `<div class="verse" data-v="${i+1}" tabindex="0"><b>${i+1}</b>${esc(t)}${fav?' <span class="fav">★</span>':""}</div>`}).join("");
+    document.querySelectorAll(".verse").forEach(el=>el.onclick=()=>verseSheet(+el.dataset.v));
+    syncStudyRef();
+  }catch(e){
+    $("reader").innerHTML='<div class="empty">Não consegui carregar este capítulo.<br>Confira a internet e tente de novo.<br><br><button class="primary" onclick="loadChapter(cur.book,cur.ch)">Tentar novamente</button></div>';
+  }
+}
+$("book").onchange=e=>loadChapter(e.target.value,1);
+$("chapter").onchange=e=>loadChapter(cur.book,+e.target.value);
+$("version").onchange=e=>loadChapter(cur.book,cur.ch,e.target.value);
+function step(dir){let{book,ch}=cur;ch+=dir;const i=BOOKS.findIndex(b=>b[0]===book);
+  if(ch<1){if(i===0)return toast("Você está no primeiro capítulo.");book=BOOKS[i-1][0];ch=bookChs(book)}
+  if(ch>bookChs(book)){if(i===BOOKS.length-1)return toast("Você chegou ao fim da Bíblia.");book=BOOKS[i+1][0];ch=1}
+  loadChapter(book,ch);window.scrollTo({top:0})}
+$("prevCh").onclick=()=>step(-1);$("nextCh").onclick=()=>step(1);
+function speak(text){if(!("speechSynthesis" in window))return toast("Este aparelho não tem voz de leitura.");
+  speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="pt-BR";speechSynthesis.speak(u)}
+$("listenCh").onclick=()=>{if(cur.verses.length)speak(`${bookName(cur.book)}, capítulo ${cur.ch}. `+cur.verses.join(" "))};
+
+/* folha inferior */
+function sheet(html){$("sheet").innerHTML=html;$("sheet").hidden=false;$("scrim").hidden=false}
+function closeSheet(){$("sheet").hidden=true;$("scrim").hidden=true}
+$("scrim").onclick=closeSheet;
+async function copyText(t){try{await navigator.clipboard.writeText(t);toast("Copiado.")}catch(e){toast("Não deu para copiar neste aparelho.")}}
+function verseSheet(v){
+  const text=cur.verses[v-1],ref=`${bookName(cur.book)} ${cur.ch}:${v}`;
+  const favs=store.get("favs",[]),isFav=favs.some(f=>f.book===cur.book&&f.ch===cur.ch&&f.v===v);
+  sheet(`<label>${esc(ref)}</label><p style="font-size:17px;line-height:1.65">${esc(text)}</p>
+  <div class="row"><button id="shFav">${isFav?"★ Remover favorito":"☆ Favoritar"}</button><button id="shCopy">Copiar</button></div>
+  <div class="row" style="margin-top:8px"><button id="shShare">Compartilhar</button><button id="shListen">Ouvir</button></div>
+  <div class="row" style="margin-top:8px"><button id="shStudy">Estudar este versículo</button><button onclick="closeSheet()">Fechar</button></div>`);
+  $("shFav").onclick=()=>{let f=store.get("favs",[]);
+    if(isFav)f=f.filter(x=>!(x.book===cur.book&&x.ch===cur.ch&&x.v===v));
+    else f.unshift({book:cur.book,ch:cur.ch,v,text});
+    store.set("favs",f);closeSheet();toast(isFav?"Favorito removido.":"Versículo favoritado.");loadChapter(cur.book,cur.ch)};
+  $("shCopy").onclick=()=>copyText(`"${text}" (${ref})`);
+  $("shShare").onclick=async()=>{const t=`"${text}" (${ref})`;
+    if(navigator.share){try{await navigator.share({text:t})}catch(e){}}else copyText(t)};
+  $("shListen").onclick=()=>speak(`${ref}. ${text}`);
+  $("shStudy").onclick=()=>{closeSheet();$("vFrom").value=v;$("vTo").value=v;goView("estudar")};
+}
+
+/* Strong */
+const STRONG_URL={G:"https://raw.githubusercontent.com/openscriptures/strongs/master/greek/strongs-greek-dictionary.js",
+                  H:"https://raw.githubusercontent.com/openscriptures/strongs/master/hebrew/strongs-hebrew-dictionary.js"};
+const strongCache={};
+async function loadStrong(letter){
+  if(strongCache[letter])return strongCache[letter];
+  const cached=store.get("strong"+letter,null);
+  if(cached){strongCache[letter]=cached;return cached}
+  const r=await fetch(STRONG_URL[letter]);if(!r.ok)throw new Error("strong");
+  const txt=await r.text();
+  const json=txt.slice(txt.indexOf("{"),txt.lastIndexOf("}")+1);
+  const d=JSON.parse(json);strongCache[letter]=d;
+  try{store.set("strong"+letter,d)}catch(e){/* grande demais p/ localStorage: fica em memória */}
+  return d;
+}
+function strongSheet(code,entry){
+  const rtl=code[0]==="H"?' dir="rtl"':"";
+  sheet(`<label>Strong ${esc(code)} · ${code[0]==="G"?"grego":"hebraico"}</label>
+  <div class="lemma"${rtl}>${esc(entry.lemma||"")}</div>
+  <div class="xlit">${esc(entry.xlit||entry.translit||"")}${entry.pron?" · "+esc(entry.pron):""}</div>
+  ${entry.derivation?`<p class="kv"><b>Origem:</b> ${esc(entry.derivation)}</p>`:""}
+  ${entry.strongs_def?`<p class="kv"><b>Definição (Strong, em inglês):</b> ${esc(entry.strongs_def)}</p>`:""}
+  ${entry.kjv_def?`<p class="kv"><b>Usos na KJV:</b> ${esc(entry.kjv_def)}</p>`:""}
+  <p class="hint">Dicionário Open Scriptures (CC BY-SA). O sentido no versículo depende do contexto — exegese, não só dicionário.</p>
+  <div class="row"><button id="stCopy">Copiar verbete</button><button onclick="closeSheet()">Fechar</button></div>`);
+  $("stCopy").onclick=()=>copyText(`${code} ${entry.lemma||""} (${entry.xlit||entry.translit||""}) — ${entry.strongs_def||""}`);
+}
+async function openStrong(code){
+  code=code.toUpperCase();
+  sheet('<div class="skel"></div><div class="skel"></div>');
+  try{const d=await loadStrong(code[0]);const e=d[code];
+    if(!e){sheet(`<div class="empty">Código ${esc(code)} não encontrado.<br><br><button onclick="closeSheet()">Fechar</button></div>`);return}
+    strongSheet(code,e);
+  }catch(err){sheet('<div class="empty">Não consegui baixar o dicionário Strong.<br>Confira a internet e tente de novo.<br><br><button onclick="closeSheet()">Fechar</button></div>')}
+}
+
+/* busca */
+function parseRef(q){
+  const m=norm(q).match(/^(.+?)\s*(\d+)(?:\s*[:.]\s*(\d+))?$/);if(!m)return null;
+  const name=m[1].trim();
+  const b=BOOKS.find(x=>norm(x[1])===name)||BOOKS.find(x=>norm(x[1]).startsWith(name)&&name.length>=3);
+  if(!b)return null;
+  const ch=+m[2];if(ch<1||ch>b[2])return null;
+  return{book:b[0],ch,v:m[3]?+m[3]:null};
+}
+async function doSearch(){
+  const q=$("q").value.trim();$("qerr").textContent="";
+  if(!q){$("qerr").textContent="Digite algo para buscar.";$("q").focus();return}
+  const out=$("searchOut");out.innerHTML='<div class="skel"></div><div class="skel"></div>';
+  const code=q.toUpperCase().replace(/\s/g,"");
+  if(/^[GH]\d{1,4}$/.test(code)){out.innerHTML=`<div class="empty">Abrindo verbete ${esc(code)}…</div>`;return openStrong(code)}
+  const ref=parseRef(q);
+  if(ref){out.innerHTML=`<div class="empty">Abrindo ${esc(bookName(ref.book))} ${ref.ch}${ref.v?":"+ref.v:""}…</div>`;
+    await loadChapter(ref.book,ref.ch);goView("ler");
+    if(ref.v){const el=document.querySelector(`.verse[data-v="${ref.v}"]`);
+      if(el){el.classList.add("sel");el.scrollIntoView({block:"center"})}}
+    return}
+  /* palavra no texto ARC + transliteração Strong */
+  try{
+    const d=await loadARC();const nq=norm(q);const hits=[];
+    for(const b of BOOKS){const chs=d[b[0]].chapters;
+      for(const ch in chs){const vs=chs[ch];
+        for(let i=0;i<vs.length;i++)if(norm(vs[i]).includes(nq)){hits.push({book:b[0],ch:+ch,v:i+1,text:vs[i]});if(hits.length>=60)break}
+        if(hits.length>=60)break}
+      if(hits.length>=60)break}
+    let strongHits=[];
+    if(/^[a-z']+$/.test(nq)){
+      for(const L of["G","H"]){try{const dict=await loadStrong(L);
+        for(const c in dict){const e=dict[c];const x=norm(e.xlit||e.translit||"");
+          if(x===nq||x.startsWith(nq))strongHits.push({code:c,entry:e});if(strongHits.length>=12)break}}catch(e){}}
+    }
+    if(!hits.length&&!strongHits.length){out.innerHTML=`<div class="empty">Nada encontrado para “${esc(q)}”.<br>Tente outra palavra, uma referência (João 1:1) ou um código Strong (G3056).</div>`;return}
+    out.innerHTML=
+      (strongHits.length?`<label>Strong — transliteração</label>`+strongHits.map(h=>
+        `<div class="result" data-strong="${h.code}"><b>${h.code}</b> ${esc(h.entry.lemma||"")} <span class="xlit">${esc(h.entry.xlit||h.entry.translit||"")}</span><br><span class="hint">${esc((h.entry.strongs_def||"").slice(0,110))}…</span></div>`).join(""):"")+
+      (hits.length?`<label style="margin-top:16px">Versículos com “${esc(q)}” (ARC 1911${hits.length>=60?", primeiros 60":""})</label>`+hits.map(h=>
+        `<div class="result" data-ref="${h.book}|${h.ch}|${h.v}"><b>${esc(bookName(h.book))} ${h.ch}:${h.v}</b> — ${esc(h.text)}</div>`).join(""):"");
+    out.querySelectorAll("[data-strong]").forEach(el=>el.onclick=()=>openStrong(el.dataset.strong));
+    out.querySelectorAll("[data-ref]").forEach(el=>el.onclick=async()=>{const[b,c,v]=el.dataset.ref.split("|");
+      await loadChapter(b,+c,"arc1911");goView("ler");
+      const ve=document.querySelector(`.verse[data-v="${v}"]`);if(ve){ve.classList.add("sel");ve.scrollIntoView({block:"center"})}});
+  }catch(e){out.innerHTML='<div class="empty">A busca falhou. Confira a internet e tente de novo.</div>'}
+}
+$("doSearch").onclick=doSearch;
+$("q").addEventListener("keydown",e=>{if(e.key==="Enter")doSearch()});
+document.querySelectorAll("input").forEach(i=>i.addEventListener("focus",()=>setTimeout(()=>i.scrollIntoView({block:"center",behavior:"smooth"}),300)));
+
+/* estudo — skills do Jefferson */
+const MODES=[
+ ["pregacao","Pregação","porta · ponte · destino"],
+ ["exegese","Exegese","sintaxe · semântica · teologia"],
+ ["descubra","Descubra","pergunta · ilustração · verdade"],
+ ["professor","Professor","Kumon em micro-passos"],
+ ["examinador","Examinador","teste de 5, sem gabarito antes"],
+ ["saudacao","Saudação curta","abertura bíblica e objetiva"]];
+function renderModes(){const last=store.get("lastMode",null);
+  $("modes").innerHTML=MODES.map(m=>`<button data-mode="${m[0]}">${m[1]}${last===m[0]?'<span class="tag">Último usado</span>':""}<small>${m[2]}</small></button>`).join("");
+  $("modes").querySelectorAll("button").forEach(b=>b.onclick=()=>genStudy(b.dataset.mode))}
+function syncStudyRef(){$("studyRef").textContent=`Capítulo aberto: ${bookName(cur.book)} ${cur.ch} (${cur.verses.length||"—"} versículos). Ajuste o trecho e escolha o modo.`}
+function trecho(){
+  const a=+$("vFrom").value,b=+$("vTo").value;$("verr").textContent="";
+  if(!cur.verses.length){$("verr").textContent="Abra um capítulo na aba Ler primeiro.";return null}
+  if(!(a>=1&&b>=a&&b<=cur.verses.length)){$("verr").textContent=`Trecho inválido: use de 1 até ${cur.verses.length}, com o início menor ou igual ao fim.`;return null}
+  return{a,b,ref:`${bookName(cur.book)} ${cur.ch}:${a}${b>a?"-"+b:""}`,
+    text:cur.verses.slice(a-1,b).map((t,i)=>`${a+i}. ${t}`).join("\n")};
+}
+function studyText(mode,t){
+  const head=`${t.ref}\n\n${t.text}\n`;
+  const armin="Perspectiva: arminiana/assembleiana — graça preveniente que capacita todos a crer, eleição condicional pela fé prevista em Cristo, expiação por todos, graça resistível, segurança em Cristo com vigilância (Hb 6:4-6; 10:26-27). Outras posições apresentadas com justiça, sem caricatura.";
+  switch(mode){
+   case "pregacao":return `${head}
+PREGAÇÃO — porta, ponte, destino (expositiva: o trecho inteiro dá a mensagem)
+${armin}
+
+1. INTRODUÇÃO — A PORTA (despertar atenção, apresentar o assunto, preparar o caminho)
+- Pergunta que só o texto responde, ligada à vida real de quem ouve.
+- Apresentar ${t.ref} logo no início, sem pregar tudo na introdução.
+
+2. DESENVOLVIMENTO — AS PONTES
+- Ponto 1: o que o texto afirma (ler o versículo-chave em voz alta).
+- Ponte: recapitular em uma frase e anunciar o próximo ponto.
+- Ponto 2: o que o texto revela de Deus/Cristo.
+- Ponte: recapitular e anunciar.
+- Ponto 3: o que o texto pede de nós (resposta à graça, sem mérito próprio).
+
+3. CONCLUSÃO — O DESTINO
+- Ideia central em uma frase.
+- Aplicação direta e praticável para a semana.
+- Convite à resposta: a graça chama e capacita; a resposta é real e responsável.
+
+Fluxo: princípio (hermenêutica) → texto (exegese) → púlpito (homilética).`;
+   case "exegese":return `${head}
+EXEGESE — sintaxe, semântica, teologia
+${armin}
+
+1. SINTAXE — como as palavras se combinam
+- Sujeito, verbo, complementos; quem age e quem recebe.
+- Conectivos (pois, portanto, mas, para que): eles carregam a lógica.
+- Ato de fala: o texto afirma, ordena, promete, consola ou adverte?
+
+2. SEMÂNTICA — o que as palavras significam
+- Sentido pelo uso e contexto, não só pelo dicionário (sem falácia etimológica).
+- Palavras-chave: consultar no Strong (aba Buscar, ex.: G3056, H1254) e conferir o sentido neste contexto.
+- Figuras de linguagem e pano de fundo judaico/greco-romano.
+
+3. TEOLOGIA — o que o texto ensina
+- Sentido original em uma frase: o que o autor disse aos primeiros ouvintes.
+- Contexto histórico, literário e canônico (passagens paralelas).
+- Só depois, a ponte para hoje: aplicação fiel, sem maior que o texto.
+Ouvir o texto antes de pregar o texto (Ne 8:8).`;
+   case "descubra":return `${head}
+DESCUBRA — pergunta, ilustração, verdade, aplicação
+${armin}
+
+1. A PERGUNTA que o trecho levanta (a que o ouvinte já faz em silêncio).
+2. A ILUSTRAÇÃO que conta em 30 segundos e ninguém esquece. Ilustração não é prova: quem prova é o texto.
+3. A VERDADE BÍBLICA — conferir ${t.ref} no contexto: o que o texto realmente diz e se sustenta a ilustração.
+4. A APLICAÇÃO — o que o ouvinte faz na segunda-feira: decisão, volta, reconciliação, hábito.
+5. O DESTINO — fechar na estrutura porta-ponte-destino, com convite à resposta à graça.`;
+   case "professor":return `${head}
+PROFESSOR — Kumon em micro-passos (base: o texto acima; se a base não cobre, dizer que não cobre)
+${armin}
+
+Passo 1 — Ler ${t.ref} em voz alta. Pergunta de lacuna: qual é a ideia central em uma frase?
+Passo 2 — Explicação curta do primeiro núcleo + exemplo concreto do próprio texto. Exercício: sublinhar o verbo principal.
+Passo 3 — Segundo núcleo, só avançar ao acertar. Errou? Voltar um passo e explicar de outro jeito.
+Passo 4 — Palavra-chave no Strong (aba Buscar) e sentido no contexto.
+Fecho — Resumo de 3 a 5 linhas do que foi aprendido e o que vem depois. Registrar o progresso.`;
+   case "saudacao":return `${head}
+SAUDAÇÃO CURTA — bíblica e objetiva
+"A paz do Senhor, igreja! Abra sua Bíblia em ${t.ref}. Hoje o Senhor tem uma palavra para o seu coração: ouça o texto, receba a graça e responda com fé. Amém?"
+Ajuste o tom ao culto; saudação curta não prega o sermão inteiro.`;
+  }
+  return head;
+}
+function genStudy(mode){
+  const t=trecho();if(!t)return;
+  store.set("lastMode",mode);renderModes();
+  if(mode==="examinador")return genQuiz(t);
+  const txt=studyText(mode,t);
+  $("studyOut").innerHTML=`<pre class="study">${esc(txt)}</pre>
+   <div class="row" style="margin-top:16px"><button id="stSave">Salvar estudo</button><button id="stCopy2">Copiar</button></div>
+   <div class="row" style="margin-top:8px"><button id="stDown">Baixar .txt (tablet)</button><button id="stListen">Ouvir</button></div>`;
+  $("stCopy2").onclick=()=>copyText(txt);
+  $("stListen").onclick=()=>speak(txt);
+  $("stDown").onclick=()=>{const a=document.createElement("a");
+    a.href=URL.createObjectURL(new Blob([txt],{type:"text/plain;charset=utf-8"}));
+    a.download="estudo-"+t.ref.replace(/[^\w]+/g,"-")+".txt";a.click();toast("Estudo baixado.")};
+  $("stSave").onclick=()=>{const s=store.get("studies",[]);
+    s.unshift({id:Date.now(),title:`${MODES.find(m=>m[0]===mode)[1]} — ${t.ref}`,text:txt});
+    store.set("studies",s);toast("Estudo salvo.")};
+}
+/* Examinador: 5 itens certo/errado gerados do trecho, gabarito só depois */
+function genQuiz(t){
+  const vs=cur.verses.slice(t.a-1,t.b);
+  const pick=vs.map((x,i)=>({v:t.a+i,text:x})).filter(x=>x.text.split(/\s+/).length>=6);
+  if(pick.length<2){$("studyOut").innerHTML='<div class="empty">Trecho curto demais para o teste.<br>Amplie o intervalo de versículos.</div>';return}
+  const items=[];
+  for(let i=0;i<5;i++){
+    const src=pick[i%pick.length];
+    const wrong=i%2===1;
+    let stmt=src.text;
+    if(wrong){const other=pick[(i+1)%pick.length];stmt=other.text}
+    items.push({stmt,ref:`${bookName(cur.book)} ${cur.ch}:${src.v}`,answer:!wrong,
+      why:wrong?`O texto citado é de ${bookName(cur.book)} ${cur.ch}:${pick[(i+1)%pick.length].v}, não do versículo indicado.`
+               :`Confere com ${bookName(cur.book)} ${cur.ch}:${src.v} no capítulo aberto.`});
+  }
+  $("studyOut").innerHTML=`<label>Examinador — ${esc(t.ref)}</label>
+   <p class="hint">Certo ou errado? Sem gabarito antes. Marque se foi chute — 100% sem chute para avançar.</p>`+
+   items.map((it,i)=>`<div class="card" style="margin:8px 0"><p style="line-height:1.6"><b>${i+1}.</b> Segundo ${esc(it.ref)}: “${esc(it.stmt)}”</p>
+     <div class="row"><button class="quizopt" data-i="${i}" data-a="1">Certo</button><button class="quizopt" data-i="${i}" data-a="0">Errado</button></div>
+     <label style="text-transform:none;letter-spacing:0"><input type="checkbox" id="guess${i}" style="width:auto"> Foi chute</label>
+     <p class="hint" id="why${i}"></p></div>`).join("")+
+   `<button class="primary" id="quizCheck" style="width:100%">Corrigir</button><p id="quizScore" style="font-weight:700"></p>`;
+  const chosen={};
+  $("studyOut").querySelectorAll(".quizopt").forEach(b=>b.onclick=()=>{
+    chosen[b.dataset.i]=b.dataset.a==="1";
+    $("studyOut").querySelectorAll(`.quizopt[data-i="${b.dataset.i}"]`).forEach(x=>x.classList.toggle("on",x===b));
+    b.style.borderColor="var(--acc)";b.style.background="var(--accsoft)"});
+  $("quizCheck").onclick=()=>{
+    if(Object.keys(chosen).length<5)return toast("Responda os 5 itens antes de corrigir.");
+    let score=0,chutes=0;const errs=store.get("errors",[]);
+    items.forEach((it,i)=>{const ok=chosen[i]===it.answer;if(ok)score++;
+      if($("guess"+i).checked)chutes++;
+      $("why"+i).textContent=(ok?"✓ ":"✗ ")+it.why;
+      $("studyOut").querySelectorAll(`.quizopt[data-i="${i}"]`).forEach(x=>{
+        x.classList.toggle("right",(x.dataset.a==="1")===it.answer);
+        x.classList.toggle("wrong",chosen[i]!==it.answer&&(x.dataset.a==="1")===chosen[i])});
+      if(!ok)errs.unshift({ref:it.ref,stmt:it.stmt,why:it.why,at:new Date().toLocaleDateString("pt-BR")})});
+    store.set("errors",errs.slice(0,100));
+    $("quizScore").textContent=`Placar: ${score}/5${chutes?` · ${chutes} chute(s)`:""}. `+
+      (score===5&&!chutes?"Domínio confirmado — pode avançar.":score===5?"Acertou tudo, mas com chute não conta como domínio: refaça explicando o porquê.":"Erros foram para o caderno (aba Salvos). Volte ao Professor no núcleo que falhou e reteste com itens novos.");
+  };
+}
+
+/* salvos */
+function renderSaved(){
+  const favs=store.get("favs",[]);
+  $("favs").innerHTML=favs.length?favs.map((f,i)=>`<div class="result" data-fav="${i}"><b>${esc(bookName(f.book))} ${f.ch}:${f.v}</b> — ${esc(f.text)}</div>`).join("")
+    :'<div class="empty">Nenhum favorito ainda.<br>Toque num versículo na aba Ler e favorite.</div>';
+  $("favs").querySelectorAll("[data-fav]").forEach(el=>el.onclick=async()=>{const f=favs[+el.dataset.fav];
+    await loadChapter(f.book,f.ch);goView("ler");
+    const ve=document.querySelector(`.verse[data-v="${f.v}"]`);if(ve){ve.classList.add("sel");ve.scrollIntoView({block:"center"})}});
+  const studies=store.get("studies",[]);
+  $("studies").innerHTML=studies.length?studies.map((s,i)=>`<div class="result"><b>${esc(s.title)}</b>
+    <div class="row" style="margin-top:8px"><button data-open="${i}">Abrir</button><button data-del="${i}">Apagar</button></div></div>`).join("")
+    :'<div class="empty">Nenhum estudo salvo.<br>Gere um na aba Estudar e toque em Salvar.</div>';
+  $("studies").querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>{const s=studies[+b.dataset.open];
+    sheet(`<label>${esc(s.title)}</label><pre class="study">${esc(s.text)}</pre>
+    <div class="row"><button id="svCopy">Copiar</button><button onclick="closeSheet()">Fechar</button></div>`);
+    $("svCopy").onclick=()=>copyText(s.text)});
+  $("studies").querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{const s=studies[+b.dataset.del];
+    sheet(`<p style="line-height:1.6">Apagar o estudo <b>${esc(s.title)}</b>?<br>Não dá para desfazer.</p>
+    <div class="row"><button id="delYes" style="color:var(--err)">Apagar</button><button onclick="closeSheet()">Cancelar</button></div>`);
+    $("delYes").onclick=()=>{store.set("studies",store.get("studies",[]).filter(x=>x.id!==s.id));
+      closeSheet();renderSaved();toast("Estudo apagado.")}});
+  const errs=store.get("errors",[]);
+  $("errors").innerHTML=errs.length?errs.slice(0,20).map(e=>`<div class="result"><b>${esc(e.ref)}</b> <span class="hint">(${esc(e.at)})</span><br>${esc(e.stmt)}<br><span class="hint">${esc(e.why)}</span></div>`).join("")
+    :'<div class="empty">Caderno vazio. Erros do Examinador caem aqui para revisão.</div>';
+}
+
+/* início: onde parou */
+fillBooks();renderModes();
+const pos=store.get("pos",{book:"JHN",ch:1,version:"arc1911"});
+loadChapter(pos.book,pos.ch,pos.version);
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
