@@ -11,6 +11,11 @@ no leitor e a aba **Estudar** na pílula de navegação.
 
 - Site: https://biblia-top.pages.dev (Cloudflare Pages, estático)
 - APK: pasta `android/` (WebView), gerado pelo workflow Build APK
+- Versão 1.3.1:
+  - **Estudos prontos** (`data/estudos.json`): cartão na aba Estudar com estudos
+    completos do Jefferson (Efésios 1:3-14 identidade em Cristo; tatuagem,
+    Levítico 19:28 no contexto), abrindo no visual de estudo com
+    Salvar/Copiar/Baixar/Ouvir. Comentário de Efésios 1 em `data/comentarios.json`.
 - Versão 1.3.0:
   - **Atlas — resumo visual dos 66 livros** (`data/atlas.json`): aba própria na pílula,
     tema em uma frase, autor/data aproximada, linha do tempo início-meio-fim,

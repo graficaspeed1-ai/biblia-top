@@ -1,5 +1,5 @@
-const C="biblia-top-v4";
-self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(["./","index.html","manifest.webmanifest","icon-512.png","data/strong-pt.json","data/comentarios.json","data/atlas.json"])).then(()=>self.skipWaiting()))});
+const C="biblia-top-v5";
+self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(["./","index.html","manifest.webmanifest","icon-512.png","data/strong-pt.json","data/comentarios.json","data/atlas.json","data/estudos.json"])).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{
   const u=new URL(e.request.url);
