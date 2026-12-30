@@ -1,0 +1,1319 @@
+{
+ "meta": {
+  "fonte": "Resumos visuais próprios em português, perspectiva arminiana/assembleiana, a partir de clássicos de domínio público (Matthew Henry Concise, Jamieson-Fausset-Brown, Easton/Smith). Não é cópia do Atlas das Escrituras nem de outro material pago.",
+  "cobertura": "66 livros, todos com tema, autor/data aproximada, linha do tempo, personagens, versículo-chave, fio condutor e posição cronológica. Datas de autoria são aproximadas e debatidas."
+ },
+ "livros": {
+  "GEN": {
+   "ordem": 1,
+   "grupo": "Pentateuco",
+   "tema": "Deus cria, o homem cai e a promessa de bênção começa",
+   "autor": "Moisés (tradição) · c. 1440–1400 a.C.",
+   "cronologia": "Primeiro livro; da criação a José no Egito",
+   "posicaoCronologica": 1,
+   "linhaDoTempo": [
+    "Criação e queda (1–3)",
+    "dilúvio e Babel (4–11)",
+    "Abraão, Isaque, Jacó e José (12–50)"
+   ],
+   "personagens": [
+    "Adão",
+    "Noé",
+    "Abraão",
+    "Isaque",
+    "Jacó",
+    "José"
+   ],
+   "versiculoChave": "Gênesis 12:3 — “em ti serão benditas todas as famílias da terra”",
+   "fioCondutor": "A promessa a Abraão aponta para Cristo, por quem a bênção chega a todas as nações."
+  },
+  "EXO": {
+   "ordem": 2,
+   "grupo": "Pentateuco",
+   "tema": "Deus liberta seu povo e faz aliança com ele",
+   "autor": "Moisés · c. 1440–1400 a.C.",
+   "cronologia": "Logo após Gênesis; saída do Egito e Sinai",
+   "posicaoCronologica": 3,
+   "linhaDoTempo": [
+    "Escravidão e pragas (1–12)",
+    "mar Vermelho e deserto (13–18)",
+    "Lei e tabernáculo (19–40)"
+   ],
+   "personagens": [
+    "Moisés",
+    "Arão",
+    "Faraó",
+    "Miriã"
+   ],
+   "versiculoChave": "Êxodo 20:2 — “Eu sou o Senhor teu Deus, que te tirei da terra do Egito”",
+   "fioCondutor": "Redenção antes da Lei: Deus salva por graça e chama o povo liberto a viver em santidade."
+  },
+  "LEV": {
+   "ordem": 3,
+   "grupo": "Pentateuco",
+   "tema": "Santidade: como um povo pecador se aproxima de Deus santo",
+   "autor": "Moisés · c. 1440 a.C.",
+   "cronologia": "No Sinai, entre Êxodo e Números",
+   "posicaoCronologica": 4,
+   "linhaDoTempo": [
+    "Sacrifícios e sacerdotes (1–10)",
+    "pureza e expiação (11–16)",
+    "santidade prática e festas (17–27)"
+   ],
+   "personagens": [
+    "Moisés",
+    "Arão",
+    "Nadabe",
+    "Abiú"
+   ],
+   "versiculoChave": "Levítico 19:2 — “Santos sereis, porque eu, o Senhor vosso Deus, sou santo”",
+   "fioCondutor": "Os sacrifícios apontam para Cristo, o sacrifício perfeito e Sumo Sacerdote."
+  },
+  "NUM": {
+   "ordem": 4,
+   "grupo": "Pentateuco",
+   "tema": "Deus sustenta um povo que murmura no deserto",
+   "autor": "Moisés · c. 1440–1400 a.C.",
+   "cronologia": "40 anos de peregrinação após o Sinai",
+   "posicaoCronologica": 5,
+   "linhaDoTempo": [
+    "Censo e partida (1–10)",
+    "rebeliões e juízo (11–25)",
+    "nova geração às portas da terra (26–36)"
+   ],
+   "personagens": [
+    "Moisés",
+    "Arão",
+    "Miriã",
+    "Josué",
+    "Calebe",
+    "Balaão"
+   ],
+   "versiculoChave": "Números 14:18 — “o Senhor é longânimo e grande em misericórdia”",
+   "fioCondutor": "A incredulidade atrasa, mas não anula a promessa; a graça chama à fé obediente."
+  },
+  "DEU": {
+   "ordem": 5,
+   "grupo": "Pentateuco",
+   "tema": "Amar a Deus de todo o coração e obedecer",
+   "autor": "Moisés · c. 1400 a.C.",
+   "cronologia": "Discursos finais de Moisés, antes da conquista",
+   "posicaoCronologica": 6,
+   "linhaDoTempo": [
+    "Lembrar o caminho (1–11)",
+    "Lei para a vida na terra (12–26)",
+    "bênçãos, maldições e morte de Moisés (27–34)"
+   ],
+   "personagens": [
+    "Moisés",
+    "Josué"
+   ],
+   "versiculoChave": "Deuteronômio 6:5 — “Amarás, pois, ao Senhor teu Deus de todo o teu coração”",
+   "fioCondutor": "Jesus cita Deuteronômio contra a tentação e resume a Lei no amor a Deus e ao próximo."
+  },
+  "JOS": {
+   "ordem": 6,
+   "grupo": "Históricos",
+   "tema": "Deus cumpre a promessa e entrega a terra",
+   "autor": "Josué (tradição) · c. 1400–1370 a.C.",
+   "cronologia": "Conquista de Canaã após a morte de Moisés",
+   "posicaoCronologica": 7,
+   "linhaDoTempo": [
+    "Travessia e Jericó (1–12)",
+    "divisão da terra (13–21)",
+    "renovação da aliança (22–24)"
+   ],
+   "personagens": [
+    "Josué",
+    "Raabe",
+    "Acã",
+    "Calebe"
+   ],
+   "versiculoChave": "Josué 1:9 — “sê forte e corajoso… o Senhor teu Deus é contigo”",
+   "fioCondutor": "A terra é dom da graça recebido pela fé; Raabe mostra a porta aberta aos de fora."
+  },
+  "JDG": {
+   "ordem": 7,
+   "grupo": "Históricos",
+   "tema": "Um povo que se afasta de Deus em ciclos de queda e livramento",
+   "autor": "Autor desconhecido · época c. 1370–1050 a.C.",
+   "cronologia": "Entre Josué e Samuel, antes dos reis",
+   "posicaoCronologica": 8,
+   "linhaDoTempo": [
+    "O ciclo se instala (1–3)",
+    "juízes libertadores (4–16)",
+    "decadência moral (17–21)"
+   ],
+   "personagens": [
+    "Débora",
+    "Gideão",
+    "Sansão",
+    "Jefté"
+   ],
+   "versiculoChave": "Juízes 21:25 — “cada um fazia o que parecia bem aos seus olhos”",
+   "fioCondutor": "Deus levanta libertadores por misericórdia; o caos clama por um rei justo — Cristo."
+  },
+  "RUT": {
+   "ordem": 8,
+   "grupo": "Históricos",
+   "tema": "A lealdade de uma estrangeira entra na linhagem do Messias",
+   "autor": "Autor desconhecido · época dos juízes",
+   "cronologia": "Durante o período dos juízes",
+   "posicaoCronologica": 9,
+   "linhaDoTempo": [
+    "Fome e volta a Belém (1)",
+    "Rute colhe e é notada (2–3)",
+    "resgate e casamento (4)"
+   ],
+   "personagens": [
+    "Rute",
+    "Noemi",
+    "Boaz"
+   ],
+   "versiculoChave": "Rute 1:16 — “o teu povo será o meu povo, o teu Deus será o meu Deus”",
+   "fioCondutor": "Boaz, o resgatador, prefigura Cristo; a graça alcança quem vem de fora e crê."
+  },
+  "1SA": {
+   "ordem": 9,
+   "grupo": "Históricos",
+   "tema": "Deus levanta Samuel e unge os primeiros reis",
+   "autor": "Samuel e profetas · c. 1050–1010 a.C.",
+   "cronologia": "Transição dos juízes para a monarquia",
+   "posicaoCronologica": 10,
+   "linhaDoTempo": [
+    "Samuel e a arca (1–7)",
+    "Saul rei e sua queda (8–15)",
+    "Davi ungido e perseguido (16–31)"
+   ],
+   "personagens": [
+    "Samuel",
+    "Saul",
+    "Davi",
+    "Jônatas",
+    "Ana"
+   ],
+   "versiculoChave": "1 Samuel 16:7 — “o Senhor olha para o coração”",
+   "fioCondutor": "Deus rejeita o rei segundo a aparência e escolhe Davi, da linhagem do Messias."
+  },
+  "2SA": {
+   "ordem": 10,
+   "grupo": "Históricos",
+   "tema": "O reinado de Davi: glória, pecado e misericórdia",
+   "autor": "Profetas da corte · c. 1010–970 a.C.",
+   "cronologia": "Reinado de Davi em Hebrom e Jerusalém",
+   "posicaoCronologica": 11,
+   "linhaDoTempo": [
+    "Davi rei e a aliança (1–10)",
+    "pecado com Bate-Seba (11–12)",
+    "revoltas e restauração (13–24)"
+   ],
+   "personagens": [
+    "Davi",
+    "Bate-Seba",
+    "Natã",
+    "Absalão"
+   ],
+   "versiculoChave": "2 Samuel 7:16 — “a tua casa e o teu reino serão firmados para sempre”",
+   "fioCondutor": "A promessa de um trono eterno se cumpre em Jesus, filho de Davi."
+  },
+  "1KI": {
+   "ordem": 11,
+   "grupo": "Históricos",
+   "tema": "Da glória de Salomão à divisão do reino",
+   "autor": "Autor desconhecido · c. 970–850 a.C.",
+   "cronologia": "Salomão e os primeiros reis divididos",
+   "posicaoCronologica": 13,
+   "linhaDoTempo": [
+    "Salomão e o templo (1–11)",
+    "reino dividido (12–16)",
+    "Elias contra Acabe (17–22)"
+   ],
+   "personagens": [
+    "Salomão",
+    "Elias",
+    "Acabe",
+    "Jezabel"
+   ],
+   "versiculoChave": "1 Reis 18:21 — “Se o Senhor é Deus, segui-o”",
+   "fioCondutor": "Nem templo nem rei salvam um coração dividido; Deus preserva um remanescente fiel."
+  },
+  "2KI": {
+   "ordem": 12,
+   "grupo": "Históricos",
+   "tema": "A queda de Israel e de Judá pelo abandono da aliança",
+   "autor": "Autor desconhecido · c. 850–586 a.C.",
+   "cronologia": "Até o exílio na Babilônia",
+   "posicaoCronologica": 17,
+   "linhaDoTempo": [
+    "Eliseu e a queda de Samaria (1–17)",
+    "Ezequias e Josias (18–23)",
+    "queda de Jerusalém (24–25)"
+   ],
+   "personagens": [
+    "Eliseu",
+    "Ezequias",
+    "Josias",
+    "Nabucodonosor"
+   ],
+   "versiculoChave": "2 Reis 17:13 — “Convertei-vos dos vossos maus caminhos”",
+   "fioCondutor": "O juízo é real, mas a história não termina no exílio: a promessa sobrevive."
+  },
+  "1CH": {
+   "ordem": 13,
+   "grupo": "Históricos",
+   "tema": "A história vista do templo: Davi e a adoração",
+   "autor": "Esdras (tradição) · pós-exílio, c. 450 a.C.",
+   "cronologia": "Reconta de Adão a Davi para os que voltaram",
+   "posicaoCronologica": 18,
+   "linhaDoTempo": [
+    "Genealogias (1–9)",
+    "Davi rei (10–21)",
+    "preparo do templo e do louvor (22–29)"
+   ],
+   "personagens": [
+    "Davi",
+    "Salomão",
+    "Asafe"
+   ],
+   "versiculoChave": "1 Crônicas 16:34 — “Louvai ao Senhor, porque ele é bom”",
+   "fioCondutor": "Para o povo restaurado, a identidade está na adoração e na promessa a Davi."
+  },
+  "2CH": {
+   "ordem": 14,
+   "grupo": "Históricos",
+   "tema": "Reis de Judá entre reforma e apostasia, até a volta do exílio",
+   "autor": "Esdras (tradição) · c. 450 a.C.",
+   "cronologia": "De Salomão ao decreto de Ciro",
+   "posicaoCronologica": 19,
+   "linhaDoTempo": [
+    "Salomão e o templo (1–9)",
+    "reis de Judá (10–28)",
+    "reformas, queda e decreto de Ciro (29–36)"
+   ],
+   "personagens": [
+    "Salomão",
+    "Asa",
+    "Josafá",
+    "Ezequias",
+    "Josias"
+   ],
+   "versiculoChave": "2 Crônicas 7:14 — “se o meu povo… se humilhar, e orar… eu sararei a sua terra”",
+   "fioCondutor": "Humilhação e oração abrem caminho à restauração — graça que responde ao arrependimento."
+  },
+  "EZR": {
+   "ordem": 15,
+   "grupo": "Históricos",
+   "tema": "A volta do exílio e a reconstrução do templo",
+   "autor": "Esdras · c. 538–458 a.C.",
+   "cronologia": "Retorno da Babilônia sob Ciro e Artaxerxes",
+   "posicaoCronologica": 35,
+   "linhaDoTempo": [
+    "Primeira volta e altar reconstruído (1–3)",
+    "Templo concluído apesar da oposição (4–6)",
+    "Esdras chega e ensina a Lei (7–10)"
+   ],
+   "personagens": [
+    "Esdras",
+    "Zorobabel",
+    "Ciro"
+   ],
+   "versiculoChave": "Esdras 7:10 — “Esdras tinha preparado o seu coração para buscar a lei do Senhor”",
+   "fioCondutor": "Deus move reis pagãos para cumprir sua palavra e restaurar seu povo."
+  },
+  "NEH": {
+   "ordem": 16,
+   "grupo": "Históricos",
+   "tema": "Reconstruir os muros e renovar o coração do povo",
+   "autor": "Neemias · c. 445 a.C.",
+   "cronologia": "Logo após Esdras, Jerusalém sem muros",
+   "posicaoCronologica": 36,
+   "linhaDoTempo": [
+    "Neemias chega e organiza (1–6)",
+    "leitura da Lei e confissão (7–10)",
+    "dedicação e reformas (11–13)"
+   ],
+   "personagens": [
+    "Neemias",
+    "Esdras",
+    "Sambalate"
+   ],
+   "versiculoChave": "Neemias 8:10 — “a alegria do Senhor é a vossa força”",
+   "fioCondutor": "Obra e Palavra juntas: muros por fora, arrependimento por dentro."
+  },
+  "EST": {
+   "ordem": 17,
+   "grupo": "Históricos",
+   "tema": "Deus guarda seu povo mesmo quando parece escondido",
+   "autor": "Autor desconhecido · c. 480 a.C.",
+   "cronologia": "Império persa, entre as voltas do exílio",
+   "posicaoCronologica": 34,
+   "linhaDoTempo": [
+    "Ester rainha (1–2)",
+    "decreto de extermínio (3–5)",
+    "virada e festa do Purim (6–10)"
+   ],
+   "personagens": [
+    "Ester",
+    "Mardoqueu",
+    "Hamã",
+    "Assuero"
+   ],
+   "versiculoChave": "Ester 4:14 — “quem sabe se para tal tempo como este chegaste a este reino?”",
+   "fioCondutor": "A providência age nos bastidores; a coragem de Ester prefigura intercessão pelo povo."
+  },
+  "JOB": {
+   "ordem": 18,
+   "grupo": "Poéticos",
+   "tema": "Sofrimento do justo e a soberania de Deus",
+   "autor": "Autor desconhecido · época patriarcal",
+   "cronologia": "Tempo dos patriarcas, lido após Gênesis no plano cronológico",
+   "posicaoCronologica": 2,
+   "linhaDoTempo": [
+    "Perdas e lamento (1–3)",
+    "debates com amigos (4–37)",
+    "Deus responde e restaura (38–42)"
+   ],
+   "personagens": [
+    "Jó",
+    "Elifaz",
+    "Bildade",
+    "Zofar",
+    "Eliú"
+   ],
+   "versiculoChave": "Jó 19:25 — “eu sei que o meu Redentor vive”",
+   "fioCondutor": "Nem todo sofrimento é castigo; o Redentor vivo é a esperança além da explicação."
+  },
+  "PSA": {
+   "ordem": 19,
+   "grupo": "Poéticos",
+   "tema": "O hinário de Israel: louvor, lamento e confiança",
+   "autor": "Davi e outros · c. 1000–500 a.C.",
+   "cronologia": "Cantados ao longo de toda a história de Israel",
+   "posicaoCronologica": 12,
+   "linhaDoTempo": [
+    "Livro I–II: Davi em luta (1–72)",
+    "Livro III–IV: crise e Deus rei (73–106)",
+    "Livro V: louvor e subida (107–150)"
+   ],
+   "personagens": [
+    "Davi",
+    "Asafe",
+    "filhos de Corá"
+   ],
+   "versiculoChave": "Salmos 23:1 — “O Senhor é o meu pastor, nada me faltará”",
+   "fioCondutor": "Os salmos messiânicos apontam para Cristo; o povo de Deus ora com honestidade."
+  },
+  "PRO": {
+   "ordem": 20,
+   "grupo": "Poéticos",
+   "tema": "Sabedoria prática para viver bem diante de Deus",
+   "autor": "Salomão e sábios · c. 950 a.C. em diante",
+   "cronologia": "Corte de Salomão e coletâneas posteriores",
+   "posicaoCronologica": 14,
+   "linhaDoTempo": [
+    "Elogio da sabedoria (1–9)",
+    "provérbios de Salomão (10–29)",
+    "Agur, Lemuel e a mulher virtuosa (30–31)"
+   ],
+   "personagens": [
+    "Salomão",
+    "Agur",
+    "Lemuel"
+   ],
+   "versiculoChave": "Provérbios 1:7 — “O temor do Senhor é o princípio do conhecimento”",
+   "fioCondutor": "Cristo é a sabedoria de Deus; temer ao Senhor ordena dinheiro, língua e família."
+  },
+  "ECC": {
+   "ordem": 21,
+   "grupo": "Poéticos",
+   "tema": "A vida sem Deus é vaidade; com Deus, tem sentido",
+   "autor": "Salomão (tradição do Pregador) · c. 935 a.C.",
+   "cronologia": "Reflexão de fim de reinado",
+   "posicaoCronologica": 15,
+   "linhaDoTempo": [
+    "Vaidade de tudo (1–6)",
+    "sabedoria e limites (7–11)",
+    "conclusão: teme a Deus (12)"
+   ],
+   "personagens": [
+    "O Pregador (Qohelet)"
+   ],
+   "versiculoChave": "Eclesiastes 12:13 — “Teme a Deus e guarda os seus mandamentos”",
+   "fioCondutor": "Prazer, riqueza e fama não saciam; o sentido está em Deus, revelado em Cristo."
+  },
+  "SNG": {
+   "ordem": 22,
+   "grupo": "Poéticos",
+   "tema": "O amor conjugal celebrado com poesia",
+   "autor": "Salomão · c. 950 a.C.",
+   "cronologia": "Tempo de Salomão",
+   "posicaoCronologica": 16,
+   "linhaDoTempo": [
+    "Encontro e desejo (1–3)",
+    "louvor mútuo (4–5)",
+    "amor forte como a morte (6–8)"
+   ],
+   "personagens": [
+    "O amado e a amada"
+   ],
+   "versiculoChave": "Cânticos 8:7 — “as muitas águas não poderiam apagar este amor”",
+   "fioCondutor": "O casamento aponta para o amor de Cristo pela igreja (Ef 5)."
+  },
+  "ISA": {
+   "ordem": 23,
+   "grupo": "Profetas maiores",
+   "tema": "Juízo e consolo: o Servo sofredor que salva",
+   "autor": "Isaías · c. 740–680 a.C.",
+   "cronologia": "Antes do exílio, reino de Judá",
+   "posicaoCronologica": 25,
+   "linhaDoTempo": [
+    "Juízo e chamado (1–39)",
+    "consolo e Servo (40–55)",
+    "glória futura (56–66)"
+   ],
+   "personagens": [
+    "Isaías",
+    "Ezequias",
+    "Acaz"
+   ],
+   "versiculoChave": "Isaías 53:5 — “ele foi ferido pelas nossas transgressões”",
+   "fioCondutor": "A profecia mais clara do Messias sofredor; a salvação é oferecida a todas as nações."
+  },
+  "JER": {
+   "ordem": 24,
+   "grupo": "Profetas maiores",
+   "tema": "O profeta que chorou sobre Jerusalém e anunciou a nova aliança",
+   "autor": "Jeremias · c. 627–586 a.C.",
+   "cronologia": "Últimos anos de Judá até a queda",
+   "posicaoCronologica": 30,
+   "linhaDoTempo": [
+    "Chamado e advertências (1–25)",
+    "conflitos e prisão (26–45)",
+    "oráculos às nações (46–52)"
+   ],
+   "personagens": [
+    "Jeremias",
+    "Baruque",
+    "Zedequias"
+   ],
+   "versiculoChave": "Jeremias 31:33 — “porei a minha lei no seu interior”",
+   "fioCondutor": "A nova aliança no coração se cumpre em Cristo; Deus não desiste do seu povo."
+  },
+  "LAM": {
+   "ordem": 25,
+   "grupo": "Profetas maiores",
+   "tema": "Lamento sobre a cidade destruída, com esperança no meio da dor",
+   "autor": "Jeremias (tradição) · 586 a.C.",
+   "cronologia": "Logo após a queda de Jerusalém",
+   "posicaoCronologica": 31,
+   "linhaDoTempo": [
+    "Cidade desolada (1–2)",
+    "esperança pessoal (3)",
+    "fome e oração final (4–5)"
+   ],
+   "personagens": [
+    "Jeremias",
+    "o povo de Judá"
+   ],
+   "versiculoChave": "Lamentações 3:22-23 — “as misericórdias do Senhor são a causa de não sermos consumidos”",
+   "fioCondutor": "Chorar diante de Deus é fé; a misericórdia se renova a cada manhã."
+  },
+  "EZK": {
+   "ordem": 26,
+   "grupo": "Profetas maiores",
+   "tema": "A glória de Deus sai e volta: coração novo para o povo",
+   "autor": "Ezequiel · c. 593–571 a.C.",
+   "cronologia": "Exílio na Babilônia, antes e depois da queda",
+   "posicaoCronologica": 32,
+   "linhaDoTempo": [
+    "Juízo sobre Judá (1–24)",
+    "nações (25–32)",
+    "restauração e templo futuro (33–48)"
+   ],
+   "personagens": [
+    "Ezequiel",
+    "os exilados"
+   ],
+   "versiculoChave": "Ezequiel 36:26 — “dar-vos-ei um coração novo”",
+   "fioCondutor": "O Espírito que dá vida aos ossos secos é o mesmo derramado em Pentecostes."
+  },
+  "DAN": {
+   "ordem": 27,
+   "grupo": "Profetas maiores",
+   "tema": "Fidelidade no império e Deus no controle dos reinos",
+   "autor": "Daniel · c. 605–536 a.C.",
+   "cronologia": "Exílio: Babilônia e Pérsia",
+   "posicaoCronologica": 33,
+   "linhaDoTempo": [
+    "Fidelidade na corte e sonho da estátua (1–2)",
+    "Fornalha, orgulho de Nabucodonosor e cova dos leões (3–6)",
+    "Visões dos reinos e do Filho do Homem (7–12)"
+   ],
+   "personagens": [
+    "Daniel",
+    "Sadraque",
+    "Mesaque",
+    "Abede-Nego",
+    "Nabucodonosor"
+   ],
+   "versiculoChave": "Daniel 7:14 — “o seu domínio é um domínio eterno”",
+   "fioCondutor": "Os reinos passam; o reino do Filho do Homem permanece — Jesus usa esse título."
+  },
+  "HOS": {
+   "ordem": 28,
+   "grupo": "Profetas menores",
+   "tema": "O amor fiel de Deus por um povo infiel",
+   "autor": "Oséias · c. 750–715 a.C.",
+   "cronologia": "Reino do norte, antes da queda de Samaria",
+   "posicaoCronologica": 24,
+   "linhaDoTempo": [
+    "Casamento como sinal (1–3)",
+    "acusação e chamado (4–11)",
+    "promessa de cura (12–14)"
+   ],
+   "personagens": [
+    "Oséias",
+    "Gômer"
+   ],
+   "versiculoChave": "Oséias 6:6 — “misericórdia quero, e não sacrifício”",
+   "fioCondutor": "Deus busca o infiel com amor que restaura; Jesus cita Oséias duas vezes."
+  },
+  "JOL": {
+   "ordem": 29,
+   "grupo": "Profetas menores",
+   "tema": "O dia do Senhor e o derramamento do Espírito",
+   "autor": "Joel · data incerta, talvez c. 835 ou pós-exílio",
+   "cronologia": "Crise de gafanhotos em Judá",
+   "posicaoCronologica": 21,
+   "linhaDoTempo": [
+    "Praga de gafanhotos (1)",
+    "Chamado ao arrependimento e promessa do Espírito (2)",
+    "Juízo das nações e restauração (3)"
+   ],
+   "personagens": [
+    "Joel",
+    "o povo de Judá"
+   ],
+   "versiculoChave": "Joel 2:28 — “derramarei o meu Espírito sobre toda a carne”",
+   "fioCondutor": "Pedro cita Joel em Pentecostes: a promessa é para todos os que creem."
+  },
+  "AMO": {
+   "ordem": 30,
+   "grupo": "Profetas menores",
+   "tema": "Deus exige justiça, não só religião",
+   "autor": "Amós · c. 760 a.C.",
+   "cronologia": "Prosperidade de Israel antes da queda",
+   "posicaoCronologica": 23,
+   "linhaDoTempo": [
+    "Oráculos às nações e a Israel (1–2)",
+    "Sermões contra a injustiça (3–6)",
+    "Visões de juízo e promessa final (7–9)"
+   ],
+   "personagens": [
+    "Amós",
+    "Amazias"
+   ],
+   "versiculoChave": "Amós 5:24 — “corra o juízo como as águas, e a justiça como o ribeiro impetuoso”",
+   "fioCondutor": "Culto sem justiça é rejeitado; a fé verdadeira produz fruto no próximo."
+  },
+  "OBA": {
+   "ordem": 31,
+   "grupo": "Profetas menores",
+   "tema": "Edom julgado por se alegrar com a queda do irmão",
+   "autor": "Obadias · c. 586 a.C. (provável)",
+   "cronologia": "Após a queda de Jerusalém",
+   "posicaoCronologica": 20,
+   "linhaDoTempo": [
+    "Orgulho de Edom (1–9)",
+    "Violência contra o irmão Jacó (10–14)",
+    "Dia do Senhor e restauração de Israel (15–21)"
+   ],
+   "personagens": [
+    "Obadias",
+    "Edom"
+   ],
+   "versiculoChave": "Obadias 15 — “como tu fizeste, assim se fará contigo”",
+   "fioCondutor": "Deus defende seu povo e julga a soberba; o reino será do Senhor."
+  },
+  "JON": {
+   "ordem": 32,
+   "grupo": "Profetas menores",
+   "tema": "O profeta que fugiu da misericórdia de Deus pelos outros",
+   "autor": "Jonas · c. 780 a.C.",
+   "cronologia": "Reino do norte; missão a Nínive, Assíria",
+   "posicaoCronologica": 22,
+   "linhaDoTempo": [
+    "Fuga e tempestade (1)",
+    "oração e segunda chance (2–3)",
+    "Nínive arrependida e Jonas irado (4)"
+   ],
+   "personagens": [
+    "Jonas",
+    "marinheiros",
+    "rei de Nínive"
+   ],
+   "versiculoChave": "Jonas 4:2 — “tu és Deus clemente e misericordioso”",
+   "fioCondutor": "Jesus usa Jonas como sinal; a graça de Deus alcança até o inimigo que se arrepende."
+  },
+  "MIC": {
+   "ordem": 33,
+   "grupo": "Profetas menores",
+   "tema": "Justiça, misericórdia e humildade — e Belém no mapa",
+   "autor": "Miquéias · c. 735–700 a.C.",
+   "cronologia": "Judá, contemporâneo de Isaías",
+   "posicaoCronologica": 26,
+   "linhaDoTempo": [
+    "Juízo sobre Samaria e Jerusalém (1–3)",
+    "rei de Belém e restauração (4–5)",
+    "o que Deus pede (6–7)"
+   ],
+   "personagens": [
+    "Miquéias"
+   ],
+   "versiculoChave": "Miquéias 6:8 — “pratiques a justiça, e ames a misericórdia, e andes humildemente com o teu Deus”",
+   "fioCondutor": "De Belém sairia o Governante; a vida piedosa é justiça com humildade."
+  },
+  "NAM": {
+   "ordem": 34,
+   "grupo": "Profetas menores",
+   "tema": "A queda de Nínive: Deus é refúgio e juiz",
+   "autor": "Naum · c. 650 a.C.",
+   "cronologia": "Antes da queda da Assíria (612 a.C.)",
+   "posicaoCronologica": 27,
+   "linhaDoTempo": [
+    "Deus é refúgio e juiz (1)",
+    "Cerco de Nínive (2)",
+    "Queda da cidade violenta (3)"
+   ],
+   "personagens": [
+    "Naum",
+    "Nínive"
+   ],
+   "versiculoChave": "Naum 1:7 — “O Senhor é bom, uma fortaleza no dia da angústia”",
+   "fioCondutor": "O mesmo Deus que perdoou Nínive com Jonas julga a violência persistente."
+  },
+  "HAB": {
+   "ordem": 35,
+   "grupo": "Profetas menores",
+   "tema": "Perguntas honestas a Deus e fé que espera",
+   "autor": "Habacuque · c. 605 a.C.",
+   "cronologia": "Às vésperas da invasão babilônica",
+   "posicaoCronologica": 29,
+   "linhaDoTempo": [
+    "Queixa e resposta (1)",
+    "o justo viverá pela fé (2)",
+    "oração de confiança (3)"
+   ],
+   "personagens": [
+    "Habacuque"
+   ],
+   "versiculoChave": "Habacuque 2:4 — “o justo, pela sua fé, viverá”",
+   "fioCondutor": "Paulo cita Habacuque: a justificação é pela fé, não por obras."
+  },
+  "ZEP": {
+   "ordem": 36,
+   "grupo": "Profetas menores",
+   "tema": "O dia do Senhor e um remanescente humilde que canta",
+   "autor": "Sofonias · c. 630 a.C.",
+   "cronologia": "Judá, antes da reforma de Josias",
+   "posicaoCronologica": 28,
+   "linhaDoTempo": [
+    "Dia do Senhor sobre Judá (1)",
+    "Juízo das nações (2)",
+    "Remanescente humilde e cântico de Deus (3)"
+   ],
+   "personagens": [
+    "Sofonias",
+    "Josias"
+   ],
+   "versiculoChave": "Sofonias 3:17 — “ele se deleitará em ti com alegria”",
+   "fioCondutor": "Deus purifica um povo humilde e se alegra sobre ele — graça que restaura."
+  },
+  "HAG": {
+   "ordem": 37,
+   "grupo": "Profetas menores",
+   "tema": "Reconstruir a casa de Deus antes da própria",
+   "autor": "Ageu · 520 a.C.",
+   "cronologia": "Pós-exílio, templo parado",
+   "posicaoCronologica": 37,
+   "linhaDoTempo": [
+    "Repreensão: casa de Deus parada (1:1-11)",
+    "Recomeço da obra (1:12-15)",
+    "Glória futura e bênção (2)"
+   ],
+   "personagens": [
+    "Ageu",
+    "Zorobabel",
+    "Josué (sumo sacerdote)"
+   ],
+   "versiculoChave": "Ageu 1:8 — “edificai a casa, e dela me deleitarei”",
+   "fioCondutor": "Prioridade do reino de Deus; a glória maior aponta para Cristo no templo."
+  },
+  "ZEC": {
+   "ordem": 38,
+   "grupo": "Profetas menores",
+   "tema": "Visões de esperança e o Rei humilde sobre um jumentinho",
+   "autor": "Zacarias · c. 520–480 a.C.",
+   "cronologia": "Pós-exílio, reconstrução do templo",
+   "posicaoCronologica": 38,
+   "linhaDoTempo": [
+    "Visões noturnas (1–6)",
+    "jejum e promessas (7–8)",
+    "Rei humilde e Pastor ferido (9–14)"
+   ],
+   "personagens": [
+    "Zacarias",
+    "Zorobabel"
+   ],
+   "versiculoChave": "Zacarias 9:9 — “eis que o teu rei virá a ti… humilde, e montado sobre um jumento”",
+   "fioCondutor": "Profecias cumpridas na entrada de Jesus em Jerusalém e na cruz."
+  },
+  "MAL": {
+   "ordem": 39,
+   "grupo": "Profetas menores",
+   "tema": "O último chamado do AT: voltar a Deus de coração",
+   "autor": "Malaquias · c. 430 a.C.",
+   "cronologia": "Pós-exílio, culto frio",
+   "posicaoCronologica": 39,
+   "linhaDoTempo": [
+    "Amor de Deus e sacerdotes infiéis (1–2:9)",
+    "Infidelidade no casamento (2:10-17)",
+    "Dízimo, juízo e o mensageiro que vem (3–4)"
+   ],
+   "personagens": [
+    "Malaquias"
+   ],
+   "versiculoChave": "Malaquias 3:10 — “trazei todos os dízimos à casa do tesouro”",
+   "fioCondutor": "Anuncia o mensageiro (João Batista) e o Sol da justiça — a ponte para o NT."
+  },
+  "MAT": {
+   "ordem": 40,
+   "grupo": "Evangelhos",
+   "tema": "Jesus, o Rei prometido, filho de Davi e de Abraão",
+   "autor": "Mateus · c. 60–70 d.C.",
+   "cronologia": "Primeiro evangelho; ponte do AT ao NT",
+   "posicaoCronologica": 40,
+   "linhaDoTempo": [
+    "Nascimento e sermão do monte (1–7)",
+    "parábolas e missão (8–18)",
+    "cruz e ressurreição (19–28)"
+   ],
+   "personagens": [
+    "Jesus",
+    "discípulos",
+    "fariseus"
+   ],
+   "versiculoChave": "Mateus 28:19 — “ide, fazei discípulos de todas as nações”",
+   "fioCondutor": "Cumpre as promessas a Abraão e Davi; o Reino chama todos a crer e obedecer."
+  },
+  "MRK": {
+   "ordem": 41,
+   "grupo": "Evangelhos",
+   "tema": "Jesus, o Servo que age: evangelho em movimento",
+   "autor": "Marcos · c. 55–65 d.C.",
+   "cronologia": "Provavelmente o primeiro escrito",
+   "posicaoCronologica": 41,
+   "linhaDoTempo": [
+    "Ministério na Galileia (1–8)",
+    "caminho para Jerusalém (9–13)",
+    "cruz e túmulo vazio (14–16)"
+   ],
+   "personagens": [
+    "Jesus",
+    "Pedro",
+    "discípulos"
+   ],
+   "versiculoChave": "Marcos 10:45 — “o Filho do Homem não veio para ser servido, mas para servir”",
+   "fioCondutor": "O Servo dá a vida em resgate por muitos — expiação por todos."
+  },
+  "LUK": {
+   "ordem": 42,
+   "grupo": "Evangelhos",
+   "tema": "Jesus, Salvador de todos: pobres, mulheres e perdidos",
+   "autor": "Lucas · c. 60–62 d.C.",
+   "cronologia": "Escrito a Teófilo, com Atos",
+   "posicaoCronologica": 42,
+   "linhaDoTempo": [
+    "Nascimento e Galileia (1–9)",
+    "caminho e parábolas (10–19)",
+    "cruz, ressurreição e ascensão (20–24)"
+   ],
+   "personagens": [
+    "Jesus",
+    "Maria",
+    "Zaqueu",
+    "o filho pródigo"
+   ],
+   "versiculoChave": "Lucas 19:10 — “o Filho do Homem veio buscar e salvar o que se havia perdido”",
+   "fioCondutor": "A graça busca o perdido; ninguém está fora do alcance do Salvador."
+  },
+  "JHN": {
+   "ordem": 43,
+   "grupo": "Evangelhos",
+   "tema": "Jesus, o Verbo de Deus, para que creiais e tenhais vida",
+   "autor": "João · c. 85–95 d.C.",
+   "cronologia": "Último evangelho, reflexão madura",
+   "posicaoCronologica": 43,
+   "linhaDoTempo": [
+    "Sinais e “Eu sou” (1–12)",
+    "discurso de despedida (13–17)",
+    "cruz e ressurreição (18–21)"
+   ],
+   "personagens": [
+    "Jesus",
+    "Nicodemos",
+    "Marta",
+    "Tomé"
+   ],
+   "versiculoChave": "João 3:16 — “Deus amou o mundo de tal maneira que deu o seu Filho unigênito”",
+   "fioCondutor": "A vida eterna é dom recebido pela fé; quem crê tem vida, quem recusa permanece em juízo."
+  },
+  "ACT": {
+   "ordem": 44,
+   "grupo": "Histórico NT",
+   "tema": "O Espírito Santo forma a igreja e o evangelho avança",
+   "autor": "Lucas · c. 62 d.C.",
+   "cronologia": "Continuação de Lucas; de Jerusalém a Roma",
+   "posicaoCronologica": 44,
+   "linhaDoTempo": [
+    "Pentecostes e Jerusalém (1–7)",
+    "Samaria e Paulo convertido (8–12)",
+    "viagens de Paulo (13–28)"
+   ],
+   "personagens": [
+    "Pedro",
+    "Paulo",
+    "Barnabé",
+    "Estêvão"
+   ],
+   "versiculoChave": "Atos 1:8 — “recebereis a virtude do Espírito Santo… e ser-me-eis testemunhas”",
+   "fioCondutor": "O batismo de quem crê e a missão a todas as nações marcam a igreja nascente."
+  },
+  "ROM": {
+   "ordem": 45,
+   "grupo": "Cartas de Paulo",
+   "tema": "O evangelho explicado: justificação pela fé para todos",
+   "autor": "Paulo · c. 57 d.C.",
+   "cronologia": "Escrita de Corinto à igreja de Roma",
+   "posicaoCronologica": 51,
+   "linhaDoTempo": [
+    "Pecado e justificação (1–5)",
+    "vida no Espírito (6–8)",
+    "Israel e prática (9–16)"
+   ],
+   "personagens": [
+    "Paulo",
+    "os romanos"
+   ],
+   "versiculoChave": "Romanos 1:16 — “o evangelho é o poder de Deus para salvação de todo aquele que crê”",
+   "fioCondutor": "Graça preveniente, fé que responde e vida transformada pelo Espírito."
+  },
+  "1CO": {
+   "ordem": 46,
+   "grupo": "Cartas de Paulo",
+   "tema": "Uma igreja com dons e problemas, chamada ao amor",
+   "autor": "Paulo · c. 55 d.C.",
+   "cronologia": "De Éfeso a Corinto",
+   "posicaoCronologica": 49,
+   "linhaDoTempo": [
+    "Divisões e disciplina (1–6)",
+    "casamento, ídolos e ceia (7–11)",
+    "dons, amor e ressurreição (12–16)"
+   ],
+   "personagens": [
+    "Paulo",
+    "os coríntios",
+    "Apolo"
+   ],
+   "versiculoChave": "1 Coríntios 13:13 — “a maior destas é a caridade [o amor]”",
+   "fioCondutor": "Dons sem amor nada valem; a ressurreição de Cristo garante a nossa."
+  },
+  "2CO": {
+   "ordem": 47,
+   "grupo": "Cartas de Paulo",
+   "tema": "Ministério em fraqueza, consolo e generosidade",
+   "autor": "Paulo · c. 56 d.C.",
+   "cronologia": "Após carta severa a Corinto",
+   "posicaoCronologica": 50,
+   "linhaDoTempo": [
+    "Consolo e defesa (1–7)",
+    "coleta generosa (8–9)",
+    "autoridade apostólica (10–13)"
+   ],
+   "personagens": [
+    "Paulo",
+    "Tito",
+    "os coríntios"
+   ],
+   "versiculoChave": "2 Coríntios 12:9 — “a minha graça te basta”",
+   "fioCondutor": "A graça sustenta na fraqueza; o poder de Deus se aperfeiçoa nela."
+  },
+  "GAL": {
+   "ordem": 48,
+   "grupo": "Cartas de Paulo",
+   "tema": "Liberdade em Cristo: não voltar à escravidão da Lei",
+   "autor": "Paulo · c. 48–55 d.C.",
+   "cronologia": "Igrejas da Galácia pressionadas por legalismo",
+   "posicaoCronologica": 46,
+   "linhaDoTempo": [
+    "Evangelho defendido (1–2)",
+    "fé contra obras da Lei (3–4)",
+    "fruto do Espírito (5–6)"
+   ],
+   "personagens": [
+    "Paulo",
+    "Pedro",
+    "os gálatas"
+   ],
+   "versiculoChave": "Gálatas 2:20 — “vivo, não mais eu, mas Cristo vive em mim”",
+   "fioCondutor": "Salvação só pela graça mediante a fé; a liberdade produz fruto, não libertinagem."
+  },
+  "EPH": {
+   "ordem": 49,
+   "grupo": "Cartas de Paulo",
+   "tema": "A igreja, corpo de Cristo, cheia de toda a plenitude",
+   "autor": "Paulo · c. 60–62 d.C.",
+   "cronologia": "Carta da prisão, a Éfeso",
+   "posicaoCronologica": 52,
+   "linhaDoTempo": [
+    "Bênçãos em Cristo e unidade (1–3)",
+    "Vida nova na igreja (4–5)",
+    "Família, trabalho e armadura de Deus (5–6)"
+   ],
+   "personagens": [
+    "Paulo",
+    "os efésios"
+   ],
+   "versiculoChave": "Efésios 2:8 — “pela graça sois salvos, por meio da fé”",
+   "fioCondutor": "Graça que salva e une judeus e gentios num só corpo."
+  },
+  "PHP": {
+   "ordem": 50,
+   "grupo": "Cartas de Paulo",
+   "tema": "Alegria em Cristo mesmo na prisão",
+   "autor": "Paulo · c. 61 d.C.",
+   "cronologia": "Carta da prisão a Filipos",
+   "posicaoCronologica": 53,
+   "linhaDoTempo": [
+    "Cristo, exemplo de humildade (1–2)",
+    "Prosseguir para o alvo (3)",
+    "Alegria, paz e contentamento (4)"
+   ],
+   "personagens": [
+    "Paulo",
+    "Timóteo",
+    "Epafrodito"
+   ],
+   "versiculoChave": "Filipenses 4:13 — “Posso todas as coisas em Cristo que me fortalece”",
+   "fioCondutor": "A alegria cristã não depende das circunstâncias, mas de Cristo."
+  },
+  "COL": {
+   "ordem": 51,
+   "grupo": "Cartas de Paulo",
+   "tema": "Cristo é suficiente: cabeça de tudo",
+   "autor": "Paulo · c. 60–62 d.C.",
+   "cronologia": "Carta da prisão a Colossos",
+   "posicaoCronologica": 54,
+   "linhaDoTempo": [
+    "Supremacia de Cristo (1)",
+    "Cristo contra filosofias vazias (2)",
+    "Vida nova e relações (3–4)"
+   ],
+   "personagens": [
+    "Paulo",
+    "Epafras",
+    "Onésimo"
+   ],
+   "versiculoChave": "Colossenses 1:18 — “ele é a cabeça do corpo, da igreja”",
+   "fioCondutor": "Contra filosofias vazias, a plenitude está em Cristo, não em rituais."
+  },
+  "1TH": {
+   "ordem": 52,
+   "grupo": "Cartas de Paulo",
+   "tema": "Esperança na volta de Cristo e vida santa",
+   "autor": "Paulo · c. 51 d.C.",
+   "cronologia": "Primeiras cartas de Paulo, de Corinto",
+   "posicaoCronologica": 47,
+   "linhaDoTempo": [
+    "Fé, amor e esperança dos tessalonicenses (1–3)",
+    "Santidade e amor fraternal (4:1-12)",
+    "Volta do Senhor e vigilância (4:13–5)"
+   ],
+   "personagens": [
+    "Paulo",
+    "Silas",
+    "Timóteo"
+   ],
+   "versiculoChave": "1 Tessalonicenses 4:17 — “estaremos sempre com o Senhor”",
+   "fioCondutor": "A volta de Cristo consola e chama à vigilância santa."
+  },
+  "2TH": {
+   "ordem": 53,
+   "grupo": "Cartas de Paulo",
+   "tema": "Não se abalar: o Senhor volta e julga",
+   "autor": "Paulo · c. 51–52 d.C.",
+   "cronologia": "Logo após 1 Tessalonicenses",
+   "posicaoCronologica": 48,
+   "linhaDoTempo": [
+    "Perseverança e juízo (1)",
+    "homem da iniquidade (2)",
+    "trabalho e ordem (3)"
+   ],
+   "personagens": [
+    "Paulo",
+    "os tessalonicenses"
+   ],
+   "versiculoChave": "2 Tessalonicenses 3:3 — “fiel é o Senhor, que vos confortará”",
+   "fioCondutor": "Esperar Cristo não é cruzar os braços: é trabalhar e perseverar."
+  },
+  "1TI": {
+   "ordem": 54,
+   "grupo": "Cartas pastorais",
+   "tema": "Ordem e piedade na casa de Deus",
+   "autor": "Paulo · c. 62–64 d.C.",
+   "cronologia": "Timóteo pastoreando Éfeso",
+   "posicaoCronologica": 56,
+   "linhaDoTempo": [
+    "Falsa doutrina e oração (1–2)",
+    "bispos, diáconos e viúvas (3–5)",
+    "contentamento (6)"
+   ],
+   "personagens": [
+    "Paulo",
+    "Timóteo"
+   ],
+   "versiculoChave": "1 Timóteo 4:12 — “sê o exemplo dos fiéis”",
+   "fioCondutor": "Liderança servidora e doutrina sã guardam a igreja."
+  },
+  "2TI": {
+   "ordem": 55,
+   "grupo": "Cartas pastorais",
+   "tema": "O último testamento de Paulo: guarda a fé até o fim",
+   "autor": "Paulo · c. 66–67 d.C.",
+   "cronologia": "Prisão final em Roma",
+   "posicaoCronologica": 58,
+   "linhaDoTempo": [
+    "Não te envergonhes (1)",
+    "soldado, atleta e lavrador (2)",
+    "tempos difíceis e Escritura (3–4)"
+   ],
+   "personagens": [
+    "Paulo",
+    "Timóteo",
+    "Lucas"
+   ],
+   "versiculoChave": "2 Timóteo 3:16 — “Toda a Escritura é divinamente inspirada”",
+   "fioCondutor": "A Palavra equipa o servo para toda boa obra, até o fim da carreira."
+  },
+  "TIT": {
+   "ordem": 56,
+   "grupo": "Cartas pastorais",
+   "tema": "Boa doutrina que produz boas obras",
+   "autor": "Paulo · c. 62–64 d.C.",
+   "cronologia": "Tito organizando igrejas em Creta",
+   "posicaoCronologica": 57,
+   "linhaDoTempo": [
+    "Presbíteros e falsos mestres (1)",
+    "graça que ensina (2)",
+    "boas obras (3)"
+   ],
+   "personagens": [
+    "Paulo",
+    "Tito"
+   ],
+   "versiculoChave": "Tito 2:11 — “a graça de Deus se há manifestado, trazendo salvação a todos os homens”",
+   "fioCondutor": "A graça é para todos e ensina a viver piedosamente — coração do arminianismo."
+  },
+  "PHM": {
+   "ordem": 57,
+   "grupo": "Cartas pastorais",
+   "tema": "Perdão e reconciliação: Onésimo, de escravo a irmão",
+   "autor": "Paulo · c. 60–62 d.C.",
+   "cronologia": "Carta da prisão a Filemom",
+   "posicaoCronologica": 55,
+   "linhaDoTempo": [
+    "Paulo intercede da prisão (1–7)",
+    "Pedido por Onésimo (8–21)",
+    "Confiança e fecho (22–25)"
+   ],
+   "personagens": [
+    "Paulo",
+    "Filemom",
+    "Onésimo"
+   ],
+   "versiculoChave": "Filemom 16 — “não já como servo, antes, mais do que servo, como irmão amado”",
+   "fioCondutor": "O evangelho transforma relações: em Cristo, o escravo vira irmão."
+  },
+  "HEB": {
+   "ordem": 58,
+   "grupo": "Cartas gerais",
+   "tema": "Cristo é superior: não voltar atrás",
+   "autor": "Autor desconhecido · c. 65–69 d.C.",
+   "cronologia": "Cristãos tentados a abandonar a fé",
+   "posicaoCronologica": 59,
+   "linhaDoTempo": [
+    "Filho superior a anjos e Moisés (1–4)",
+    "Sumo Sacerdote e nova aliança (5–10)",
+    "fé e perseverança (11–13)"
+   ],
+   "personagens": [
+    "Jesus",
+    "Melquisedeque",
+    "heróis da fé"
+   ],
+   "versiculoChave": "Hebreus 11:1 — “a fé é o firme fundamento das coisas que se esperam”",
+   "fioCondutor": "Advertências sérias contra o afastamento e convite a perseverar em Cristo."
+  },
+  "JAS": {
+   "ordem": 59,
+   "grupo": "Cartas gerais",
+   "tema": "Fé viva se mostra em obras",
+   "autor": "Tiago, irmão do Senhor · c. 45–50 d.C.",
+   "cronologia": "Provavelmente a carta mais antiga do NT",
+   "posicaoCronologica": 45,
+   "linhaDoTempo": [
+    "Provações e sabedoria (1)",
+    "fé e obras, língua (2–3)",
+    "humildade e paciência (4–5)"
+   ],
+   "personagens": [
+    "Tiago"
+   ],
+   "versiculoChave": "Tiago 2:17 — “a fé, se não tiver obras, é morta em si mesma”",
+   "fioCondutor": "A fé que salva é viva e frutífera — obras como fruto, não como preço."
+  },
+  "1PE": {
+   "ordem": 60,
+   "grupo": "Cartas gerais",
+   "tema": "Esperança viva no meio do sofrimento",
+   "autor": "Pedro · c. 62–64 d.C.",
+   "cronologia": "Cristãos dispersos e perseguidos",
+   "posicaoCronologica": 60,
+   "linhaDoTempo": [
+    "Nova vida e santidade (1–2)",
+    "relações e sofrimento por Cristo (3–4)",
+    "humildade e vigilância (5)"
+   ],
+   "personagens": [
+    "Pedro",
+    "Silvano"
+   ],
+   "versiculoChave": "1 Pedro 5:7 — “lançando sobre ele toda a vossa ansiedade”",
+   "fioCondutor": "O sofrimento por Cristo tem propósito; Deus cuida dos seus."
+  },
+  "2PE": {
+   "ordem": 61,
+   "grupo": "Cartas gerais",
+   "tema": "Crescer na graça e guardar-se dos falsos mestres",
+   "autor": "Pedro · c. 66 d.C.",
+   "cronologia": "Perto da morte de Pedro",
+   "posicaoCronologica": 61,
+   "linhaDoTempo": [
+    "Crescimento e Escritura (1)",
+    "falsos mestres (2)",
+    "volta do Senhor (3)"
+   ],
+   "personagens": [
+    "Pedro"
+   ],
+   "versiculoChave": "2 Pedro 3:9 — “não querendo que alguns se percam, senão que todos venham a arrepender-se”",
+   "fioCondutor": "Deus deseja a salvação de todos; a demora é paciência que chama ao arrependimento."
+  },
+  "1JN": {
+   "ordem": 62,
+   "grupo": "Cartas gerais",
+   "tema": "Deus é luz e amor: certeza para os filhos",
+   "autor": "João · c. 85–95 d.C.",
+   "cronologia": "Contra ensinos que negavam Cristo encarnado",
+   "posicaoCronologica": 62,
+   "linhaDoTempo": [
+    "Luz e confissão (1–2)",
+    "amor e filhos de Deus (3–4)",
+    "certeza da vida eterna (5)"
+   ],
+   "personagens": [
+    "João"
+   ],
+   "versiculoChave": "1 João 4:8 — “Deus é amor”",
+   "fioCondutor": "Quem permanece em Cristo tem certeza; amor ao irmão prova a nova vida."
+  },
+  "2JN": {
+   "ordem": 63,
+   "grupo": "Cartas gerais",
+   "tema": "Verdade e amor, sem abrir a porta ao erro",
+   "autor": "João · c. 85–95 d.C.",
+   "cronologia": "À “senhora eleita” e seus filhos",
+   "posicaoCronologica": 63,
+   "linhaDoTempo": [
+    "Andar na verdade e no amor (1–6)",
+    "Guardar-se dos enganadores (7–11)",
+    "Esperança de visita e fecho (12–13)"
+   ],
+   "personagens": [
+    "João",
+    "a senhora eleita"
+   ],
+   "versiculoChave": "2 João 6 — “este é o amor: que andemos segundo os seus mandamentos”",
+   "fioCondutor": "Amor e verdade andam juntos; hospitalidade não é cumplicidade com o erro."
+  },
+  "3JN": {
+   "ordem": 64,
+   "grupo": "Cartas gerais",
+   "tema": "Hospitalidade aos servos de Deus",
+   "autor": "João · c. 85–95 d.C.",
+   "cronologia": "A Gaio, contra Diótrefes",
+   "posicaoCronologica": 64,
+   "linhaDoTempo": [
+    "Gaio elogiado (1–8)",
+    "Diótrefes repreendido (9–10)",
+    "Demétrio e fecho (11–14)"
+   ],
+   "personagens": [
+    "João",
+    "Gaio",
+    "Diótrefes",
+    "Demétrio"
+   ],
+   "versiculoChave": "3 João 4 — “não tenho maior gozo do que este: o de ouvir que os meus filhos andam na verdade”",
+   "fioCondutor": "Apoiar quem prega a verdade é participar da obra."
+  },
+  "JUD": {
+   "ordem": 65,
+   "grupo": "Cartas gerais",
+   "tema": "Batalhar pela fé entregue aos santos",
+   "autor": "Judas, irmão do Senhor · c. 65–80 d.C.",
+   "cronologia": "Contra falsos mestres infiltrados",
+   "posicaoCronologica": 65,
+   "linhaDoTempo": [
+    "Advertência contra falsos mestres (1–4)",
+    "Exemplos de juízo (5–16)",
+    "Perseverança, misericórdia e doxologia (17–25)"
+   ],
+   "personagens": [
+    "Judas"
+   ],
+   "versiculoChave": "Judas 24 — “àquele que é poderoso para vos guardar de tropeçar”",
+   "fioCondutor": "Deus guarda os seus; a fé deve ser defendida com misericórdia."
+  },
+  "REV": {
+   "ordem": 66,
+   "grupo": "Profecia",
+   "tema": "Jesus vence: o Cordeiro, o juízo e a nova criação",
+   "autor": "João · c. 95 d.C.",
+   "cronologia": "Exílio em Patmos, igrejas da Ásia",
+   "posicaoCronologica": 66,
+   "linhaDoTempo": [
+    "Cartas às sete igrejas (1–3)",
+    "selos, trombetas e taças (4–16)",
+    "Babilônia cai e novo céu e terra (17–22)"
+   ],
+   "personagens": [
+    "João",
+    "Jesus",
+    "as sete igrejas"
+   ],
+   "versiculoChave": "Apocalipse 22:20 — “Certamente cedo venho. Amém. Ora vem, Senhor Jesus”",
+   "fioCondutor": "A história termina com Deus habitando com seu povo; quem vencer herdará tudo."
+  }
+ }
+}
