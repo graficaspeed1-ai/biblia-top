@@ -1,5 +1,8 @@
 {
- "meta": {"fonte": "Resumos próprios em português a partir de clássicos de domínio público (Matthew Henry Concise, Jamieson-Fausset-Brown, Easton/Smith), com filtro arminiano", "cobertura": "66 livros, 51 capítulos-chave, 50 verbetes de dicionário e 37 lugares"},
+ "meta": {
+  "fonte": "Resumos próprios em português a partir de clássicos de domínio público (Matthew Henry Concise, Jamieson-Fausset-Brown, Easton/Smith), com filtro arminiano",
+  "cobertura": "66 livros, 52 capítulos-chave, 50 verbetes de dicionário e 37 lugares"
+ },
  "livros": {
   "GEN": "Gênesis, atribuído a Moisés, abre a Bíblia com a criação, a queda, o dilúvio e a chamada de Abraão. Seu fio condutor é a promessa: Deus escolhe uma família para, por meio dela, abençoar todas as nações. Termina com José no Egito, preparando o êxodo.",
   "EXO": "Êxodo narra a libertação de Israel da escravidão no Egito pela mão de Deus, por meio de Moisés. O tema central é redenção e aliança: Deus salva primeiro e depois entrega a Lei no Sinai. O tabernáculo no fim mostra Deus habitando no meio do seu povo.",
@@ -119,7 +122,8 @@
   "JAS:1": "Considerai motivo de alegria as provações, pois produzem perseverança; peça sabedoria a Deus, que dá liberalmente. Sede praticantes da palavra, não só ouvintes, e a religião pura cuida dos órfãos e viúvas. Aplicação: provação não é abandono de Deus; é escola de maturidade para quem permanece.",
   "1PE:5": "Presbíteros devem apascentar o rebanho com exemplo, e todos se revestir de humildade, lançando sobre Deus toda a ansiedade, porque ele cuida de nós. Sede sóbrios e vigilantes: o diabo ronda como leão. Aplicação: humildade, oração e vigilância são a defesa diária do crente.",
   "REV:21": "Novo céu e nova terra: a Nova Jerusalém desce, Deus habita com os homens, enxuga toda lágrima e não haverá mais morte, dor nem choro. Quem vencer herdará todas as coisas. Aplicação: o fim da história não é o caos; é a presença de Deus com o seu povo. Viva hoje com os olhos nesse destino.",
-  "REV:22": "O rio da água da vida e a árvore da vida curam as nações; não haverá mais maldição. Jesus declara: 'eis que cedo venho', e o Espírito e a noiva dizem: vem. Quem tem sede, venha e tome de graça a água da vida. Aplicação: a Bíblia termina com convite aberto — responda hoje e mantenha a esperança viva."
+  "REV:22": "O rio da água da vida e a árvore da vida curam as nações; não haverá mais maldição. Jesus declara: 'eis que cedo venho', e o Espírito e a noiva dizem: vem. Quem tem sede, venha e tome de graça a água da vida. Aplicação: a Bíblia termina com convite aberto — responda hoje e mantenha a esperança viva.",
+  "EPH:1": "Paulo abre com adoração: em Cristo fomos abençoados com todas as bênçãos espirituais, eleitos nele para santidade, adotados como filhos, redimidos pelo sangue e perdoados. O mistério revelado reúne tudo em Cristo; ouvindo a palavra e crendo, somos selados com o Espírito Santo, penhor da herança. Aplicação: identidade é recebida pela graça, não conquistada; viva como filho adotado, para louvor da glória da sua graça."
  },
  "dicionario": {
   "alianca": "Pacto solene entre Deus e seu povo, com promessas e compromissos. Deus fez alianças com Noé, Abraão, Israel no Sinai e Davi, e em Cristo inaugurou a nova aliança, escrita no coração (Jr 31; Lc 22:20).",
@@ -174,42 +178,190 @@
   "vida eterna": "Vida de Deus dada a quem crê em Cristo, começando agora no conhecimento do Pai e do Filho e consumada na eternidade sem morte nem dor (Jo 17:3; 1Jo 5:13)."
  },
  "lugares": {
-  "jerusalem": {"nome": "Jerusalém", "desc": "Capital de Davi e cidade do templo, centro da fé de Israel. Ali Jesus foi crucificado e ressuscitou, e ali nasceu a Igreja em Pentecostes.", "ref": "2Sm 5:6-7"},
-  "belem": {"nome": "Belém", "desc": "Pequena cidade de Judá, terra de Rute e Davi. Nela nasceu Jesus, conforme a profecia de Miqueias.", "ref": "Mq 5:2; Mt 2:1"},
-  "nazare": {"nome": "Nazaré", "desc": "Vila da Galileia onde Jesus cresceu e viveu até iniciar o ministério. Era lugar simples e desprezado, como notou Natanael.", "ref": "Mt 2:23; Jo 1:46"},
-  "galileia": {"nome": "Galileia", "desc": "Região norte de Israel, em torno do mar da Galileia, palco de grande parte do ministério de Jesus e terra de muitos discípulos. Ali ele apareceu após a ressurreição.", "ref": "Mt 4:23; Mt 28:7"},
-  "judeia": {"nome": "Judeia", "desc": "Região sul, em torno de Jerusalém, terra da tribo de Judá. Jesus nasceu, ministrou e morreu na Judeia.", "ref": "Mt 2:1; Jo 4:3"},
-  "samaria": {"nome": "Samaria", "desc": "Região entre Galileia e Judeia, habitada por samaritanos, povo mestiço desprezado pelos judeus. Jesus quebrou barreiras ao falar com a samaritana e ao contar a parábola do bom samaritano.", "ref": "Jo 4:4-9; Lc 10:33"},
-  "jerico": {"nome": "Jericó", "desc": "Cidade antiga no vale do Jordão, primeira conquistada por Josué com a queda dos muros. Jesus curou cegos e converteu Zaqueu ali.", "ref": "Js 6; Lc 19:1-10"},
-  "betania": {"nome": "Betânia", "desc": "Aldeia perto de Jerusalém, casa de Marta, Maria e Lázaro, amigos de Jesus. Ali ele ressuscitou Lázaro e foi ungido antes da cruz.", "ref": "Jo 11:1; Jo 12:1-3"},
-  "cafarnaum": {"nome": "Cafarnaum", "desc": "Cidade à beira do mar da Galileia, base do ministério de Jesus, onde moravam Pedro e Mateus. Apesar dos milagres, muitos ali não creram.", "ref": "Mt 4:13; Mt 11:23"},
-  "mar da galileia": {"nome": "Mar da Galileia", "desc": "Lago de água doce no norte, também chamado mar de Tiberíades. Jesus acalmou tempestades, andou sobre as águas e chamou pescadores ali.", "ref": "Mc 4:35-41; Jo 21:1"},
-  "rio jordao": {"nome": "Rio Jordão", "desc": "Principal rio de Israel, que desce ao mar Morto. Israel o atravessou para entrar na terra, e Jesus foi batizado nele por João.", "ref": "Js 3; Mt 3:13-17"},
-  "egito": {"nome": "Egito", "desc": "Grande império do Nilo, onde José governou e Israel foi escravizado e depois libertado no êxodo. Também abrigou o menino Jesus na fuga de Herodes.", "ref": "Êx 1-14; Mt 2:13-15"},
-  "babilonia": {"nome": "Babilônia", "desc": "Capital do império que destruiu Jerusalém e levou Judá ao exílio por setenta anos. Daniel e Ezequiel profetizaram ali.", "ref": "2Rs 25; Dn 1"},
-  "ninive": {"nome": "Nínive", "desc": "Capital da Assíria, cidade grande e violenta que se arrependeu com a pregação de Jonas. Gerações depois, caiu sob juízo, como anunciou Naum.", "ref": "Jn 3; Na 1-3"},
-  "damasco": {"nome": "Damasco", "desc": "Antiga cidade da Síria. No caminho para lá, Saulo encontrou o Cristo ressurreto e se converteu, tornando-se o apóstolo Paulo.", "ref": "At 9:1-19"},
-  "antioquia": {"nome": "Antioquia", "desc": "Grande cidade da Síria onde os discípulos foram chamados cristãos pela primeira vez. Foi base missionária de Paulo e Barnabé.", "ref": "At 11:26; At 13:1-3"},
-  "efeso": {"nome": "Éfeso", "desc": "Cidade importante da Ásia Menor, com o templo de Diana. Paulo ministrou ali por anos e escreveu a carta aos Efésios.", "ref": "At 19; Ef 1:1"},
-  "corinto": {"nome": "Corinto", "desc": "Cidade grega rica e moralmente corrupta, onde Paulo fundou uma igreja e permaneceu um ano e meio. Recebeu duas cartas de correção e ensino.", "ref": "At 18; 1Co 1:2"},
-  "atenas": {"nome": "Atenas", "desc": "Capital cultural da Grécia, cheia de ídolos e filósofos. No Areópago, Paulo pregou sobre o Deus desconhecido e a ressurreição.", "ref": "At 17:16-34"},
-  "roma": {"nome": "Roma", "desc": "Capital do império romano, destino final de Paulo preso e centro de onde o evangelho se espalhou. A carta aos Romanos foi escrita para a igreja dali.", "ref": "At 28; Rm 1:7"},
-  "monte sinai": {"nome": "Monte Sinai", "desc": "Monte no deserto onde Deus entregou a Lei a Moisés e fez aliança com Israel, com trovões, fogo e fumaça. Também chamado Horebe.", "ref": "Êx 19-20"},
-  "monte das oliveiras": {"nome": "Monte das Oliveiras", "desc": "Colina a leste de Jerusalém, de onde Jesus contemplou a cidade, ensinou sobre o fim e subiu ao céu. Zacarias anuncia sua volta ali.", "ref": "Mt 24:3; At 1:12"},
-  "getsemani": {"nome": "Getsêmani", "desc": "Jardim ao pé do monte das Oliveiras onde Jesus orou em agonia na noite anterior à cruz e foi preso. Nome significa 'prensa de azeite'.", "ref": "Mt 26:36-46"},
-  "golgota": {"nome": "Gólgota", "desc": "Lugar da caveira, fora dos muros de Jerusalém, onde Jesus foi crucificado entre dois malfeitores. Também chamado Calvário, do latim.", "ref": "Mt 27:33; Jo 19:17"},
-  "betel": {"nome": "Betel", "desc": "Lugar onde Jacó sonhou com a escada que ligava céu e terra e chamou de 'casa de Deus'. Depois tornou-se centro de idolatria no reino do norte.", "ref": "Gn 28:10-22; 1Rs 12:28-29"},
-  "hebron": {"nome": "Hebrom", "desc": "Cidade antiga onde Abraão comprou a caverna de Macpela para sepultar Sara. Davi reinou ali por sete anos antes de Jerusalém.", "ref": "Gn 23; 2Sm 5:5"},
-  "silo": {"nome": "Siló", "desc": "Primeiro centro de culto de Israel na terra, onde ficou o tabernáculo e onde Ana orou e Samuel serviu. Foi destruída por causa da corrupção dos sacerdotes.", "ref": "1Sm 1-4; Jr 7:12"},
-  "sicar": {"nome": "Sicar", "desc": "Cidade samaritana junto ao poço de Jacó, onde Jesus conversou com a mulher samaritana e muitos creram nele.", "ref": "Jo 4:5-42"},
-  "tiberiades": {"nome": "Tiberíades", "desc": "Cidade na margem ocidental do mar da Galileia, fundada por Herodes Antipas em honra ao imperador Tibério. Dá nome alternativo ao lago.", "ref": "Jo 6:1; Jo 21:1"},
-  "cesareia": {"nome": "Cesareia", "desc": "Porto romano no Mediterrâneo, sede do governo da Judeia. Ali Pedro pregou a Cornélio e Paulo ficou preso e apelou para César.", "ref": "At 10; At 25:11"},
-  "filipos": {"nome": "Filipos", "desc": "Cidade da Macedônia, primeira igreja fundada por Paulo na Europa, com Lídia e o carcereiro convertido. Recebeu a carta aos Filipenses.", "ref": "At 16; Fp 1:1"},
-  "tessalonica": {"nome": "Tessalônica", "desc": "Cidade portuária da Macedônia onde Paulo pregou por três sábados e fundou igreja perseguida, mas fiel. Recebeu duas cartas.", "ref": "At 17:1-9; 1Ts 1:1"},
-  "bereia": {"nome": "Bereia", "desc": "Cidade da Macedônia cujos judeus examinavam as Escrituras todos os dias para conferir a pregação de Paulo. Exemplo de nobreza espiritual.", "ref": "At 17:10-12"},
-  "patmos": {"nome": "Patmos", "desc": "Ilha do mar Egeu para onde João foi exilado por causa da palavra de Deus. Ali recebeu a revelação do Apocalipse.", "ref": "Ap 1:9"},
-  "armagedom": {"nome": "Armagedom", "desc": "Nome ligado a Megido, vale de batalhas antigas em Israel. No Apocalipse, designa o ajuntamento final das forças do mal contra Deus, que serão derrotadas.", "ref": "Ap 16:16"},
-  "edem": {"nome": "Édem", "desc": "Jardim plantado por Deus onde Adão e Eva viveram antes da queda, com a árvore da vida. Dele foram expulsos após desobedecerem.", "ref": "Gn 2:8-15; Gn 3:23-24"},
-  "ararate": {"nome": "Ararate", "desc": "Região montanhosa ao norte, na atual Turquia, onde a arca de Noé repousou após o dilúvio. Marco do recomeço da humanidade.", "ref": "Gn 8:4"}
+  "jerusalem": {
+   "nome": "Jerusalém",
+   "desc": "Capital de Davi e cidade do templo, centro da fé de Israel. Ali Jesus foi crucificado e ressuscitou, e ali nasceu a Igreja em Pentecostes.",
+   "ref": "2Sm 5:6-7"
+  },
+  "belem": {
+   "nome": "Belém",
+   "desc": "Pequena cidade de Judá, terra de Rute e Davi. Nela nasceu Jesus, conforme a profecia de Miqueias.",
+   "ref": "Mq 5:2; Mt 2:1"
+  },
+  "nazare": {
+   "nome": "Nazaré",
+   "desc": "Vila da Galileia onde Jesus cresceu e viveu até iniciar o ministério. Era lugar simples e desprezado, como notou Natanael.",
+   "ref": "Mt 2:23; Jo 1:46"
+  },
+  "galileia": {
+   "nome": "Galileia",
+   "desc": "Região norte de Israel, em torno do mar da Galileia, palco de grande parte do ministério de Jesus e terra de muitos discípulos. Ali ele apareceu após a ressurreição.",
+   "ref": "Mt 4:23; Mt 28:7"
+  },
+  "judeia": {
+   "nome": "Judeia",
+   "desc": "Região sul, em torno de Jerusalém, terra da tribo de Judá. Jesus nasceu, ministrou e morreu na Judeia.",
+   "ref": "Mt 2:1; Jo 4:3"
+  },
+  "samaria": {
+   "nome": "Samaria",
+   "desc": "Região entre Galileia e Judeia, habitada por samaritanos, povo mestiço desprezado pelos judeus. Jesus quebrou barreiras ao falar com a samaritana e ao contar a parábola do bom samaritano.",
+   "ref": "Jo 4:4-9; Lc 10:33"
+  },
+  "jerico": {
+   "nome": "Jericó",
+   "desc": "Cidade antiga no vale do Jordão, primeira conquistada por Josué com a queda dos muros. Jesus curou cegos e converteu Zaqueu ali.",
+   "ref": "Js 6; Lc 19:1-10"
+  },
+  "betania": {
+   "nome": "Betânia",
+   "desc": "Aldeia perto de Jerusalém, casa de Marta, Maria e Lázaro, amigos de Jesus. Ali ele ressuscitou Lázaro e foi ungido antes da cruz.",
+   "ref": "Jo 11:1; Jo 12:1-3"
+  },
+  "cafarnaum": {
+   "nome": "Cafarnaum",
+   "desc": "Cidade à beira do mar da Galileia, base do ministério de Jesus, onde moravam Pedro e Mateus. Apesar dos milagres, muitos ali não creram.",
+   "ref": "Mt 4:13; Mt 11:23"
+  },
+  "mar da galileia": {
+   "nome": "Mar da Galileia",
+   "desc": "Lago de água doce no norte, também chamado mar de Tiberíades. Jesus acalmou tempestades, andou sobre as águas e chamou pescadores ali.",
+   "ref": "Mc 4:35-41; Jo 21:1"
+  },
+  "rio jordao": {
+   "nome": "Rio Jordão",
+   "desc": "Principal rio de Israel, que desce ao mar Morto. Israel o atravessou para entrar na terra, e Jesus foi batizado nele por João.",
+   "ref": "Js 3; Mt 3:13-17"
+  },
+  "egito": {
+   "nome": "Egito",
+   "desc": "Grande império do Nilo, onde José governou e Israel foi escravizado e depois libertado no êxodo. Também abrigou o menino Jesus na fuga de Herodes.",
+   "ref": "Êx 1-14; Mt 2:13-15"
+  },
+  "babilonia": {
+   "nome": "Babilônia",
+   "desc": "Capital do império que destruiu Jerusalém e levou Judá ao exílio por setenta anos. Daniel e Ezequiel profetizaram ali.",
+   "ref": "2Rs 25; Dn 1"
+  },
+  "ninive": {
+   "nome": "Nínive",
+   "desc": "Capital da Assíria, cidade grande e violenta que se arrependeu com a pregação de Jonas. Gerações depois, caiu sob juízo, como anunciou Naum.",
+   "ref": "Jn 3; Na 1-3"
+  },
+  "damasco": {
+   "nome": "Damasco",
+   "desc": "Antiga cidade da Síria. No caminho para lá, Saulo encontrou o Cristo ressurreto e se converteu, tornando-se o apóstolo Paulo.",
+   "ref": "At 9:1-19"
+  },
+  "antioquia": {
+   "nome": "Antioquia",
+   "desc": "Grande cidade da Síria onde os discípulos foram chamados cristãos pela primeira vez. Foi base missionária de Paulo e Barnabé.",
+   "ref": "At 11:26; At 13:1-3"
+  },
+  "efeso": {
+   "nome": "Éfeso",
+   "desc": "Cidade importante da Ásia Menor, com o templo de Diana. Paulo ministrou ali por anos e escreveu a carta aos Efésios.",
+   "ref": "At 19; Ef 1:1"
+  },
+  "corinto": {
+   "nome": "Corinto",
+   "desc": "Cidade grega rica e moralmente corrupta, onde Paulo fundou uma igreja e permaneceu um ano e meio. Recebeu duas cartas de correção e ensino.",
+   "ref": "At 18; 1Co 1:2"
+  },
+  "atenas": {
+   "nome": "Atenas",
+   "desc": "Capital cultural da Grécia, cheia de ídolos e filósofos. No Areópago, Paulo pregou sobre o Deus desconhecido e a ressurreição.",
+   "ref": "At 17:16-34"
+  },
+  "roma": {
+   "nome": "Roma",
+   "desc": "Capital do império romano, destino final de Paulo preso e centro de onde o evangelho se espalhou. A carta aos Romanos foi escrita para a igreja dali.",
+   "ref": "At 28; Rm 1:7"
+  },
+  "monte sinai": {
+   "nome": "Monte Sinai",
+   "desc": "Monte no deserto onde Deus entregou a Lei a Moisés e fez aliança com Israel, com trovões, fogo e fumaça. Também chamado Horebe.",
+   "ref": "Êx 19-20"
+  },
+  "monte das oliveiras": {
+   "nome": "Monte das Oliveiras",
+   "desc": "Colina a leste de Jerusalém, de onde Jesus contemplou a cidade, ensinou sobre o fim e subiu ao céu. Zacarias anuncia sua volta ali.",
+   "ref": "Mt 24:3; At 1:12"
+  },
+  "getsemani": {
+   "nome": "Getsêmani",
+   "desc": "Jardim ao pé do monte das Oliveiras onde Jesus orou em agonia na noite anterior à cruz e foi preso. Nome significa 'prensa de azeite'.",
+   "ref": "Mt 26:36-46"
+  },
+  "golgota": {
+   "nome": "Gólgota",
+   "desc": "Lugar da caveira, fora dos muros de Jerusalém, onde Jesus foi crucificado entre dois malfeitores. Também chamado Calvário, do latim.",
+   "ref": "Mt 27:33; Jo 19:17"
+  },
+  "betel": {
+   "nome": "Betel",
+   "desc": "Lugar onde Jacó sonhou com a escada que ligava céu e terra e chamou de 'casa de Deus'. Depois tornou-se centro de idolatria no reino do norte.",
+   "ref": "Gn 28:10-22; 1Rs 12:28-29"
+  },
+  "hebron": {
+   "nome": "Hebrom",
+   "desc": "Cidade antiga onde Abraão comprou a caverna de Macpela para sepultar Sara. Davi reinou ali por sete anos antes de Jerusalém.",
+   "ref": "Gn 23; 2Sm 5:5"
+  },
+  "silo": {
+   "nome": "Siló",
+   "desc": "Primeiro centro de culto de Israel na terra, onde ficou o tabernáculo e onde Ana orou e Samuel serviu. Foi destruída por causa da corrupção dos sacerdotes.",
+   "ref": "1Sm 1-4; Jr 7:12"
+  },
+  "sicar": {
+   "nome": "Sicar",
+   "desc": "Cidade samaritana junto ao poço de Jacó, onde Jesus conversou com a mulher samaritana e muitos creram nele.",
+   "ref": "Jo 4:5-42"
+  },
+  "tiberiades": {
+   "nome": "Tiberíades",
+   "desc": "Cidade na margem ocidental do mar da Galileia, fundada por Herodes Antipas em honra ao imperador Tibério. Dá nome alternativo ao lago.",
+   "ref": "Jo 6:1; Jo 21:1"
+  },
+  "cesareia": {
+   "nome": "Cesareia",
+   "desc": "Porto romano no Mediterrâneo, sede do governo da Judeia. Ali Pedro pregou a Cornélio e Paulo ficou preso e apelou para César.",
+   "ref": "At 10; At 25:11"
+  },
+  "filipos": {
+   "nome": "Filipos",
+   "desc": "Cidade da Macedônia, primeira igreja fundada por Paulo na Europa, com Lídia e o carcereiro convertido. Recebeu a carta aos Filipenses.",
+   "ref": "At 16; Fp 1:1"
+  },
+  "tessalonica": {
+   "nome": "Tessalônica",
+   "desc": "Cidade portuária da Macedônia onde Paulo pregou por três sábados e fundou igreja perseguida, mas fiel. Recebeu duas cartas.",
+   "ref": "At 17:1-9; 1Ts 1:1"
+  },
+  "bereia": {
+   "nome": "Bereia",
+   "desc": "Cidade da Macedônia cujos judeus examinavam as Escrituras todos os dias para conferir a pregação de Paulo. Exemplo de nobreza espiritual.",
+   "ref": "At 17:10-12"
+  },
+  "patmos": {
+   "nome": "Patmos",
+   "desc": "Ilha do mar Egeu para onde João foi exilado por causa da palavra de Deus. Ali recebeu a revelação do Apocalipse.",
+   "ref": "Ap 1:9"
+  },
+  "armagedom": {
+   "nome": "Armagedom",
+   "desc": "Nome ligado a Megido, vale de batalhas antigas em Israel. No Apocalipse, designa o ajuntamento final das forças do mal contra Deus, que serão derrotadas.",
+   "ref": "Ap 16:16"
+  },
+  "edem": {
+   "nome": "Édem",
+   "desc": "Jardim plantado por Deus onde Adão e Eva viveram antes da queda, com a árvore da vida. Dele foram expulsos após desobedecerem.",
+   "ref": "Gn 2:8-15; Gn 3:23-24"
+  },
+  "ararate": {
+   "nome": "Ararate",
+   "desc": "Região montanhosa ao norte, na atual Turquia, onde a arca de Noé repousou após o dilúvio. Marco do recomeço da humanidade.",
+   "ref": "Gn 8:4"
+  }
  }
 }
