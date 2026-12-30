@@ -11,6 +11,9 @@ no leitor e a aba **Estudar** na pílula de navegação.
 
 - Site: https://biblia-top.pages.dev (Cloudflare Pages, estático)
 - APK: pasta `android/` (WebView), gerado pelo workflow Build APK
+- Versão 1.3.2:
+  - Terceiro estudo pronto: Efésios 5:18-21, enchei-vos do Espírito
+    (plērousthe, plenitude contínua), em `data/estudos.json`.
 - Versão 1.3.1:
   - **Estudos prontos** (`data/estudos.json`): cartão na aba Estudar com estudos
     completos do Jefferson (Efésios 1:3-14 identidade em Cristo; tatuagem,
