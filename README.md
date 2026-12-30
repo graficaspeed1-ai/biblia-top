@@ -11,6 +11,15 @@ no leitor e a aba **Estudar** na pílula de navegação.
 
 - Site: https://biblia-top.pages.dev (Cloudflare Pages, estático)
 - APK: pasta `android/` (WebView), gerado pelo workflow Build APK
+- Versão 1.3.0:
+  - **Atlas — resumo visual dos 66 livros** (`data/atlas.json`): aba própria na pílula,
+    tema em uma frase, autor/data aproximada, linha do tempo início-meio-fim,
+    personagens principais, versículo-chave, fio condutor e posição na ordem
+    cronológica. Busca sem acento, filtro AT/NT/favoritos, ordem canônica ou
+    cronológica, toque abre o livro no leitor, copiar/compartilhar resumo, favoritar
+    livro (no backup). Conteúdo próprio em português, perspectiva
+    arminiana/assembleiana, a partir de clássicos de domínio público — sem copiar
+    material pago. Datas de autoria aproximadas e debatidas.
 - Versão 1.2.0:
   - **Interlinear palavra a palavra** (STEPBible TAHOT/TAGNT, CC BY 4.0, Tyndale House
     Cambridge): toque no versículo → "Original palavra a palavra" (hebraico RTL/grego,
