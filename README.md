@@ -11,6 +11,14 @@ no leitor e a aba **Estudar** na pílula de navegação.
 
 - Site: https://biblia-top.pages.dev (Cloudflare Pages, estático)
 - APK: pasta `android/` (WebView), gerado pelo workflow Build APK
+- Versão 1.3.5:
+  - Sexto estudo pronto: o desvio do Êxodo — por que Deus não guiou Israel
+    pelo caminho da costa (~300 km, Êx 13:17-18), coluna, Mar Vermelho
+    (lugar debatido), Mara/Elim, Sinai e 40 anos por incredulidade (Nm 14).
+- Versão 1.3.4:
+  - Quinto estudo pronto: geografia de Jesus — Belém, Nazaré, Jordão,
+    Cafarnaum, Cesareia de Filipe e Jerusalém numa faixa de menos de 200 km
+    (distâncias aproximadas; mapa ilustra, texto manda).
 - Versão 1.3.3:
   - Quarto estudo pronto: dois julgamentos — Tribunal de Cristo (bēma,
     2 Co 5:10) e Grande Trono Branco (Ap 20:11-15), em `data/estudos.json`.
