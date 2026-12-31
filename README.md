@@ -11,6 +11,7 @@ no leitor e a aba **Estudar** na pílula de navegação.
 
 - Site: https://biblia-top.pages.dev (Cloudflare Pages, estático)
 - APK: pasta `android/` (WebView), gerado pelo workflow Build APK
+- Versão 1.4.1: Oitavo estudo pronto: 36 nomes de Deus (nome, ocasião, significado e oração por cada nome).
 - Versão 1.4.0:
   - **Púlpito** (aba própria na pílula): mensagens em tópicos na estrutura
     porta · ponte · destino (título, texto base, tipo expositiva/textual/
