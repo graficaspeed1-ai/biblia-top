@@ -109,6 +109,46 @@ html[data-theme="dark"] .verse.hl-pink{background:#831843}html[data-theme="dark"
 .timeline div::before{content:"";position:absolute;left:-23px;top:13px;width:11px;height:11px;border-radius:50%;background:var(--acc)}
 .pers{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .keyverse{background:var(--accsoft);border-radius:12px;padding:12px;line-height:1.6;font-size:15px}
+.pill{width:min(560px,calc(100vw - 16px))}
+.topic{border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0;background:var(--bg)}
+.topic h3{margin:0;font-size:16px}
+.topic textarea{min-height:56px;resize:vertical}
+.role{display:inline-block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;border-radius:99px;padding:3px 10px;background:var(--accsoft);color:var(--acc)}
+.role.porta{background:#dcfce7;color:#166534}.role.destino{background:#fee2e2;color:#991b1b}
+html[data-theme="dark"] .role.porta{background:#14532d;color:#bbf7d0}
+html[data-theme="dark"] .role.destino{background:#7f1d1d;color:#fecaca}
+.msgitem,.agitem{border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0;background:var(--bg)}
+.msgitem b,.agitem b{font-size:16px}
+.agitem.soon{border-color:var(--acc);background:var(--accsoft)}
+#preach,#slides{position:fixed;inset:0;z-index:80;background:#1c1917;color:#faf6ef;display:flex;flex-direction:column;padding:calc(16px + env(safe-area-inset-top)) 20px calc(16px + env(safe-area-inset-bottom))}
+#preach[hidden],#slides[hidden]{display:none}
+#preach .top,#slides .top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#preach .top button,#slides .top button{background:#292524;color:#faf6ef;border-color:#44403c}
+#timer{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums}
+#timer.warn{color:#fbbf24}#timer.over{color:#f87171}
+#timerbar{height:8px;background:#44403c;border-radius:99px;overflow:hidden;margin:10px 0}
+#timerbar i{display:block;height:100%;background:#fb923c;width:0}
+#timerbar i.over{background:#ef4444}
+#preachBody,#slideBody{flex:1;overflow:auto;padding:18px 4px;line-height:1.55}
+#preachBody h2,#slideBody h2{font-size:1.5em;line-height:1.25;margin:6px 0 14px}
+#preachBody .fld{margin:14px 0}
+#preachBody .fld label{color:#fb923c}
+#preachBody .key,#slideBody .key{font-size:1.25em;font-weight:700;color:#fdba74;line-height:1.4}
+#preachBody .verse-ref,#slideBody .verse-ref{font-size:1.05em;color:#d6d3d1;font-style:italic}
+#preach .nav,#slides .nav{display:flex;gap:10px}
+#preach .nav button,#slides .nav button{flex:1;background:#292524;color:#faf6ef;border-color:#44403c;padding:16px;font-size:17px}
+#preach .nav button.primary,#slides .nav button.primary{background:#9a3412;border-color:#9a3412;color:#fff}
+#slideBody{display:flex;flex-direction:column;justify-content:center;text-align:center}
+#printArea{display:none}
+@media print{
+ body.printing>*:not(#printArea){display:none!important}
+ body.printing{padding:0;background:#fff}
+ #printArea{display:block;color:#000}
+ #printArea .pslide{page-break-after:always;padding:48px 40px;text-align:center;font-family:system-ui,sans-serif}
+ #printArea .pslide h2{font-size:40px;line-height:1.25}
+ #printArea .pslide .key{font-size:28px;font-weight:700}
+ #printArea .pslide .verse-ref{font-size:22px;font-style:italic;color:#444}
+}
 </style>
 </head>
 <body>
@@ -221,6 +261,66 @@ html[data-theme="dark"] .verse.hl-pink{background:#831843}html[data-theme="dark"
     </div>
     <div id="atlasOut"><div class="card"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div></div>
   </section>
+  <!-- PÚLPITO -->
+  <section class="view" id="view-pulpito" hidden>
+    <div class="card">
+      <label>🎤 Púlpito — suas mensagens</label>
+      <p class="hint">Esboço em tópicos na sua estrutura <b>porta · ponte · destino</b>, modo pregar com tela acesa e cronômetro, slides dos tópicos e agenda de pregações. Tudo fica <b>só neste aparelho</b> e entra no backup (Configurações → Exportar).</p>
+      <div class="row">
+        <button class="primary" id="msgNew">＋ Nova mensagem</button>
+        <button id="msgImport">Importar estudo</button>
+      </div>
+      <div id="msgList"></div>
+    </div>
+    <div class="card" id="msgEditor" hidden>
+      <label>Editar mensagem</label>
+      <div><label for="msgTitle">Título</label><input id="msgTitle" placeholder="Ex.: Quem você é em Cristo"></div>
+      <div class="row" style="margin-top:10px">
+        <div style="flex:2"><label for="msgBase">Texto base</label><input id="msgBase" placeholder="Ex.: Efésios 1:3-14"></div>
+        <div><label for="msgType">Tipo</label>
+          <select id="msgType">
+            <option value="expositiva">Expositiva</option>
+            <option value="textual">Textual</option>
+            <option value="tematica">Temática</option>
+          </select></div>
+        <div><label for="msgGoal">Meta (min)</label><input id="msgGoal" type="number" min="5" max="180" step="5" value="40"></div>
+      </div>
+      <p class="hint">Estrutura porta · ponte · destino: a <b>porta</b> abre (introdução), as <b>pontes</b> ligam os pontos, o <b>destino</b> fecha (conclusão e convite). Salva sozinho neste aparelho.</p>
+      <div id="topicList"></div>
+      <div class="row"><button id="topicAdd">＋ Adicionar tópico</button><button id="msgSave" class="primary">Salvar</button></div>
+      <div class="row" style="margin-top:10px">
+        <button id="msgPreach" class="primary" style="font-size:17px;padding:16px">🎤 Pregar</button>
+        <button id="msgSlides" style="font-size:17px;padding:16px">Slides</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button id="slidesDown">Baixar slides (HTML)</button>
+        <button id="slidesPrint">Imprimir / PDF</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button id="msgCopy">Copiar esboço</button>
+        <button id="msgDel" style="color:var(--err)">Apagar mensagem</button>
+      </div>
+      <div class="row" style="margin-top:8px"><button id="msgClose">Fechar editor</button></div>
+    </div>
+    <div class="card">
+      <label>📅 Agenda de pregações</label>
+      <div id="agendaList"></div>
+      <div class="row" style="margin-top:10px">
+        <div><label for="agDate">Data</label><input type="date" id="agDate"></div>
+        <div><label for="agTime">Hora</label><input type="time" id="agTime"></div>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <div><label for="agPlace">Local / culto</label><input id="agPlace" placeholder="Ex.: Next e Deep"></div>
+        <div><label for="agTheme">Tema</label><input id="agTheme" placeholder="Tema (pode deixar em branco)"></div>
+      </div>
+      <div style="margin-top:10px"><label for="agMsg">Mensagem ligada (opcional)</label><select id="agMsg"><option value="">— nenhuma —</option></select></div>
+      <div class="err" id="agErr"></div>
+      <div class="row" style="margin-top:10px">
+        <button class="primary" id="agAdd">Adicionar à agenda</button>
+        <button id="agCancelEdit" hidden>Cancelar edição</button>
+      </div>
+    </div>
+  </section>
   <!-- CONFIGURAÇÕES -->
   <section class="view" id="view-config" hidden>
     <div class="card"><label>Leitura</label>
@@ -259,7 +359,7 @@ html[data-theme="dark"] .verse.hl-pink{background:#831843}html[data-theme="dark"
       <div class="row"><button id="cfgExport">Exportar (JSON)</button><button id="cfgImportBtn">Importar</button></div>
       <input type="file" id="cfgImport" accept="application/json,.json" hidden>
       <div class="row" style="margin-top:8px"><button id="cfgClearCache">Limpar cache</button><button id="cfgWipe" style="color:var(--err)">Apagar dados locais</button></div>
-      <p class="hint">Exportar guarda favoritos, estudos, notas, destaques, capítulos lidos, caderno de erros e configurações num arquivo — útil para trocar de aparelho ou guardar no tablet.</p>
+      <p class="hint">Exportar guarda favoritos, estudos, notas, destaques, capítulos lidos, caderno de erros, mensagens e agenda do Púlpito e configurações num arquivo — útil para trocar de aparelho ou guardar no tablet.</p>
     </div>
     <div class="card"><label>Sobre e créditos</label>
       <p class="kv"><b>Bíblia Top</b> · versão <span id="appVersion"></span></p>
@@ -269,7 +369,8 @@ html[data-theme="dark"] .verse.hl-pink{background:#831843}html[data-theme="dark"
       Referências cruzadas: OpenBible.info / Treasury of Scripture Knowledge (CC BY), as 12 mais votadas por versículo.<br>
       Comentário/dicionário/lugares: resumos próprios em português de clássicos de domínio público (Matthew Henry Concise, Jamieson-Fausset-Brown, Easton/Smith), filtro arminiano; cobertura dos capítulos-chave, não de todos.<br>
       Atlas: resumos visuais próprios dos 66 livros, perspectiva arminiana/assembleiana, a partir de clássicos de domínio público; datas de autoria aproximadas.<br>
-      Modos de estudo nas skills do Jefferson, perspectiva arminiana/assembleiana. O sentido no versículo depende do contexto.</p>
+      Modos de estudo nas skills do Jefferson, perspectiva arminiana/assembleiana. O sentido no versículo depende do contexto.<br>
+      Púlpito: mensagens em tópicos porta · ponte · destino, modo pregar com cronômetro, slides e agenda de pregações — tudo guardado só neste aparelho e incluído no backup.</p>
     </div>
   </section>
 </main>
@@ -279,6 +380,38 @@ html[data-theme="dark"] .verse.hl-pink{background:#831843}html[data-theme="dark"
   Referências cruzadas OpenBible/TSK (CC BY). Comentário/dicionário: resumos de clássicos de domínio público, cobertura dos capítulos-chave.
 </footer>
 
+<div id="preach" hidden role="dialog" aria-label="Modo pregar">
+  <div class="top">
+    <div id="timer">00:00</div>
+    <div class="hint" id="timerGoal" style="color:#d6d3d1"></div>
+    <span style="flex:1"></span>
+    <button id="timerToggle">▶ Começar</button>
+    <button id="timerReset">Zerar</button>
+    <button id="preachFontDown" aria-label="Fonte menor">A−</button>
+    <button id="preachFontUp" aria-label="Fonte maior">A＋</button>
+    <button id="preachExit">Sair ✕</button>
+  </div>
+  <div id="timerbar"><i id="timerFill"></i></div>
+  <div id="preachBody"></div>
+  <div class="nav">
+    <button id="preachPrev">← Anterior</button>
+    <button id="preachNext" class="primary">Próximo →</button>
+  </div>
+</div>
+<div id="slides" hidden role="dialog" aria-label="Slides da mensagem">
+  <div class="top">
+    <div class="hint" id="slideCount" style="color:#d6d3d1"></div>
+    <span style="flex:1"></span>
+    <button id="slideExit">Sair ✕</button>
+  </div>
+  <div id="slideBody"></div>
+  <div class="nav">
+    <button id="slidePrev">← Anterior</button>
+    <button id="slideNext" class="primary">Próximo →</button>
+  </div>
+</div>
+<div id="printArea"></div>
+
 <div class="scrim" id="scrim" hidden></div>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true"></div>
 <div id="toasts" aria-live="polite"></div>
@@ -287,6 +420,7 @@ html[data-theme="dark"] .verse.hl-pink{background:#831843}html[data-theme="dark"
 <nav class="pill" aria-label="Navegação">
   <button data-view="ler" class="on"><span class="ic">📖</span>Ler</button>
   <button data-view="estudar"><span class="ic">✦</span>Estudar</button>
+  <button data-view="pulpito"><span class="ic">🎤</span>Púlpito</button>
   <button data-view="plano"><span class="ic">✓</span>Plano</button>
   <button data-view="atlas"><span class="ic">🗺</span>Atlas</button>
   <button data-view="buscar"><span class="ic">⌕</span>Buscar</button>
@@ -300,7 +434,7 @@ const BOOKS=[["GEN","Gênesis",50],["EXO","Êxodo",40],["LEV","Levítico",27],["
 const $=id=>document.getElementById(id);
 const norm=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const APP_VERSION="1.3.6";
+const APP_VERSION="1.4.0";
 let syncT;function syncBadge(){const b=$("syncbadge");if(!b)return;b.classList.add("show");clearTimeout(syncT);syncT=setTimeout(()=>b.classList.remove("show"),1400)}
 const store={get(k,d){try{return JSON.parse(localStorage.getItem("bt:"+k))??d}catch(e){return d}},
  set(k,v){localStorage.setItem("bt:"+k,JSON.stringify(v));if(k!=="pos")syncBadge()}};
@@ -335,12 +469,13 @@ const bookChs=id=>(BOOKS.find(b=>b[0]===id)||[])[2]||1;
 /* navegação */
 document.querySelectorAll(".pill button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll(".pill button").forEach(x=>x.classList.toggle("on",x===b));
-  ["ler","estudar","plano","atlas","buscar","salvos","config"].forEach(v=>$("view-"+v).hidden=v!==b.dataset.view);
+  ["ler","estudar","pulpito","plano","atlas","buscar","salvos","config"].forEach(v=>$("view-"+v).hidden=v!==b.dataset.view);
   if(b.dataset.view==="salvos")renderSaved();
   if(b.dataset.view==="estudar")syncStudyRef();
   if(b.dataset.view==="config")renderConfig();
   if(b.dataset.view==="plano")renderPlan();
   if(b.dataset.view==="atlas")renderAtlas();
+  if(b.dataset.view==="pulpito")renderPulpit();
   window.scrollTo({top:0});
 });
 function goView(v){document.querySelector('.pill button[data-view="'+v+'"]').click()}
@@ -1050,8 +1185,8 @@ async function renderConfig(){
  $("cfgVoiceTest").onclick=()=>speak("A paz do Senhor. No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.");
  const pt=await loadStrongPT();
  $("strongCoverage").textContent="Cobertura: "+((pt.meta&&pt.meta.cobertura)||"—");
- const nf=store.get("favs",[]).length,ns=store.get("studies",[]).length,ne=store.get("errors",[]).length,nn=Object.keys(store.get("notes",{})).length,nr=Object.keys(store.get("read",{})).length;
- $("dataSummary").textContent=`Neste aparelho: ${nf} favorito(s), ${ns} estudo(s) salvo(s), ${nn} nota(s), ${nr} capítulo(s) lido(s), ${ne} item(ns) no caderno de erros.`;
+ const nf=store.get("favs",[]).length,ns=store.get("studies",[]).length,ne=store.get("errors",[]).length,nn=Object.keys(store.get("notes",{})).length,nr=Object.keys(store.get("read",{})).length,np=pulpitData().messages.length,na=pulpitData().agenda.length;
+ $("dataSummary").textContent=`Neste aparelho: ${nf} favorito(s), ${ns} estudo(s) salvo(s), ${nn} nota(s), ${nr} capítulo(s) lido(s), ${ne} item(ns) no caderno de erros, ${np} mensagem(ns) do Púlpito e ${na} item(ns) na agenda de pregações.`;
  $("cfgGemini").value=CFG.geminiKey?"••••••••••••":"";
  $("geminiStatus").textContent=CFG.geminiKey?"Chave salva neste aparelho. Apague e cole outra para trocar.":"Nenhuma chave salva — estudos saem no modo local, com conteúdo.";
  $("cfgGeminiSave").onclick=()=>{const k=$("cfgGemini").value.trim();
@@ -1060,7 +1195,7 @@ async function renderConfig(){
  $("cfgGeminiDel").onclick=()=>{CFG.geminiKey="";saveCfg();renderConfig();syncStudyRef();toast("Chave removida do aparelho.")};
  $("cfgExport").onclick=()=>{
    const data={app:"biblia-top",versao:APP_VERSION,exportadoEm:new Date().toISOString(),
-     favs:store.get("favs",[]),studies:store.get("studies",[]),errors:store.get("errors",[]),notes:store.get("notes",{}),hl:store.get("hl",{}),read:store.get("read",{}),atlasFavs:store.get("atlasFavs",[]),cfg:Object.assign({},CFG,{geminiKey:""})};
+     favs:store.get("favs",[]),studies:store.get("studies",[]),errors:store.get("errors",[]),notes:store.get("notes",{}),hl:store.get("hl",{}),read:store.get("read",{}),atlasFavs:store.get("atlasFavs",[]),pulpit:pulpitData(),cfg:Object.assign({},CFG,{geminiKey:""})};
    const a=document.createElement("a");
    a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));
    a.download="biblia-top-backup.json";a.click();toast("Backup exportado.")};
@@ -1068,11 +1203,11 @@ async function renderConfig(){
  $("cfgImport").onchange=e=>{const file=e.target.files[0];if(!file)return;
    file.text().then(txt=>{let d;try{d=JSON.parse(txt)}catch(err){return toast("Arquivo inválido: não é um backup do Bíblia Top.",true)}
      if(!d||d.app!=="biblia-top")return toast("Arquivo inválido: não é um backup do Bíblia Top.",true);
-     sheet(`<p style="line-height:1.6">Importar backup com <b>${(d.favs||[]).length} favorito(s)</b>, <b>${(d.studies||[]).length} estudo(s)</b>, <b>${Object.keys(d.notes||{}).length} nota(s)</b>, <b>${Object.keys(d.read||{}).length} capítulo(s) lido(s)</b> e configurações?<br>Isso substitui os dados atuais deste aparelho.</p>
+     sheet(`<p style="line-height:1.6">Importar backup com <b>${(d.favs||[]).length} favorito(s)</b>, <b>${(d.studies||[]).length} estudo(s)</b>, <b>${Object.keys(d.notes||{}).length} nota(s)</b>, <b>${Object.keys(d.read||{}).length} capítulo(s) lido(s)</b>, <b>${((d.pulpit||{}).messages||[]).length} mensagem(ns) do Púlpito</b>, <b>${((d.pulpit||{}).agenda||[]).length} item(ns) de agenda</b> e configurações?<br>Isso substitui os dados atuais deste aparelho.</p>
      <div class="row"><button id="impYes" class="primary">Importar</button><button onclick="closeSheet()">Cancelar</button></div>`);
      $("impYes").onclick=()=>{store.set("favs",d.favs||[]);store.set("studies",d.studies||[]);
-       store.set("errors",d.errors||[]);store.set("notes",d.notes||{});store.set("hl",d.hl||{});store.set("read",d.read||{});store.set("atlasFavs",d.atlasFavs||[]);if(d.cfg){const keep=CFG.geminiKey;CFG=Object.assign({},CFG_DEF,d.cfg);CFG.geminiKey=keep;saveCfg()}
-       closeSheet();renderConfig();renderSaved();loadChapter(cur.book,cur.ch,CFG.version);toast("Backup importado.")};
+       store.set("errors",d.errors||[]);store.set("notes",d.notes||{});store.set("hl",d.hl||{});store.set("read",d.read||{});store.set("atlasFavs",d.atlasFavs||[]);if(d.pulpit)store.set("pulpit",d.pulpit);curMsg=null;$("msgEditor").hidden=true;if(d.cfg){const keep=CFG.geminiKey;CFG=Object.assign({},CFG_DEF,d.cfg);CFG.geminiKey=keep;saveCfg()}
+       closeSheet();renderConfig();renderSaved();renderPulpit();loadChapter(cur.book,cur.ch,CFG.version);toast("Backup importado.")};
    });e.target.value=""};
  $("cfgClearCache").onclick=async()=>{
    sheet(`<p style="line-height:1.6">Limpar o cache (texto da ARC e dicionários baixados)?<br>Favoritos, estudos e configurações <b>não</b> são apagados. Na próxima abertura o app baixa de novo.</p>
@@ -1085,13 +1220,449 @@ async function renderConfig(){
    sheet(`<p style="line-height:1.6">Apagar <b>todos os dados locais</b>?<br>Isso apaga ${nf2} favorito(s), ${ns2} estudo(s) salvo(s), o caderno de erros, onde você parou de ler e as configurações. <b>Não dá para desfazer.</b></p>
    <div class="row"><button id="wipeYes" style="color:var(--err)">Apagar tudo</button><button onclick="closeSheet()">Cancelar</button></div>`);
    $("wipeYes").onclick=()=>{Object.keys(localStorage).filter(k=>k.startsWith("bt:")).forEach(k=>localStorage.removeItem(k));
-     CFG=Object.assign({},CFG_DEF);applyCfg();closeSheet();renderConfig();renderSaved();renderModes();
+     CFG=Object.assign({},CFG_DEF);store.set("pulpit",{seeded:true,messages:[],agenda:[]});curMsg=null;$("msgEditor").hidden=true;applyCfg();closeSheet();renderConfig();renderSaved();renderModes();renderPulpit();
      loadChapter("JHN",1,CFG.version);toast("Dados locais apagados.")}};
+}
+
+
+/* púlpito — mensagens em tópicos, pregar, slides e agenda (tudo local) */
+const ROLE_LBL={porta:"Porta · introdução",ponte:"Ponte · ponto",destino:"Destino · conclusão"};
+function pulpitData(){
+  let p=store.get("pulpit",null);
+  if(!p||typeof p!=="object"){
+    p={seeded:true,messages:[],agenda:[{id:"ag-next-deep",date:"2027-01-09",time:"19:00",place:"Next e Deep",theme:"",msgId:""}]};
+    store.set("pulpit",p);
+  }
+  if(!Array.isArray(p.messages))p.messages=[];
+  if(!Array.isArray(p.agenda))p.agenda=[];
+  return p;
+}
+function savePulpit(p){store.set("pulpit",p)}
+let curMsg=null,msgSaveT=null,agEditId=null;
+function newTopic(role,title){return{id:"t"+Date.now()+Math.random().toString(36).slice(2,7),role:role||"ponte",title:title||"",obs:"",app:"",illus:"",key:"",verse:""}}
+function blankMessage(){return{id:"m"+Date.now(),title:"",base:"",type:"expositiva",goalMin:40,created:Date.now(),updated:Date.now(),
+  topics:[newTopic("porta","Introdução — a porta"),newTopic("ponte","Ponto 1"),newTopic("ponte","Ponto 2"),newTopic("destino","Conclusão — o destino")]}}
+function persistMsg(now){
+  if(!curMsg)return;
+  curMsg.updated=Date.now();
+  const doSave=()=>{const p=pulpitData(),i=p.messages.findIndex(m=>m.id===curMsg.id);
+    if(i>=0)p.messages[i]=JSON.parse(JSON.stringify(curMsg));else p.messages.unshift(JSON.parse(JSON.stringify(curMsg)));
+    savePulpit(p);renderMsgList();fillAgendaMsgSelect()};
+  if(now){clearTimeout(msgSaveT);doSave()}
+  else{clearTimeout(msgSaveT);msgSaveT=setTimeout(doSave,800)}
+}
+function renderPulpit(){pulpitData();renderMsgList();renderAgenda();fillAgendaMsgSelect();
+  if(curMsg){$("msgEditor").hidden=false}}
+function renderMsgList(){
+  const p=pulpitData(),box=$("msgList");if(!box)return;
+  if(!p.messages.length){box.innerHTML='<div class="empty">Nenhuma mensagem ainda.<br>Crie uma nova ou importe um estudo pronto/salvo e ele vira tópicos porta · ponte · destino.</div>';return}
+  box.innerHTML=p.messages.map(m=>`<div class="msgitem"><b>${esc(m.title||"Mensagem sem título")}</b>
+    <div class="hint">${esc(m.base||"sem texto base")} · ${esc(m.type||"expositiva")} · ${(m.topics||[]).length} tópico(s) · meta ${+m.goalMin||40} min</div>
+    <div class="row" style="margin-top:8px"><button data-msgopen="${esc(m.id)}">Abrir</button>
+    <button data-msgpreach="${esc(m.id)}" class="primary">🎤 Pregar</button>
+    <button data-msgslides="${esc(m.id)}">Slides</button></div></div>`).join("");
+  box.querySelectorAll("[data-msgopen]").forEach(b=>b.onclick=()=>openMsg(b.dataset.msgopen,true));
+  box.querySelectorAll("[data-msgpreach]").forEach(b=>b.onclick=()=>{openMsg(b.dataset.msgpreach,false);startPreach()});
+  box.querySelectorAll("[data-msgslides]").forEach(b=>b.onclick=()=>{openMsg(b.dataset.msgslides,false);startSlides()});
+}
+function openMsg(id,scroll){
+  const m=pulpitData().messages.find(x=>x.id===id);if(!m)return;
+  curMsg=JSON.parse(JSON.stringify(m));
+  if(!Array.isArray(curMsg.topics)||!curMsg.topics.length)curMsg.topics=[newTopic("porta","Introdução — a porta")];
+  $("msgTitle").value=curMsg.title||"";$("msgBase").value=curMsg.base||"";
+  $("msgType").value=curMsg.type||"expositiva";$("msgGoal").value=+curMsg.goalMin||40;
+  $("msgEditor").hidden=false;renderTopics();
+  if(scroll)$("msgEditor").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function topicField(t,f,lbl,ph,rows){
+  return `<div style="margin-top:10px"><label>${lbl}</label><textarea data-tf="${f}" rows="${rows||2}" placeholder="${ph}">${esc(t[f]||"")}</textarea></div>`;
+}
+function renderTopics(){
+  const box=$("topicList");if(!box||!curMsg)return;
+  box.innerHTML=curMsg.topics.map((t,i)=>`<div class="topic" data-topic="${esc(t.id)}">
+    <div class="row" style="align-items:center">
+      <span class="role ${esc(t.role)}" style="flex:none">${esc(ROLE_LBL[t.role]||t.role)}</span>
+      <span class="hint" style="flex:none">${i+1}/${curMsg.topics.length}</span>
+      <span style="flex:1"></span>
+      <button data-tup="${i}" style="flex:none" aria-label="Subir tópico">↑</button>
+      <button data-tdown="${i}" style="flex:none" aria-label="Descer tópico">↓</button>
+      <button data-tdel="${i}" style="flex:none;color:var(--err)" aria-label="Apagar tópico">🗑</button>
+    </div>
+    <div style="margin-top:10px"><label>Título do tópico</label><input data-tf="title" value="${esc(t.title||"")}" placeholder="Ex.: Abençoado antes de merecer"></div>
+    <div style="margin-top:10px"><label>Papel na estrutura</label>
+      <select data-tf="role">
+        <option value="porta"${t.role==="porta"?" selected":""}>Porta — introdução</option>
+        <option value="ponte"${t.role==="ponte"?" selected":""}>Ponte — ponto do desenvolvimento</option>
+        <option value="destino"${t.role==="destino"?" selected":""}>Destino — conclusão</option>
+      </select></div>
+    ${topicField(t,"obs","Observação — o que o texto diz","O que o trecho afirma, com o versículo-chave…",3)}
+    ${topicField(t,"app","Aplicação — o que fazer na semana","Resposta prática à graça, sem mérito próprio…")}
+    ${topicField(t,"illus","Ilustração","História curta que ninguém esquece (ilustração não é prova)…")}
+    ${topicField(t,"key","Frase-chave","A frase que o ouvinte leva pra casa…",1)}
+    <div style="margin-top:10px"><label>Versículo</label><input data-tf="verse" value="${esc(t.verse||"")}" placeholder="Ex.: Efésios 1:3"></div>
+  </div>`).join("");
+  box.querySelectorAll(".topic").forEach(el=>{
+    const t=curMsg.topics.find(x=>x.id===el.dataset.topic);if(!t)return;
+    el.querySelectorAll("[data-tf]").forEach(inp=>{
+      inp.addEventListener("input",()=>{t[inp.dataset.tf]=inp.value;persistMsg(false)});
+      if(inp.dataset.tf==="role")inp.addEventListener("change",()=>{t.role=inp.value;persistMsg(true);renderTopics()});
+    });
+  });
+  box.querySelectorAll("[data-tup]").forEach(b=>b.onclick=()=>{const i=+b.dataset.tup;if(i<1)return;
+    [curMsg.topics[i-1],curMsg.topics[i]]=[curMsg.topics[i],curMsg.topics[i-1]];persistMsg(true);renderTopics()});
+  box.querySelectorAll("[data-tdown]").forEach(b=>b.onclick=()=>{const i=+b.dataset.tdown;if(i>=curMsg.topics.length-1)return;
+    [curMsg.topics[i+1],curMsg.topics[i]]=[curMsg.topics[i],curMsg.topics[i+1]];persistMsg(true);renderTopics()});
+  box.querySelectorAll("[data-tdel]").forEach(b=>b.onclick=()=>{const i=+b.dataset.tdel,t=curMsg.topics[i];
+    sheet(`<p style="line-height:1.6">Apagar o tópico <b>${esc(t.title||"sem título")}</b>?<br>Não dá para desfazer.</p>
+    <div class="row"><button id="tdelYes" style="color:var(--err)">Apagar</button><button onclick="closeSheet()">Cancelar</button></div>`);
+    $("tdelYes").onclick=()=>{curMsg.topics.splice(i,1);
+      if(!curMsg.topics.length)curMsg.topics=[newTopic("porta","Introdução — a porta")];
+      persistMsg(true);closeSheet();renderTopics();toast("Tópico apagado.")}});
+}
+function bindMsgEditor(){
+  const map={msgTitle:"title",msgBase:"base",msgType:"type"};
+  Object.keys(map).forEach(id=>{$(id).addEventListener("input",()=>{if(!curMsg)return;curMsg[map[id]]=$(id).value;persistMsg(false)})});
+  $("msgGoal").addEventListener("input",()=>{if(!curMsg)return;
+    let v=parseInt($("msgGoal").value,10);if(isNaN(v))v=40;curMsg.goalMin=Math.min(180,Math.max(5,v));persistMsg(false)});
+  $("msgNew").onclick=()=>{curMsg=blankMessage();persistMsg(true);openMsg(curMsg.id,true);
+    $("msgTitle").focus();toast("Mensagem nova criada — preencha título e tópicos.")};
+  $("topicAdd").onclick=()=>{if(!curMsg)return;
+    const last=curMsg.topics[curMsg.topics.length-1];
+    const nt=newTopic(last&&last.role==="destino"?"ponte":"ponte","Novo ponto");
+    if(last&&last.role==="destino")curMsg.topics.splice(curMsg.topics.length-1,0,nt);else curMsg.topics.push(nt);
+    persistMsg(true);renderTopics();
+    const el=document.querySelector(`[data-topic="${nt.id}"]`);if(el)el.scrollIntoView({behavior:"smooth",block:"center"})};
+  $("msgSave").onclick=()=>{if(!curMsg)return;
+    if(!curMsg.title.trim()){curMsg.title="Mensagem sem título";$("msgTitle").value=curMsg.title}
+    persistMsg(true);toast("Mensagem salva neste aparelho.")};
+  $("msgClose").onclick=()=>{persistMsg(true);$("msgEditor").hidden=true;curMsg=null;renderMsgList()};
+  $("msgDel").onclick=()=>{if(!curMsg)return;
+    sheet(`<p style="line-height:1.6">Apagar a mensagem <b>${esc(curMsg.title||"sem título")}</b> com todos os tópicos?<br>Não dá para desfazer.</p>
+    <div class="row"><button id="mdelYes" style="color:var(--err)">Apagar</button><button onclick="closeSheet()">Cancelar</button></div>`);
+    $("mdelYes").onclick=()=>{const p=pulpitData();p.messages=p.messages.filter(m=>m.id!==curMsg.id);
+      p.agenda.forEach(a=>{if(a.msgId===curMsg.id)a.msgId=""});savePulpit(p);
+      curMsg=null;$("msgEditor").hidden=true;closeSheet();renderPulpit();toast("Mensagem apagada.")}};
+  $("msgCopy").onclick=()=>{if(curMsg)copyText(msgOutlineText(curMsg))};
+  $("msgPreach").onclick=()=>{if(curMsg){persistMsg(true);startPreach()}};
+  $("msgSlides").onclick=()=>{if(curMsg){persistMsg(true);startSlides()}};
+  $("slidesDown").onclick=()=>{if(curMsg)downloadSlides(curMsg)};
+  $("slidesPrint").onclick=()=>{if(curMsg)printSlides(curMsg)};
+  $("msgImport").onclick=importStudySheet;
+}
+function msgOutlineText(m){
+  const lines=[(m.title||"Mensagem sem título"),"Texto base: "+(m.base||"—")+" · Tipo: "+(m.type||"expositiva")+" · Meta: "+(+m.goalMin||40)+" min",""];
+  (m.topics||[]).forEach((t,i)=>{
+    lines.push(`${i+1}. [${ROLE_LBL[t.role]||t.role}] ${t.title||"Sem título"}`);
+    if(t.verse)lines.push("   Versículo: "+t.verse);
+    if(t.obs)lines.push("   Observação: "+t.obs);
+    if(t.app)lines.push("   Aplicação: "+t.app);
+    if(t.illus)lines.push("   Ilustração: "+t.illus);
+    if(t.key)lines.push("   Frase-chave: "+t.key);
+    lines.push("");
+  });
+  return lines.join("\n").trim();
+}
+/* importar estudo pronto/salvo virando tópicos */
+function roleFromHeading(h){
+  const n=norm(h);
+  if(/introducao|abertura/.test(n)||/a porta\s*$/.test(n))return"porta";
+  if(/conclusao|fecho|convite/.test(n)||/o destino\s*$/.test(n))return"destino";
+  return"ponte";
+}
+function textToTopics(text){
+  const clean=s=>s.replace(/\*\*/g,"").replace(/^[-•]\s+/,"").trim();
+  const topics=[];let cur=null,pre=[];
+  const push=()=>{if(cur){cur.obs=cur._body.join("\n").trim().slice(0,4000);delete cur._body;topics.push(cur);cur=null}};
+  String(text||"").split(/\r?\n/).forEach(raw=>{
+    const line=raw.trim();
+    const md=line.match(/^#{1,3}\s+(.*)$/);
+    const plain=line.match(/^(\d+\.\s+.*(?:PORTA|PONTE|DESTINO|INTRODU[ÇC][ÃA]O|CONCLUS[ÃA]O|DESENVOLVIMENTO).*)$/i)
+      ||line.match(/^(Ponto\s+\d+\s*[—\-:].*)$/i);
+    const head=md?md[1]:(plain?plain[1]:null);
+    if(head&&/palavras-chave|strong|para guardar|referencias/.test(norm(head))&&topics.length||head&&/palavras-chave/.test(norm(head))&&cur){
+      // apêndice (Strong/referências) entra na observação do tópico anterior, não vira ponto depois do destino
+      if(!cur){cur=topics.pop();cur._body=[cur.obs]}
+      cur._body.push(clean(head)+":");return}
+    if(head){push();cur=newTopic(roleFromHeading(head),clean(head).slice(0,120));cur._body=[];return}
+    if(!line)return;
+    if(cur)cur._body.push(clean(line));else pre.push(clean(line));
+  });
+  push();
+  if(pre.length){
+    if(topics.length&&topics[0].role==="porta"){
+      topics[0].obs=(pre.join("\n")+"\n"+topics[0].obs).slice(0,4000);
+    }else{
+      const abertura=newTopic("porta","Abertura");abertura.obs=pre.join("\n").slice(0,4000);
+      topics.unshift(abertura);
+    }
+  }
+  if(!topics.length){
+    const t=newTopic("porta","Introdução — a porta");t.obs=String(text||"").trim().slice(0,4000);topics.push(t);
+  }
+  if(topics.length===1&&topics[0].role!=="destino"){
+    topics.push(newTopic("destino","Conclusão — o destino"));
+  }
+  return topics;
+}
+async function importStudySheet(){
+  let ready=[];
+  try{ready=(await loadReady()).estudos||[]}catch(e){}
+  const saved=store.get("studies",[]);
+  sheet(`<label>Importar estudo para o Púlpito</label>
+  <p class="hint">O estudo vira mensagem em tópicos porta · ponte · destino, editável. O estudo original continua onde está.</p>
+  <label style="margin-top:12px">Estudos prontos</label>
+  ${ready.length?ready.map(e=>`<div class="result"><b>${esc(e.titulo)}</b><div class="row" style="margin-top:8px"><button data-impready="${esc(e.id)}">Importar</button></div></div>`).join(""):'<div class="empty">Estudos prontos não carregaram (internet?).</div>'}
+  <label style="margin-top:16px">Estudos salvos</label>
+  ${saved.length?saved.map((s,i)=>`<div class="result"><b>${esc(s.title)}</b><div class="row" style="margin-top:8px"><button data-impsaved="${i}">Importar</button></div></div>`).join(""):'<div class="empty">Nenhum estudo salvo ainda.</div>'}
+  <div class="row" style="margin-top:12px"><button onclick="closeSheet()">Fechar</button></div>`);
+  $("sheet").querySelectorAll("[data-impready]").forEach(b=>b.onclick=()=>{
+    const e=ready.find(x=>x.id===b.dataset.impready);if(!e)return;
+    curMsg={id:"m"+Date.now(),title:e.titulo,base:e.ref||"",type:"expositiva",goalMin:40,
+      created:Date.now(),updated:Date.now(),topics:textToTopics(e.texto)};
+    persistMsg(true);closeSheet();openMsg(curMsg.id,true);
+    toast("Estudo importado: "+curMsg.topics.length+" tópico(s). Ajuste e pregue.")});
+  $("sheet").querySelectorAll("[data-impsaved]").forEach(b=>b.onclick=()=>{
+    const s=saved[+b.dataset.impsaved];if(!s)return;
+    curMsg={id:"m"+Date.now(),title:s.title,base:"",type:"expositiva",goalMin:40,
+      created:Date.now(),updated:Date.now(),topics:textToTopics(s.text)};
+    persistMsg(true);closeSheet();openMsg(curMsg.id,true);
+    toast("Estudo salvo importado: "+curMsg.topics.length+" tópico(s).")});
+}
+/* agenda de pregações */
+function fmtDateBR(iso){
+  const m=String(iso||"").match(/^(\d{4})-(\d{2})-(\d{2})$/);if(!m)return iso||"";
+  const dias=["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+  const d=new Date(+m[1],+m[2]-1,+m[3]);
+  return `${m[3]}/${m[2]}/${m[1]} (${dias[d.getDay()]})`;
+}
+function fillAgendaMsgSelect(){
+  const sel=$("agMsg");if(!sel)return;const keep=sel.value;
+  sel.innerHTML='<option value="">— nenhuma —</option>'+pulpitData().messages.map(m=>
+    `<option value="${esc(m.id)}">${esc(m.title||"Mensagem sem título")}</option>`).join("");
+  sel.value=[...sel.options].some(o=>o.value===keep)?keep:"";
+}
+function renderAgenda(){
+  const p=pulpitData(),box=$("agendaList");if(!box)return;
+  const today=new Date();today.setHours(0,0,0,0);
+  const items=[...p.agenda].sort((a,b)=>(a.date+" "+(a.time||"")).localeCompare(b.date+" "+(b.time||"")));
+  if(!items.length){box.innerHTML='<div class="empty">Nenhuma pregação na agenda.<br>Adicione data, local e tema abaixo.</div>';return}
+  box.innerHTML=items.map(a=>{
+    const d=new Date(a.date+"T00:00:00"),diff=Math.round((d-today)/86400000);
+    const when=diff<0?"já passou":diff===0?"HOJE":diff===1?"amanhã":"em "+diff+" dias";
+    const msg=p.messages.find(m=>m.id===a.msgId);
+    return `<div class="agitem${diff>=0&&diff<=7?" soon":""}"><b>${esc(fmtDateBR(a.date))}${a.time?" · "+esc(a.time):""}</b>
+    <span class="tag">${when}</span>
+    <div class="hint">${esc(a.place||"local a definir")}${a.theme?" · Tema: "+esc(a.theme):" · tema a definir"}${msg?" · Mensagem: "+esc(msg.title||"sem título"):""}</div>
+    <div class="row" style="margin-top:8px">
+      ${msg?`<button data-agpreach="${esc(a.id)}" class="primary">🎤 Pregar</button>`:""}
+      <button data-agedit="${esc(a.id)}">Editar</button>
+      <button data-agdel="${esc(a.id)}" style="color:var(--err)">Apagar</button>
+    </div></div>`}).join("");
+  box.querySelectorAll("[data-agpreach]").forEach(b=>b.onclick=()=>{
+    const a=pulpitData().agenda.find(x=>x.id===b.dataset.agpreach);
+    if(a&&a.msgId){openMsg(a.msgId,false);startPreach()}});
+  box.querySelectorAll("[data-agedit]").forEach(b=>b.onclick=()=>{
+    const a=pulpitData().agenda.find(x=>x.id===b.dataset.agedit);if(!a)return;
+    agEditId=a.id;$("agDate").value=a.date||"";$("agTime").value=a.time||"";
+    $("agPlace").value=a.place||"";$("agTheme").value=a.theme||"";fillAgendaMsgSelect();$("agMsg").value=a.msgId||"";
+    $("agAdd").textContent="Salvar edição";$("agCancelEdit").hidden=false;
+    $("agDate").scrollIntoView({behavior:"smooth",block:"center"})});
+  box.querySelectorAll("[data-agdel]").forEach(b=>b.onclick=()=>{
+    const a=pulpitData().agenda.find(x=>x.id===b.dataset.agdel);if(!a)return;
+    sheet(`<p style="line-height:1.6">Apagar da agenda <b>${esc(fmtDateBR(a.date))} — ${esc(a.place||"local a definir")}</b>?<br>Não dá para desfazer.</p>
+    <div class="row"><button id="agdelYes" style="color:var(--err)">Apagar</button><button onclick="closeSheet()">Cancelar</button></div>`);
+    $("agdelYes").onclick=()=>{const pp=pulpitData();pp.agenda=pp.agenda.filter(x=>x.id!==a.id);savePulpit(pp);
+      closeSheet();renderAgenda();toast("Item da agenda apagado.")}});
+}
+function bindAgenda(){
+  const resetForm=()=>{agEditId=null;$("agDate").value="";$("agTime").value="";$("agPlace").value="";
+    $("agTheme").value="";$("agMsg").value="";$("agErr").textContent="";
+    $("agAdd").textContent="Adicionar à agenda";$("agCancelEdit").hidden=true};
+  $("agCancelEdit").onclick=resetForm;
+  $("agAdd").onclick=()=>{
+    const date=$("agDate").value;
+    if(!date){$("agErr").textContent="Escolha a data da pregação.";$("agDate").classList.add("bad");return}
+    $("agDate").classList.remove("bad");$("agErr").textContent="";
+    const p=pulpitData();
+    const item={id:agEditId||"ag"+Date.now(),date,time:$("agTime").value||"",
+      place:$("agPlace").value.trim(),theme:$("agTheme").value.trim(),msgId:$("agMsg").value||""};
+    if(agEditId){const i=p.agenda.findIndex(a=>a.id===agEditId);if(i>=0)p.agenda[i]=item;else p.agenda.push(item)}
+    else p.agenda.push(item);
+    savePulpit(p);resetForm();renderAgenda();
+    toast(agEditId?"Agenda atualizada.":"Pregação adicionada à agenda.")};
+}
+
+/* modo pregar: tela cheia, fonte grande, tela acesa, cronômetro */
+let preachIdx=0,preachFont=22,timerSec=0,timerInt=null,timerRunning=false,timerAlerted=false,pulpitWake=null;
+async function pulpitWakeOn(){try{if("wakeLock" in navigator)pulpitWake=await navigator.wakeLock.request("screen")}catch(e){}}
+async function pulpitWakeOff(){try{if(pulpitWake)await pulpitWake.release()}catch(e){}pulpitWake=null;applyWake()}
+document.addEventListener("visibilitychange",()=>{
+  if(document.visibilityState==="visible"&&!$("preach").hidden)pulpitWakeOn();
+});
+function fmtClock(sec){const m=Math.floor(sec/60),s=sec%60;
+  return String(m).padStart(2,"0")+":"+String(s).padStart(2,"0")}
+function renderTimer(){
+  const goal=(+curMsg.goalMin||40)*60,el=$("timer");
+  el.textContent=fmtClock(timerSec);
+  el.className=timerSec>=goal?"over":(goal-timerSec<=300?"warn":"");
+  const fill=$("timerFill");
+  fill.style.width=Math.min(100,goal?timerSec/goal*100:0)+"%";
+  fill.className=timerSec>=goal?"over":"";
+  $("timerGoal").textContent="meta "+(+curMsg.goalMin||40)+" min"+(timerSec>=goal?" · tempo cumprido — caminhe pro destino":" · faltam "+fmtClock(Math.max(0,goal-timerSec)));
+  $("timerToggle").textContent=timerRunning?"⏸ Pausar":(timerSec>0?"▶ Continuar":"▶ Começar");
+}
+function timerTick(){
+  timerSec++;renderTimer();
+  const goal=(+curMsg.goalMin||40)*60;
+  if(timerSec===goal-300&&goal>300){toast("Faltam 5 minutos pra meta.");if(navigator.vibrate)navigator.vibrate(120)}
+  if(timerSec>=goal&&!timerAlerted){timerAlerted=true;
+    toast("Meta de tempo cumprida — caminhe pro destino.",true);
+    if(navigator.vibrate)navigator.vibrate([200,100,200])}
+}
+function renderPreach(){
+  const topics=curMsg.topics||[];
+  preachIdx=Math.min(Math.max(0,preachIdx),Math.max(0,topics.length-1));
+  const t=topics[preachIdx];
+  $("preachBody").style.fontSize=preachFont+"px";
+  const fld=(lbl,v,cls)=>v?`<div class="fld"><label>${lbl}</label><div class="${cls||""}">${esc(v).replace(/\n/g,"<br>")}</div></div>`:"";
+  $("preachBody").innerHTML=
+    `<div class="hint" style="color:#d6d3d1">${esc(curMsg.title||"Mensagem")} · ${esc(curMsg.base||"")} · tópico ${preachIdx+1}/${topics.length}</div>
+     <span class="role ${esc(t.role)}">${esc(ROLE_LBL[t.role]||t.role)}</span>
+     <h2>${esc(t.title||"Sem título")}</h2>
+     ${fld("Versículo",t.verse,"verse-ref")}
+     ${fld("Frase-chave",t.key,"key")}
+     ${fld("Observação",t.obs)}
+     ${fld("Ilustração",t.illus)}
+     ${fld("Aplicação",t.app)}`;
+  $("preachBody").scrollTop=0;
+  $("preachPrev").disabled=preachIdx===0;
+  $("preachNext").textContent=preachIdx>=topics.length-1?"Último tópico ✓":"Próximo →";
+  renderTimer();
+}
+function startPreach(){
+  if(!curMsg||!(curMsg.topics||[]).length)return toast("Abra uma mensagem com tópicos primeiro.",true);
+  preachIdx=0;timerSec=0;timerRunning=false;timerAlerted=false;
+  clearInterval(timerInt);timerInt=null;
+  $("preach").hidden=false;renderPreach();pulpitWakeOn();
+  try{const r=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();
+    if(r&&r.catch)r.catch(()=>{})}catch(e){}
+}
+function exitPreach(){
+  clearInterval(timerInt);timerInt=null;timerRunning=false;
+  $("preach").hidden=true;pulpitWakeOff();
+  try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}
+}
+function bindPreach(){
+  $("preachExit").onclick=exitPreach;
+  $("preachPrev").onclick=()=>{if(preachIdx>0){preachIdx--;renderPreach()}};
+  $("preachNext").onclick=()=>{if(preachIdx<(curMsg.topics||[]).length-1){preachIdx++;renderPreach()}};
+  $("preachFontUp").onclick=()=>{preachFont=Math.min(36,preachFont+2);renderPreach()};
+  $("preachFontDown").onclick=()=>{preachFont=Math.max(16,preachFont-2);renderPreach()};
+  $("timerToggle").onclick=()=>{
+    if(timerRunning){clearInterval(timerInt);timerInt=null;timerRunning=false}
+    else{timerInt=setInterval(timerTick,1000);timerRunning=true}
+    renderTimer()};
+  $("timerReset").onclick=()=>{clearInterval(timerInt);timerInt=null;timerRunning=false;
+    timerSec=0;timerAlerted=false;renderTimer()};
+  let tx=null;
+  $("preachBody").addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
+  $("preachBody").addEventListener("touchend",e=>{
+    if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(dx<-60)$("preachNext").click();else if(dx>60)$("preachPrev").click()},{passive:true});
+}
+/* slides dos tópicos */
+let slideIdx=0;
+function slidesOf(m){
+  const out=[{title:m.title||"Mensagem sem título",key:m.base||"",verse:(m.type||"expositiva")+" · porta · ponte · destino",role:""}];
+  (m.topics||[]).forEach(t=>{
+    const firstLine=(t.obs||"").split("\n").filter(Boolean)[0]||"";
+    out.push({title:t.title||"Sem título",key:t.key||firstLine.slice(0,180),verse:t.verse||"",role:t.role});
+  });
+  return out;
+}
+function renderSlide(){
+  const slides=slidesOf(curMsg);
+  slideIdx=Math.min(Math.max(0,slideIdx),slides.length-1);
+  const s=slides[slideIdx];
+  $("slideCount").textContent="Slide "+(slideIdx+1)+" de "+slides.length;
+  $("slideBody").innerHTML=
+    (s.role?`<div><span class="role ${esc(s.role)}">${esc(ROLE_LBL[s.role]||s.role)}</span></div>`:"")+
+    `<h2 style="font-size:40px;line-height:1.25;margin:16px 0">${esc(s.title)}</h2>`+
+    (s.key?`<div class="key" style="font-size:26px">${esc(s.key)}</div>`:"")+
+    (s.verse?`<div class="verse-ref" style="font-size:21px;margin-top:16px">${esc(s.verse)}</div>`:"");
+  $("slidePrev").disabled=slideIdx===0;
+  $("slideNext").textContent=slideIdx>=slides.length-1?"Último slide ✓":"Próximo →";
+}
+function startSlides(){
+  if(!curMsg||!(curMsg.topics||[]).length)return toast("Abra uma mensagem com tópicos primeiro.",true);
+  slideIdx=0;$("slides").hidden=false;renderSlide();
+  try{const r=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();
+    if(r&&r.catch)r.catch(()=>{})}catch(e){}
+}
+function exitSlides(){
+  $("slides").hidden=true;
+  try{if(document.fullscreenElement)document.exitFullscreen()}catch(e){}
+}
+function bindSlides(){
+  $("slideExit").onclick=exitSlides;
+  $("slidePrev").onclick=()=>{if(slideIdx>0){slideIdx--;renderSlide()}};
+  $("slideNext").onclick=()=>{if(slideIdx<slidesOf(curMsg).length-1){slideIdx++;renderSlide()}};
+  let tx=null;
+  $("slideBody").addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
+  $("slideBody").addEventListener("touchend",e=>{
+    if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;
+    if(dx<-60)$("slideNext").click();else if(dx>60)$("slidePrev").click()},{passive:true});
+  document.addEventListener("keydown",e=>{
+    if(!$("preach").hidden){
+      if(e.key==="ArrowRight")$("preachNext").click();
+      else if(e.key==="ArrowLeft")$("preachPrev").click();
+      else if(e.key==="Escape")exitPreach();
+    }else if(!$("slides").hidden){
+      if(e.key==="ArrowRight"||e.key===" "){e.preventDefault();$("slideNext").click()}
+      else if(e.key==="ArrowLeft")$("slidePrev").click();
+      else if(e.key==="Escape")exitSlides();
+    }
+  });
+}
+function downloadSlides(m){
+  const slides=slidesOf(m);
+  const html="<!DOCTYPE html>\n<html lang=\"pt-BR\"><head><meta charset=\"utf-8\">"+
+    "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"+
+    "<title>"+esc(m.title||"Slides")+" — Bíblia Top</title><style>"+
+    "body{margin:0;font-family:system-ui,sans-serif;background:#1c1917;color:#faf6ef}"+
+    "section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px;box-sizing:border-box;border-bottom:1px solid #44403c}"+
+    "h2{font-size:44px;line-height:1.25;margin:12px 0}.key{font-size:28px;font-weight:700;color:#fdba74;line-height:1.4}"+
+    ".verse{font-size:22px;font-style:italic;color:#d6d3d1;margin-top:18px}"+
+    ".role{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#fb923c}"+
+    "@media print{body{background:#fff;color:#000}section{min-height:auto;page-break-after:always}.key{color:#9a3412}.verse{color:#444}}"+
+    "</style></head><body>"+
+    slides.map(s=>"<section>"+(s.role?"<div class=\"role\">"+esc(ROLE_LBL[s.role]||s.role)+"</div>":"")+
+      "<h2>"+esc(s.title)+"</h2>"+(s.key?"<div class=\"key\">"+esc(s.key)+"</div>":"")+
+      (s.verse?"<div class=\"verse\">"+esc(s.verse)+"</div>":"")+"</section>").join("\n")+
+    "</body></html>";
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([html],{type:"text/html;charset=utf-8"}));
+  a.download="slides-"+(m.title||"mensagem").replace(/[^\wÀ-ÿ]+/g,"-")+".html";
+  a.click();toast("Slides baixados em HTML — abre em qualquer aparelho/projetor.");
+}
+function printSlides(m){
+  const slides=slidesOf(m);
+  $("printArea").innerHTML=slides.map(s=>`<div class="pslide">
+    ${s.role?`<div class="hint">${esc(ROLE_LBL[s.role]||s.role)}</div>`:""}
+    <h2>${esc(s.title)}</h2>
+    ${s.key?`<div class="key">${esc(s.key)}</div>`:""}
+    ${s.verse?`<div class="verse-ref">${esc(s.verse)}</div>`:""}
+  </div>`).join("");
+  document.body.classList.add("printing");
+  const done=()=>{document.body.classList.remove("printing");window.removeEventListener("afterprint",done)};
+  window.addEventListener("afterprint",done);
+  setTimeout(()=>{window.print();setTimeout(done,600)},60);
+  toast("Na janela de impressão, escolha “Salvar como PDF” se quiser o arquivo.");
 }
 
 /* início: onde parou */
 applyCfg();
-fillBooks();renderModes();renderReady();syncStudyRef();
+fillBooks();renderModes();renderReady();syncStudyRef();bindMsgEditor();bindAgenda();bindPreach();bindSlides();renderPulpit();
 $("genAI").onclick=()=>genStudy(store.get("lastMode","pregacao"));
 const pos=store.get("pos",{book:"JHN",ch:1,version:CFG.version});
 loadChapter(pos.book,pos.ch,pos.version||CFG.version);

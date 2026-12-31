@@ -11,6 +11,23 @@ no leitor e a aba **Estudar** na pílula de navegação.
 
 - Site: https://biblia-top.pages.dev (Cloudflare Pages, estático)
 - APK: pasta `android/` (WebView), gerado pelo workflow Build APK
+- Versão 1.4.0:
+  - **Púlpito** (aba própria na pílula): mensagens em tópicos na estrutura
+    porta · ponte · destino (título, texto base, tipo expositiva/textual/
+    temática, meta de minutos; cada tópico com observação, aplicação,
+    ilustração, frase-chave e versículo; subir/descer/apagar tópico com
+    confirmação, salvamento automático local). Importar estudo pronto ou
+    salvo virando tópicos editáveis (títulos do estudo viram tópicos,
+    introdução=porta, conclusão=destino). **Modo pregar**: tela cheia,
+    fonte grande ajustável, tela acesa (wake lock), cronômetro com meta,
+    barra de progresso, aviso faltando 5 min e ao cumprir a meta
+    (vibração), navegar tópicos por botão, seta ou deslize. **Slides**
+    dos tópicos (um por vez, toque/seta/deslize), baixar slides em HTML
+    avulso e imprimir/salvar PDF. **Agenda de pregações** local
+    (data/hora/local/tema, mensagem ligada opcional, editar/apagar com
+    confirmação; pré-cadastrado só Next e Deep 09/01/2027 19h, tema e
+    local em branco editáveis). Tudo em `localStorage` (`bt:pulpit`) e
+    incluído no exportar/importar backup JSON.
 - Versão 1.3.6:
   - Sétimo estudo pronto: a Igreja dividida antes de Lutero — 366
     (Dâmaso/Ursino, 137 mortos), 1054, 1204, 1409 três pretendentes;
