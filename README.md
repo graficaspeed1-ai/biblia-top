@@ -11,6 +11,10 @@ no leitor e a aba **Estudar** na pílula de navegação.
 
 - Site: https://biblia-top.pages.dev (Cloudflare Pages, estático)
 - APK: pasta `android/` (WebView), gerado pelo workflow Build APK
+- Versão 1.3.6:
+  - Sétimo estudo pronto: a Igreja dividida antes de Lutero — 366
+    (Dâmaso/Ursino, 137 mortos), 1054, 1204, 1409 três pretendentes;
+    Ef 4:3-6, posição católica com justiça, sem triunfalismo.
 - Versão 1.3.5:
   - Sexto estudo pronto: o desvio do Êxodo — por que Deus não guiou Israel
     pelo caminho da costa (~300 km, Êx 13:17-18), coluna, Mar Vermelho
